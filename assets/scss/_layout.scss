@@ -348,3 +348,52 @@ img:hover {
     flex-wrap: wrap;
   }
 }
+
+/* ============================================================
+   Long-form essay (.essay-content, opt-in via `essay: true`)
+   Figures keep their true colours; captions sit under the plate.
+   ============================================================ */
+.essay-content {
+  p {
+    line-height: 1.95;
+    margin-bottom: 1.15rem;
+  }
+
+  strong {
+    font-weight: 700;
+  }
+
+  figure.essay-fig {
+    margin: 2rem auto;
+    max-width: 100%;
+
+    img,
+    img:hover {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto;
+      filter: none;
+      opacity: 1;
+      border: 1px solid rgba($tan, 0.45);
+    }
+
+    figcaption {
+      margin-top: 0.6rem;
+      padding-top: 0.45rem;
+      border-top: 1px dashed rgba($tan, 0.35);
+      font-size: 12px;
+      line-height: 1.8;
+      color: $text-muted;
+    }
+  }
+
+  figure.essay-fig--m { max-width: 620px; }
+  figure.essay-fig--s { max-width: 440px; }
+  figure.essay-fig--xs { max-width: 300px; }
+
+  @media (max-width: 700px) {
+    p { line-height: 1.85; }
+  }
+}
