@@ -6,9 +6,17 @@ description: "与奇人相遇｜Meetings with Remarkable Humans."
 keywords: "podcast, episode 2, 林莉, Lin Li"
 ---
 
-<h1>与奇人相遇｜Meetings with Remarkable Humans<h1>
+<h1>与奇人相遇｜Meetings with Remarkable Humans</h1>
 
 <h2>Listen</h2>
+
+<div class="container">
+  <img src="/assets/images/ep2-xiaoyuzhou.png" alt="小宇宙收听图：EP-02 AI 与 文学性" style="max-width: 100%; width: 400px; height: auto;">
+</div>
+
+<p>
+  推荐在小宇宙收听本期：订阅「与奇人相遇」可以收到更新提醒，也欢迎在评论区留言。长按图片识别二维码，或点击 <a href="https://www.xiaoyuzhoufm.com/episode/6a3ac7519d2f5743683cc520">EP-02_AI与文学性</a>。
+</p>
 
 <audio controls preload="metadata" style="width: 100%;">
   <source src="/podcast/EP-02_林莉.mp3" type="audio/mpeg">

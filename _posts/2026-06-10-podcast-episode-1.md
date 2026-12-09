@@ -6,9 +6,17 @@ description: "与奇人相遇｜Meetings with Remarkable Humans."
 keywords: "podcast, episode 1, mark grimshaw-aagaard"
 ---
 
-<h1>与奇人相遇｜Meetings with Remarkable Humans<h1>
+<h1>与奇人相遇｜Meetings with Remarkable Humans</h1>
 
 <h2>Listen</h2>
+
+<div class="container">
+  <img src="/assets/images/ep1-xiaoyuzhou.png" alt="小宇宙收听图：EP-01 Mark Grimshaw-Aagaard" style="max-width: 100%; width: 400px; height: auto;">
+</div>
+
+<p>
+  推荐在小宇宙收听本期：订阅「与奇人相遇」可以收到更新提醒，也欢迎在评论区留言。长按图片识别二维码，或点击 <a href="https://www.xiaoyuzhoufm.com/episode/6a27017cb30e1571aea2e3c0">EP-01_Mark Grimshaw-Aagaard</a>。
+</p>
 
 <audio controls preload="metadata" style="width: 100%;">
   <source src="/podcast/EP-01_Mark+Grimshaw-Aagaard.mp3" type="audio/mpeg">
