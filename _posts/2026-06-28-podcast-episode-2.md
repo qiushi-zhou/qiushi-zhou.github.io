@@ -1,44 +1,16 @@
 ---
 layout: post
-title: "Podcast EP 02: AI 与 文学性"
+title: "AI 与文学性"
 comments: true
-description: "与奇人相遇｜Meetings with Remarkable Humans."
-keywords: "podcast, episode 2, 林莉, Lin Li"
+description: "缓慢的归乡｜关于写作、翻译与技术的对谈。"
+keywords: "podcast, episode 2, 林莉, Lin Li, 缓慢的归乡"
 ---
 
-<h1>与奇人相遇｜Meetings with Remarkable Humans</h1>
+<style>
+.substack-embed { width: 100%; border: 1px solid #EEE; background: #fff; display: block; }
+iframe.substack-embed { height: 700px; }
+@media (max-width: 640px) { iframe.substack-embed { height: 860px; } }
+</style>
+<iframe class="substack-embed" src="https://qiushizhou.substack.com/embed/p/podcast-ep-02-ai" frameborder="0" scrolling="no" title="AI 与文学性" loading="lazy"></iframe>
 
-<h2>Listen</h2>
-
-<div class="container">
-  <img src="/assets/images/ep2-xiaoyuzhou.png" alt="小宇宙收听图：EP-02 AI 与 文学性" style="max-width: 100%; width: 400px; height: auto;">
-</div>
-
-<p>
-  推荐在小宇宙收听本期：订阅「与奇人相遇」可以收到更新提醒，也欢迎在评论区留言。长按图片识别二维码，或点击 <a href="https://www.xiaoyuzhoufm.com/episode/6a3ac7519d2f5743683cc520">EP-02_AI与文学性</a>。
-</p>
-
-<audio controls preload="metadata" style="width: 100%;">
-  <source src="/podcast/EP-02_林莉.mp3" type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
-
-<p>
-  <a href="/podcast/EP-02_林莉.mp3">Download audio file</a>
-</p>
-
-<div class="container">
-    <img src="/assets/images/ep2.jpg" alt="Lin Li's bookshelf">
-</div>
-
-这期对谈里，我们聊了很多关于翻译的话题。什么是好的翻译，什么是坏的翻译？林莉有一个很精彩的比喻：好的翻译像一栋房子，你看到的是漂亮的外立面，里面的钢筋结构被藏住了；坏的翻译则是钢筋全部裸露在外面，你看不见一个完整的房子。
-
-<br/>
-<br/>
-
-当AI的"翻译腔"已经开始程式化、开始统治中文表达的时候，一个对语言有追求的写作者是如何对应的？
-
-<br/>
-<br/>
-
-"风格与结构才是一本书的精华，伟大的思想不过是空洞的废话。"
+<div class="body markup" dir="auto"><p><span>推荐在小宇宙收听本期：订阅「与奇人相遇」可以收到更新提醒，也欢迎在评论区留言: </span><a href="https://www.xiaoyuzhoufm.com/episode/6a3ac7519d2f5743683cc520">EP-02_AI与文学性</a><span>。</span></p><div class="captioned-image-container"><figure><a class="image-link image2 is-viewable-img can-restack" target="_blank" href="https://substackcdn.com/image/fetch/$s_!6vSe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg" data-component-name="Image2ToDOM"><div class="image2-inset"><picture><source type="image/webp" srcset="https://substackcdn.com/image/fetch/$s_!6vSe!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg 424w, https://substackcdn.com/image/fetch/$s_!6vSe!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg 848w, https://substackcdn.com/image/fetch/$s_!6vSe!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!6vSe!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg 1456w" sizes="100vw"/></source><img src="https://substackcdn.com/image/fetch/$s_!6vSe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg" width="1456" height="1092" data-attrs="{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:1092,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:395623,&quot;alt&quot;:null,&quot;title&quot;:null,&quot;type&quot;:&quot;image/jpeg&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:false,&quot;topImage&quot;:true,&quot;internalRedirect&quot;:&quot;https://qiushizhou.substack.com/i/230023622?img=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg&quot;,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}" class="sizing-normal" alt="" srcset="https://substackcdn.com/image/fetch/$s_!6vSe!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg 424w, https://substackcdn.com/image/fetch/$s_!6vSe!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg 848w, https://substackcdn.com/image/fetch/$s_!6vSe!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg 1272w, https://substackcdn.com/image/fetch/$s_!6vSe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b25e1d-4901-4722-b6c7-563b4335485d_1706x1279.jpeg 1456w" sizes="100vw" fetchpriority="high"/></img></picture><div class="image-link-expand"><div class="pencraft pc-display-flex pc-gap-8 pc-reset"><button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke-width="1.5" stroke="var(--color-fg-primary)" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" class="icon-noB79L"><g><path d="M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882"></path></g></svg></button><button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize2 lucide-maximize-2 icon-noB79L"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" x2="14" y1="3" y2="10"></line><line x1="3" x2="10" y1="21" y2="14"></line></svg></button></div></div></div></a><figcaption class="image-caption">林老师的画</figcaption></figure></div><p>本期没有多少计划，在朋友家酒足饭饱，漫谈翻译腔，语言，文学性，和 AI。</p><p>“我当过老师，也当过图书编辑。经过多年不懈坚持，成为一个资深的家里蹲。” —— 林莉</p><p>从早年在藏地“手搓”纪录片、在北京编辑诺贝尔文学奖得主彼得·汉德克的小说，到如今写小说时把 Claude 当作“回音壁”和“排除法”——这期节目里，我们聊了聊“不是……而是……”的翻译腔为何挥之不去，拆解了英文的“线性语法”与中文“乐高式模块化构词”的深层差异，也探讨了在 AI 时代，为什么纯文字小说依然无法被电影或算法替代。</p><p>主对谈结束后，我还补充了一段基于人类学家 Tim Ingold《线的文化史》的录后思考，并顺手采访了旁边正在打《小丑牌》的原创桌游作者怀显，聊聊桌游里的文学性和他的双面扑克新作《空山蝶影》。</p><p></p><p>【本期嘉宾】</p><p>林莉，前文学编辑、自由审校与小说创作者，曾编辑翻译诗歌与小说作品（包括彼得·汉德克《论疲倦》等），长期关注中外严肃文学与翻译语言。</p><p>尾声特别嘉宾：怀显，原创桌游创作者，双面扑克新作《空山蝶影》设计者。</p><p></p><p>【时间轴】</p><p>00:00:00 片头音乐</p><p>00:00:26 回忆宋庄北京独立影展，以及林莉在藏地“手搓”短纪录片的经历</p><p>00:02:36 在北京做文学编辑的日常：审校翻译稿件与编辑彼得·汉德克作品</p><p>00:05:00 用 AI 辅助写小说的真实体验，以及无法忍受的“AI 腔”与 AI 代写争议</p><p>00:08:16 AI 腔的本质：一种“已经程式化了的翻译腔”</p><p>00:09:42 剖析“不是……而是……”：现代中文里的西式判定句与修辞学</p><p>00:12:09 翻译腔的好与坏：“钢筋与外立面”之喻，以及老舍“出神入化”的翻译体</p><p>00:16:34 编辑日常与翻译腔的搏斗，以及双语工作者的“中文退化”体感</p><p>00:18:22 AI 时代汉语会被污染吗？从文言到白话，相信中文的“弹性”</p><p>00:20:54 拼音化、汉字的视觉美感与书写传统</p><p>00:22:59 “诗就是在翻译中丢失的东西”：西式语法如何深度融入现代中文</p><p>00:24:40 线性的英语 vs. 乐高式的汉语：翻译腔是两种思维转换留下的“车痕”</p><p>00:30:00 汉语的高度情景化 vs. 英语的严密边界与“免责废话”</p><p>00:32:30 大模型中文语料现状：AI 能捕捉汉字的视觉与多模态联想吗？</p><p>00:36:38 中英文诗歌对比：汉语的“多义性”与英式修辞委婉的不同机制</p><p>00:40:48 彼得·汉德克作品里的张力：中式情景书写与德语严密句式的碰撞</p><p>00:44:27 从伍尔夫《海浪》聊到中国传统审美中的“情境”与唐诗蒙太奇</p><p>00:47:46 为什么不太看“比较文学”？把《红楼梦》与《安娜·卡列尼娜》并置的局限</p><p>00:52:15 严肃文学 vs. 通俗文学，以及纳博科夫名言：“风格和结构是一本书的精华”</p><p>00:55:45 纯文字小说与电影的本质差异：作家个人的声音、智力含量与“一个人的战斗”</p><p>01:00:50 与 Claude 探讨小说大纲的案例：“铜锅炖西红柿牛腩”背后的陈词滥调警觉</p><p>01:06:50 把 AI 当作创作的“回音壁”与“排除法”，寻找人类尚未书写的新经验</p><p>01:09:24 AI 是否动摇了传统写作的“原教旨主义”？</p><p>01:11:25 村上春树的“翻译腔日语”、林少华译本，以及为什么村上特别容易被 AI 取代</p><p>01:17:10 当代中文作者推荐：赵松与孙智正（公众号“多写症”）</p><p>01:20:14 碎片化时代的经典重读：《红楼梦》前五回伏笔与读《到灯塔去》的嚎啕大哭</p><p>01:24:05 录后独白：引入人类学家 Tim Ingold《线的文化史（Lines）》</p><p>01:25:25 痕迹（Trace）vs. 虚线（Dotted line），漫游（Wayfaring）vs. 运输（Transport）</p><p>01:27:41 从中世纪漫游式阅读到现代流水线阅读：重新理解“文学性”与澳洲原住民 Songline</p><p>01:32:19 AI 的概率虚线 vs. 人类的时间漫游：地图不是风景，中文为什么更有韧性？</p><p>01:37:58 一个意想不到的反转彩蛋</p><p>01:38:24 尾声访谈怀显：桌游里也有文学性吗？</p><p>01:40:10 原创双面扑克桌游《空山蝶影》介绍：庄周梦蝶、“入空山”机制与诗意设计</p><p>01:45:06 结语与片尾音乐</p><p></p><p>【本期提及】</p><p>- 作家与学者：老舍、彼得·汉德克（Peter Handke）、弗吉尼亚·伍尔夫（Virginia Woolf）、纳博科夫（Vladimir Nabokov）、村上春树、林少华、爱丽丝·门罗、海明威、福克纳、郝景芳、赵松、孙智正、Tim Ingold、André Leroi-Gourhan、德勒兹与加塔利</p><p>- 作品与书籍：《四世同堂》、《论疲倦》、《海浪》、《到灯塔去》、《红楼梦》、《包法利夫人》、《安娜·卡列尼娜》、《战争与和平》、《且听风吟》、《海边的卡夫卡》、《世界尽头与冷酷仙境》、《魔戒》、《线的文化史（Lines）》、《千高原》</p><p>- 其他：公众号“多写症”、北京独立影展、《小丑牌》、原创双面扑克桌游《空山蝶影》</p><p></p><p>【背景音乐】</p><p>Chausson: Trio 选段 （Pascal Rogé / Mie Kobayashi / Yoko Hasegawa）</p>
