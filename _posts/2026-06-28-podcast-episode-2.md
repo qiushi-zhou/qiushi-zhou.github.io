@@ -7,8 +7,8 @@ keywords: "podcast, episode 2, 林莉, Lin Li, 缓慢的归乡"
 ---
 
 <style>
-.podcast-player { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 1.5rem; padding: 1.25rem; margin: 0 0 2.5rem; background: #3D3229; border: 1px solid #C4A574; }
-.podcast-player .pp-art { display: block; width: 120px; height: 120px; object-fit: cover; margin: 0; border: 0; filter: none; opacity: 1; }
+.podcast-player { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 1.5rem; padding: 1.25rem; margin: 0 0 2.5rem; background: #3D3229; border: 1px solid #C4A574; }
+.podcast-player .pp-art { display: block; width: 100%; height: auto; align-self: start; margin: 0; border: 0; filter: none; opacity: 1; }
 .podcast-player .pp-title { margin: 0 0 .35rem; color: #E8E0D8; font-size: 15px; line-height: 1.4; }
 .podcast-player .pp-show { margin: 0 0 .9rem; color: #C4A574; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; }
 .podcast-player audio { display: block; width: 100%; height: 40px; margin: 0 0 .75rem; color-scheme: dark; }
@@ -18,7 +18,7 @@ keywords: "podcast, episode 2, 林莉, Lin Li, 缓慢的归乡"
 @media (max-width: 560px) { .podcast-player { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
 </style>
 <div class="podcast-player">
-  <img class="pp-art" src="https://substackcdn.com/feed/podcast/12921404/post/230023622/e9fadc25b2e652bc5678104f5820ffa9.jpg" alt="" width="120" height="120" >
+  <img class="pp-art" alt="" src="https://substackcdn.com/feed/podcast/12921404/post/230023622/e9fadc25b2e652bc5678104f5820ffa9.jpg" alt="" >
   <div class="pp-body">
     <p class="pp-title">AI 与文学性</p>
     <p class="pp-show">缓慢的归乡 &middot; 1:45:39</p>
