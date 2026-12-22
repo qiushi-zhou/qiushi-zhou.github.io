@@ -14,6 +14,7 @@ keywords: "podcast, episode 2, 林莉, Lin Li, 缓慢的归乡"
 .podcast-player audio { display: block; width: 100%; height: 40px; margin: 0 0 .75rem; color-scheme: dark; }
 .podcast-player .pp-link { margin: 0; font-size: 12px; }
 .podcast-player .pp-link a { color: #E07A5F; border-bottom: 1px solid currentColor; }
+.body.markup img, .body.markup picture img { height: auto; width: auto; max-width: 100%; }
 @media (max-width: 560px) { .podcast-player { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
 </style>
 <div class="podcast-player">
