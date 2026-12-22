@@ -8,7 +8,7 @@ keywords: "podcast, episode 1, mark grimshaw-aagaard"
 
 <style>
 .podcast-player { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 1.5rem; padding: 1.25rem; margin: 0 0 2.5rem; background: #3D3229; border: 1px solid #C4A574; }
-.podcast-player .pp-art { display: block; width: 120px; height: 120px; object-fit: cover; margin: 0; border: 0; }
+.podcast-player .pp-art { display: block; width: 120px; height: 120px; object-fit: cover; margin: 0; border: 0; filter: none; opacity: 1; }
 .podcast-player .pp-title { margin: 0 0 .35rem; color: #E8E0D8; font-size: 15px; line-height: 1.4; }
 .podcast-player .pp-show { margin: 0 0 .9rem; color: #C4A574; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; }
 .podcast-player audio { display: block; width: 100%; height: 40px; margin: 0 0 .75rem; color-scheme: dark; }
@@ -21,7 +21,10 @@ keywords: "podcast, episode 1, mark grimshaw-aagaard"
   <div class="pp-body">
     <p class="pp-title">Mark Grimshaw-Aagaard</p>
     <p class="pp-show">Meetings with Remarkable Humans &middot; 2:34:39</p>
-    <audio controls preload="metadata" src="https://api.substack.com/feed/podcast/230024163/36ed615bb9ea536fcf6b3c03d82e11d9.mp3">Your browser does not support the audio element.</audio>
+    <audio controls preload="metadata">
+      <source src="https://api.substack.com/feed/podcast/230024163/36ed615bb9ea536fcf6b3c03d82e11d9.mp3" type="audio/mpeg">
+      Your browser does not support the audio element &mdash; <a href="https://api.substack.com/feed/podcast/230024163/36ed615bb9ea536fcf6b3c03d82e11d9.mp3">download the MP3</a>.
+    </audio>
     <p class="pp-link"><a href="https://qiushizhou.substack.com/p/podcast-ep-01-mark-grimshaw-aagaard">在 Substack 上阅读与订阅 &rarr;</a></p>
   </div>
 </div>
