@@ -18,7 +18,7 @@ keywords: "podcast, episode 2, 林莉, Lin Li, 缓慢的归乡"
 @media (max-width: 560px) { .podcast-player { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
 </style>
 <div class="podcast-player">
-  <img class="pp-art" alt="" src="https://substackcdn.com/feed/podcast/12921404/post/230023622/e9fadc25b2e652bc5678104f5820ffa9.jpg" alt="" >
+  <img class="pp-art" alt="" src="https://substackcdn.com/feed/podcast/12921404/post/230023622/e9fadc25b2e652bc5678104f5820ffa9.jpg">
   <div class="pp-body">
     <p class="pp-title">AI 与文学性</p>
     <p class="pp-show">缓慢的归乡 &middot; 1:45:39</p>

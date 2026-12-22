@@ -18,7 +18,7 @@ keywords: "podcast, episode 1, mark grimshaw-aagaard"
 @media (max-width: 560px) { .podcast-player { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
 </style>
 <div class="podcast-player">
-  <img class="pp-art" alt="" src="https://substackcdn.com/feed/podcast/12921404/post/230024163/1f0f074fae73a083d66e43be96f16ce9.jpg" alt="" >
+  <img class="pp-art" alt="" src="https://substackcdn.com/feed/podcast/12921404/post/230024163/1f0f074fae73a083d66e43be96f16ce9.jpg">
   <div class="pp-body">
     <p class="pp-title">Mark Grimshaw-Aagaard</p>
     <p class="pp-show">Meetings with Remarkable Humans &middot; 2:34:39</p>

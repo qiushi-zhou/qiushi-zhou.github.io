@@ -18,7 +18,7 @@ keywords: "podcast, episode 3, Theory as Organon, panel discussion, HCI theory, 
 @media (max-width: 560px) { .podcast-player { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
 </style>
 <div class="podcast-player">
-  <img class="pp-art" alt="" src="https://substackcdn.com/feed/podcast/12921404/post/230025013/f301dc1726555b0866122025662b9d6f.jpg" alt="" >
+  <img class="pp-art" alt="" src="https://substackcdn.com/feed/podcast/12921404/post/230025013/f301dc1726555b0866122025662b9d6f.jpg">
   <div class="pp-body">
     <p class="pp-title">Theory as Organon — Panel Discussion & Q&A</p>
     <p class="pp-show">Meetings with Remarkable Humans &middot; 1:28:49</p>
