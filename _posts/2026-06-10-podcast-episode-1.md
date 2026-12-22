@@ -8,9 +8,9 @@ keywords: "podcast, episode 1, mark grimshaw-aagaard"
 
 <style>
 .substack-embed { width: 100%; border: 1px solid #EEE; background: #fff; display: block; }
-iframe.substack-embed { height: 700px; }
-@media (max-width: 900px) { iframe.substack-embed { height: 760px; } }
-@media (max-width: 640px) { iframe.substack-embed { height: 870px; } }
+iframe.substack-embed { height: 690px; }
+@media (max-width: 1000px) { iframe.substack-embed { height: 740px; } }
+@media (max-width: 640px) { iframe.substack-embed { height: 850px; } }
 </style>
 <iframe class="substack-embed" src="https://qiushizhou.substack.com/embed/p/podcast-ep-01-mark-grimshaw-aagaard" frameborder="0" scrolling="no" title="Mark Grimshaw-Aagaard" loading="lazy"></iframe>
 
