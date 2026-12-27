@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Embodied Technicity · 具身本能 — Research Group at HKUST(GZ)</title>
-  <meta name="description" content="Embodied Technicity (具身本能) Research Group led by Qiushi Zhou at HKUST(GZ), Thrust of Computational Media and Arts & Internet of Things. Spatial interaction techniques, philosophy of technology, and general organology in HCI." />
-  <meta property="og:title" content="Embodied Technicity · 具身本能 — Research Group at HKUST(GZ)" />
-  <meta property="og:description" content="Uniting Simondon’s philosophy of technology and Activity Theory with spatial interaction engineering to build systems genuinely compatible with evolving human skill." />
+  <title>ETIO · 具身本能实验室 — Embodied Technicity and Interactive Organology | HKUST(GZ)</title>
+  <meta name="description" content="ETIO — Embodied Technicity and Interactive Organology (具身本能实验室), led by Qiushi Zhou at HKUST(GZ), Thrust of Computational Media and Arts & Internet of Things." />
+  <meta property="og:title" content="ETIO · 具身本能实验室 — Embodied Technicity and Interactive Organology" />
+  <meta property="og:description" content="Investigating the root sensorimotor and organological mechanisms of human–computer interaction at HKUST(GZ)." />
   <meta property="og:url" content="https://qiushi-zhou.github.io/group/" />
   <meta property="og:image" content="https://qiushi-zhou.github.io/assets/images/group/qiushi.png" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230F0F0F'/%3E%3Cline x1='16' y1='14' x2='16' y2='50' stroke='%23F5F5F5' stroke-width='3.2'/%3E%3Ccircle cx='16' cy='14' r='2.5' fill='%23F5F5F5'/%3E%3Ccircle cx='16' cy='50' r='2.5' fill='%23F5F5F5'/%3E%3Ccircle cx='43' cy='32' r='14' fill='none' stroke='%23F5F5F5' stroke-width='2.8'/%3E%3Cpath d='M 16 32 C 24 17, 35 17, 43 32 C 35 47, 24 47, 16 32 Z' fill='none' stroke='%23B22D35' stroke-width='2.2'/%3E%3Ccircle cx='43' cy='32' r='3' fill='%23B22D35'/%3E%3C/svg%3E" />
 
   <script>
     /* Set theme (pure white / pure black) and language before first paint to prevent flash */
@@ -216,7 +217,7 @@
     }
 
     /* ==========================================================================
-       Masthead — Non-Boxy Literary & Calligraphic Display Typography
+       Masthead — ETIO Constitutive Loop Emblem + Architectural Wordmark & Gloss
        ========================================================================== */
     .masthead {
       text-align: center;
@@ -231,53 +232,44 @@
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--accent);
-      margin: 0 0 1.35rem;
+      margin: 0 0 1.4rem;
     }
 
     .title-lockup {
       margin: 0;
       color: var(--ink);
       font-weight: 400;
-      line-height: 1.15;
+      line-height: 1.2;
     }
 
-    .title-en-primary {
+    .etio-logo-svg {
       display: block;
-      font-family: var(--font-display-en);
-      font-weight: 400;
-      font-size: clamp(2.75rem, 5.8vw, 4.35rem);
-      letter-spacing: 0.015em;
+      width: 100%;
+      max-width: 410px;
+      height: auto;
+      margin: 0 auto 0.85rem;
     }
 
-    .title-zh-sub {
-      display: inline-block;
-      margin-top: 0.45rem;
+    .lab-name-zh {
+      display: block;
       font-family: var(--font-display-zh);
       font-weight: 400;
-      font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+      font-size: clamp(1.45rem, 2.7vw, 1.95rem);
       letter-spacing: 0.28em;
       padding-left: 0.28em;
-      color: var(--ink-body);
+      color: var(--ink);
+      margin-top: 0.25rem;
     }
 
-    .title-zh-primary {
+    .lab-name-en {
       display: block;
-      font-family: var(--font-display-zh);
-      font-weight: 400;
-      font-size: clamp(2.4rem, 5vw, 3.7rem);
-      letter-spacing: 0.26em;
-      padding-left: 0.26em;
-    }
-
-    .title-en-sub {
-      display: inline-block;
-      margin-top: 0.45rem;
       font-family: var(--font-display-en);
       font-style: italic;
       font-weight: 400;
-      font-size: clamp(1.45rem, 2.6vw, 1.95rem);
+      font-size: clamp(1.2rem, 2.2vw, 1.55rem);
       letter-spacing: 0.02em;
       color: var(--ink-body);
+      margin-top: 0.35rem;
     }
 
     .masthead-rule-mark {
@@ -285,24 +277,36 @@
       width: 28px;
       height: 1px;
       background-color: var(--accent);
-      margin: 1.25rem auto 1.1rem;
+      margin: 1.25rem auto 1.25rem;
     }
 
-    .subtitle {
+    .etymology-note {
+      max-width: 740px;
       margin: 0 auto;
-      max-width: 660px;
+      padding: 0.95rem 1.25rem;
+      background-color: var(--surface);
+      border: 1px solid var(--rule);
+      border-left: 2px solid var(--accent);
+      text-align: left;
       font-family: var(--font-serif);
-      font-style: italic;
-      font-weight: 300;
-      font-size: 1.05rem;
+      font-size: 0.92rem;
+      line-height: 1.78;
       color: var(--muted);
-      line-height: 1.6;
     }
 
-    html[data-lang="zh"] .subtitle {
-      font-style: normal;
-      font-size: 0.96rem;
-      letter-spacing: 0.04em;
+    html[data-lang="zh"] .etymology-note {
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      line-height: 1.85;
+    }
+
+    .etymology-note strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .etymology-note em {
+      color: var(--ink-body);
     }
 
     /* Shared Section Index & Header */
@@ -1131,7 +1135,7 @@
 
   <main class="page-wrap">
 
-    <!-- Masthead -->
+    <!-- Masthead: Concept II Emblem + Concept I All-Caps Drafted ET · I/O Wordmark -->
     <header class="masthead">
       <p class="eyebrow">
         <span class="en">HKUST(GZ) · Information Hub · Computational Media &amp; Arts × Internet of Things</span>
@@ -1139,22 +1143,74 @@
       </p>
 
       <h1 class="title-lockup">
-        <span class="en">
-          <span class="title-en-primary">Embodied Technicity</span>
-          <span class="title-zh-sub">具身本能</span>
-        </span>
-        <span class="zh">
-          <span class="title-zh-primary">具身本能</span>
-          <span class="title-en-sub">Embodied Technicity</span>
-        </span>
+        <svg class="etio-logo-svg" viewBox="0 0 400 92" role="img" aria-label="ETIO — Embodied Technicity and Interactive Organology">
+          <!-- Left: Concept II Constitutive Loop Emblem (I + crimson transduction loop + O) -->
+          <g>
+            <line x1="36" y1="20" x2="36" y2="72" stroke="var(--ink)" stroke-width="2.8" />
+            <circle cx="36" cy="20" r="2.4" fill="var(--ink)" />
+            <circle cx="36" cy="72" r="2.4" fill="var(--ink)" />
+            <circle cx="78" cy="46" r="23" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="136 9" stroke-dashoffset="-20" />
+            <path d="M 36 46 C 49 22, 65 22, 78 46 C 65 70, 49 70, 36 46 Z" fill="none" stroke="var(--accent)" stroke-width="1.75" />
+            <circle cx="78" cy="46" r="3.2" fill="var(--accent)" />
+          </g>
+
+          <!-- Vertical Hairline Divider -->
+          <line x1="125" y1="18" x2="125" y2="74" stroke="var(--rule)" stroke-width="1.1" />
+
+          <!-- Right: Concept I Architectural Letterforms in Uniform Uppercase ET · I/O -->
+          <!-- E -->
+          <g>
+            <line x1="154" y1="20" x2="154" y2="72" stroke="var(--ink)" stroke-width="2.9" />
+            <line x1="148.5" y1="20" x2="154" y2="20" stroke="var(--ink)" stroke-width="1.3" />
+            <line x1="148.5" y1="72" x2="154" y2="72" stroke="var(--ink)" stroke-width="1.3" />
+            <line x1="154" y1="20.8" x2="183" y2="20.8" stroke="var(--ink)" stroke-width="2.2" />
+            <line x1="183" y1="20" x2="183" y2="26.5" stroke="var(--ink)" stroke-width="1.3" />
+            <line x1="154" y1="45" x2="177" y2="45" stroke="var(--ink)" stroke-width="2.0" />
+            <line x1="177" y1="41.2" x2="177" y2="48.8" stroke="var(--ink)" stroke-width="1.25" />
+            <line x1="154" y1="71.2" x2="184" y2="71.2" stroke="var(--ink)" stroke-width="2.2" />
+            <line x1="184" y1="65.5" x2="184" y2="72" stroke="var(--ink)" stroke-width="1.3" />
+          </g>
+
+          <!-- T -->
+          <g>
+            <line x1="201" y1="20.8" x2="237" y2="20.8" stroke="var(--ink)" stroke-width="2.2" />
+            <line x1="201" y1="20" x2="201" y2="26.5" stroke="var(--ink)" stroke-width="1.3" />
+            <line x1="237" y1="20" x2="237" y2="26.5" stroke="var(--ink)" stroke-width="1.3" />
+            <line x1="219" y1="20.8" x2="219" y2="72" stroke="var(--ink)" stroke-width="2.9" />
+            <line x1="212" y1="72" x2="226" y2="72" stroke="var(--ink)" stroke-width="1.3" />
+          </g>
+
+          <!-- Subtle Crimson Coupling Dot (ET · IO) -->
+          <circle cx="256" cy="46" r="2.7" fill="var(--accent)" />
+
+          <!-- I -->
+          <g>
+            <line x1="278" y1="20" x2="278" y2="72" stroke="var(--ink)" stroke-width="2.9" />
+            <line x1="271" y1="20" x2="285" y2="20" stroke="var(--ink)" stroke-width="1.3" />
+            <line x1="271" y1="72" x2="285" y2="72" stroke="var(--ink)" stroke-width="1.3" />
+          </g>
+
+          <!-- Subtle Crimson Slash (I/O) -->
+          <line x1="292" y1="73" x2="306" y2="19" stroke="var(--accent)" stroke-width="1.25" opacity="0.88" />
+
+          <!-- Open-Loop Geometric O -->
+          <circle cx="340" cy="46" r="25.5" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-dasharray="151 9" stroke-dashoffset="-20" />
+        </svg>
+
+        <span class="lab-name-zh">具身本能实验室</span>
+        <span class="lab-name-en">Embodied Technicity and Interactive Organology</span>
       </h1>
 
       <span class="masthead-rule-mark" aria-hidden="true"></span>
 
-      <p class="subtitle">
-        <span class="en">Spatial Interaction Techniques, Philosophy of Technology, and General Organology in HCI</span>
-        <span class="zh">空间交互技术、技术哲学与人机交互一般器官学研究组</span>
-      </p>
+      <div class="etymology-note">
+        <span class="en">
+          <strong>ETIO</strong> — <strong>E</strong>mbodied <strong>T</strong>echnicity <em>and</em> <strong>I</strong>nteractive <strong>O</strong>rganology. Echoing <em>etiology</em> (αἰτιολογία, the study of root causes and generative mechanisms), the name couples Latin <em>et</em> (“and”) with computing’s elemental <em>I/O</em> (input/output): investigating how sensorimotor input and constitutive feedback co-individuate into functional organs, while—in Bernard Stiegler’s pharmacological sense—examining how technical interfaces act simultaneously as <em>poison</em> (behavioral capture and deskilling) and <em>remedy</em> (cultivating bodily <em>savoir-faire</em> and agency).
+        </span>
+        <span class="zh">
+          <strong>ETIO · 具身本能实验室</strong> —— <strong>E</strong>mbodied <strong>T</strong>echnicity <em>and</em> <strong>I</strong>nteractive <strong>O</strong>rganology（具身技术性与交互器官学）。缩写取医学与哲学中 <em>etiology</em>（病因学／本源机制研究）之谐音：字形上将拉丁语连词 <em>et</em>（“与／耦合”）同计算的底层单元 <em>I/O</em>（输入／输出）相连，追问离散的输入与输出如何在身体行动中具体化为“功能器官”；同时在斯蒂格勒的技术药理学（<em>pharmakon</em>）意义上，揭示技术界面何以同时作为消解身体技艺的“毒药”与滋养个体化的“解药”。
+        </span>
+      </div>
     </header>
 
     <!-- Section 01: Core Theme & Organological Triad Diagram -->
@@ -1215,8 +1271,8 @@
         </div>
       </div>
 
-      <!-- Organological Triad Schematic -->
-      <aside class="triad-card" aria-label="Organological Triad Diagram">
+      <!-- Constitutive Loop Schematic (Morphology of the ETIO Emblem) -->
+      <aside class="triad-card" aria-label="Functional Organ Constitutive Loop Diagram">
         <div class="triad-head">
           <span>
             <span class="en">Functional Organ as Unit of Analysis and Design</span>
@@ -1224,40 +1280,79 @@
           </span>
         </div>
 
-        <!-- English SVG -->
-        <svg class="triad-svg en" viewBox="0 0 360 220" role="img" aria-label="Bodily Capacity, Technical Mechanism, and Associated Milieu connected in a constitutive loop">
-          <ellipse cx="180" cy="116" rx="146" ry="74" fill="none" stroke="var(--rule)" stroke-dasharray="3 3" stroke-width="1.2" />
-          <line x1="68" y1="60" x2="292" y2="60" stroke="var(--accent)" stroke-width="1.4" />
-          <line x1="68" y1="60" x2="180" y2="176" stroke="var(--accent)" stroke-width="1.4" />
-          <line x1="292" y1="60" x2="180" y2="176" stroke="var(--accent)" stroke-width="1.4" />
-          <circle cx="68" cy="60" r="5.5" fill="var(--bg)" stroke="var(--accent)" stroke-width="2.2" />
-          <circle cx="292" cy="60" r="5.5" fill="var(--bg)" stroke="var(--accent)" stroke-width="2.2" />
-          <circle cx="180" cy="176" r="5.5" fill="var(--accent)" />
-          <text x="68" y="36" text-anchor="middle" fill="var(--ink)" font-size="12" font-family="IBM Plex Mono, monospace">Bodily Capacity</text>
-          <text x="292" y="36" text-anchor="middle" fill="var(--ink)" font-size="12" font-family="IBM Plex Mono, monospace">Technical Mechanism</text>
-          <text x="180" y="204" text-anchor="middle" fill="var(--accent)" font-size="12" font-weight="500" font-family="IBM Plex Mono, monospace">Associated Milieu</text>
-          <text x="180" y="88" text-anchor="middle" fill="var(--muted)" font-size="11" font-family="IBM Plex Mono, monospace">Constitutive</text>
-          <text x="180" y="104" text-anchor="middle" fill="var(--muted)" font-size="11" font-family="IBM Plex Mono, monospace">Sensorimotor Loop</text>
+        <!-- English SVG: Constitutive Loop Emblem Morphology -->
+        <svg class="triad-svg en" viewBox="0 0 380 232" role="img" aria-label="Embodied Technicity (I) and Technical Mechanism (O) coupled via Interaction (I/O) into a Functional Organ within an Associated Milieu">
+          <!-- Emergent Functional Organ Header -->
+          <text x="190" y="19" text-anchor="middle" fill="var(--accent)" font-size="11" font-weight="500" letter-spacing="1.4" font-family="IBM Plex Mono, monospace">FUNCTIONAL ORGAN</text>
+
+          <!-- Dashed Associated Milieu Field -->
+          <rect x="14" y="30" width="352" height="168" rx="22" fill="none" stroke="var(--rule)" stroke-dasharray="3 3" stroke-width="1.2" />
+
+          <!-- Left Pole (I): Embodied Technicity -->
+          <text x="86" y="53" text-anchor="middle" fill="var(--ink)" font-size="11.5" font-family="IBM Plex Mono, monospace">Embodied Technicity</text>
+          <line x1="86" y1="74" x2="86" y2="158" stroke="var(--ink)" stroke-width="3.2" />
+          <circle cx="86" cy="74" r="3.1" fill="var(--ink)" />
+          <circle cx="86" cy="158" r="3.1" fill="var(--ink)" />
+          <text x="86" y="180" text-anchor="middle" fill="var(--muted)" font-size="10.5" font-family="IBM Plex Mono, monospace">I · Bodily Input</text>
+
+          <!-- Right Pole (O): Technical Mechanism & Output -->
+          <text x="272" y="53" text-anchor="middle" fill="var(--ink)" font-size="11.5" font-family="IBM Plex Mono, monospace">Technical Mechanism</text>
+          <circle cx="272" cy="116" r="41" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-dasharray="242 15" stroke-dashoffset="-30" />
+          <circle cx="272" cy="116" r="4.2" fill="var(--accent)" />
+          <text x="272" y="180" text-anchor="middle" fill="var(--muted)" font-size="10.5" font-family="IBM Plex Mono, monospace">O · Constitutive Output</text>
+
+          <!-- Crimson Constitutive Loop (Concept II Emblem Curve coupling I and O) -->
+          <path d="M 86 116 C 124 62, 234 62, 272 116 C 234 170, 124 170, 86 116 Z" fill="none" stroke="var(--accent)" stroke-width="1.65" />
+          <!-- Subtle directional ticks along upper (I -> O) and lower (O -> I) arcs -->
+          <polyline points="174,72 180,75.5 174,79" fill="none" stroke="var(--accent)" stroke-width="1.35" />
+          <polyline points="182,153 176,156.5 182,160" fill="none" stroke="var(--accent)" stroke-width="1.35" />
+
+          <!-- Unobstructed Lens Cavity Label: Interaction (I/O) -->
+          <text x="157" y="112" text-anchor="middle" fill="var(--accent)" font-size="11" font-weight="500" font-family="IBM Plex Mono, monospace">Interaction (I/O)</text>
+          <text x="157" y="126" text-anchor="middle" fill="var(--muted)" font-size="10.5" font-family="IBM Plex Mono, monospace">Constitutive Loop</text>
+
+          <!-- Bottom Milieu Label -->
+          <text x="190" y="218" text-anchor="middle" fill="var(--muted)" font-size="11" font-family="IBM Plex Mono, monospace">Associated Milieu (Condition &amp; Product)</text>
         </svg>
 
-        <!-- Chinese SVG -->
-        <svg class="triad-svg zh" viewBox="0 0 360 220" role="img" aria-label="身体能力、技术机制与关联环境的构成性感知运动回路">
-          <ellipse cx="180" cy="116" rx="146" ry="74" fill="none" stroke="var(--rule)" stroke-dasharray="3 3" stroke-width="1.2" />
-          <line x1="68" y1="60" x2="292" y2="60" stroke="var(--accent)" stroke-width="1.4" />
-          <line x1="68" y1="60" x2="180" y2="176" stroke="var(--accent)" stroke-width="1.4" />
-          <line x1="292" y1="60" x2="180" y2="176" stroke="var(--accent)" stroke-width="1.4" />
-          <circle cx="68" cy="60" r="5.5" fill="var(--bg)" stroke="var(--accent)" stroke-width="2.2" />
-          <circle cx="292" cy="60" r="5.5" fill="var(--bg)" stroke="var(--accent)" stroke-width="2.2" />
-          <circle cx="180" cy="176" r="5.5" fill="var(--accent)" />
-          <text x="68" y="36" text-anchor="middle" fill="var(--ink)" font-size="13" font-family="PingFang SC, Noto Sans SC, sans-serif">身体能力</text>
-          <text x="292" y="36" text-anchor="middle" fill="var(--ink)" font-size="13" font-family="PingFang SC, Noto Sans SC, sans-serif">技术机制</text>
-          <text x="180" y="204" text-anchor="middle" fill="var(--accent)" font-size="13" font-weight="500" font-family="PingFang SC, Noto Sans SC, sans-serif">关联环境 · Milieu</text>
-          <text x="180" y="95" text-anchor="middle" fill="var(--muted)" font-size="11.5" font-family="PingFang SC, Noto Sans SC, sans-serif">构成性感知—运动回路</text>
+        <!-- Chinese SVG: Constitutive Loop Emblem Morphology -->
+        <svg class="triad-svg zh" viewBox="0 0 380 232" role="img" aria-label="具身技术性（I）与技术机制（O）经由交互耦合（I/O）在关联环境中构成功能器官">
+          <!-- Emergent Functional Organ Header -->
+          <text x="190" y="19" text-anchor="middle" fill="var(--accent)" font-size="12" font-weight="500" letter-spacing="1" font-family="PingFang SC, Noto Sans SC, sans-serif">功能器官 · Functional Organ</text>
+
+          <!-- Dashed Associated Milieu Field -->
+          <rect x="14" y="30" width="352" height="168" rx="22" fill="none" stroke="var(--rule)" stroke-dasharray="3 3" stroke-width="1.2" />
+
+          <!-- Left Pole (I): Embodied Technicity -->
+          <text x="86" y="54" text-anchor="middle" fill="var(--ink)" font-size="12.5" font-family="PingFang SC, Noto Sans SC, sans-serif">具身技术性</text>
+          <line x1="86" y1="74" x2="86" y2="158" stroke="var(--ink)" stroke-width="3.2" />
+          <circle cx="86" cy="74" r="3.1" fill="var(--ink)" />
+          <circle cx="86" cy="158" r="3.1" fill="var(--ink)" />
+          <text x="86" y="180" text-anchor="middle" fill="var(--muted)" font-size="11" font-family="PingFang SC, Noto Sans SC, sans-serif">I · 身体行动输入</text>
+
+          <!-- Right Pole (O): Technical Mechanism & Output -->
+          <text x="272" y="54" text-anchor="middle" fill="var(--ink)" font-size="12.5" font-family="PingFang SC, Noto Sans SC, sans-serif">技术机制</text>
+          <circle cx="272" cy="116" r="41" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-dasharray="242 15" stroke-dashoffset="-30" />
+          <circle cx="272" cy="116" r="4.2" fill="var(--accent)" />
+          <text x="272" y="180" text-anchor="middle" fill="var(--muted)" font-size="11" font-family="PingFang SC, Noto Sans SC, sans-serif">O · 构成性反馈输出</text>
+
+          <!-- Crimson Constitutive Loop (Concept II Emblem Curve coupling I and O) -->
+          <path d="M 86 116 C 124 62, 234 62, 272 116 C 234 170, 124 170, 86 116 Z" fill="none" stroke="var(--accent)" stroke-width="1.65" />
+          <!-- Subtle directional ticks -->
+          <polyline points="174,72 180,75.5 174,79" fill="none" stroke="var(--accent)" stroke-width="1.35" />
+          <polyline points="182,153 176,156.5 182,160" fill="none" stroke="var(--accent)" stroke-width="1.35" />
+
+          <!-- Unobstructed Lens Cavity Label: Interaction (I/O) -->
+          <text x="157" y="112" text-anchor="middle" fill="var(--accent)" font-size="12" font-weight="500" font-family="PingFang SC, Noto Sans SC, sans-serif">交互耦合 (I/O)</text>
+          <text x="157" y="127" text-anchor="middle" fill="var(--muted)" font-size="10.5" font-family="PingFang SC, Noto Sans SC, sans-serif">构成性感知—运动回路</text>
+
+          <!-- Bottom Milieu Label -->
+          <text x="190" y="218" text-anchor="middle" fill="var(--muted)" font-size="11.5" font-family="PingFang SC, Noto Sans SC, sans-serif">关联环境 · Associated Milieu</text>
         </svg>
 
         <p class="triad-caption">
-          <span class="en">Remove the associated milieu and an interaction technique dissolves back into raw sensor signal; functional organs emerge only across all three poles.</span>
-          <span class="zh">脱离关联环境，交互技术便退化为孤立的传感信号；唯有身体能力、技术机制与关联环境三极耦合，才构成可习得、可调校的功能器官。</span>
+          <span class="en">Rather than a linear I/O pipeline, human embodied technicity (<em>I</em>) and open technical mechanisms (<em>O</em>) weave through a constitutive sensorimotor loop within an associated milieu to form a tunable functional organ.</span>
+          <span class="zh">交互并非单向信号管道：人的具身技术性（<em>I</em>）与保留调校余地的技术机制（<em>O</em>）在关联环境中经由构成性回路（<em>et · I/O</em>）双向编织，生成可习得、可调校的功能器官。</span>
         </p>
       </aside>
     </section>
@@ -1696,15 +1791,15 @@
           </article>
 
           <article class="person" id="qijing-li">
-            <a class="portrait" href="https://zoeliswork.persona.co/bio" target="_blank" rel="noopener" aria-label="Qijing (Zoe) Li website">
-              <span class="portrait-initials" aria-hidden="true">QL</span>
-              <img src="/assets/images/group/qijing-li.jpeg?v=2" alt="Qijing (Zoe) Li 李启菁" loading="lazy" style="object-position: left center;" onerror="this.remove()" />
+            <a class="portrait" href="https://zoeliswork.persona.co/bio" target="_blank" rel="noopener" aria-label="Zoe Qi-Jing Li website">
+              <span class="portrait-initials" aria-hidden="true">ZL</span>
+              <img src="/assets/images/group/qijing-li.jpeg?v=2" alt="Zoe Qi-Jing Li 李启菁" loading="lazy" style="object-position: left center;" onerror="this.remove()" />
             </a>
             <div class="person-body">
               <h5 class="person-name">
                 <a class="ext-link" href="https://zoeliswork.persona.co/bio" target="_blank" rel="noopener">
-                  <span class="en">Qijing (Zoe) Li <span class="alt-name">李启菁</span></span>
-                  <span class="zh">李启菁 <span class="alt-name">Qijing (Zoe) Li</span></span>
+                  <span class="en">Zoe Qi-Jing Li <span class="alt-name">李启菁</span></span>
+                  <span class="zh">李启菁 <span class="alt-name">Zoe Qi-Jing Li</span></span>
                 </a>
               </h5>
               <p class="person-keywords">
@@ -1916,7 +2011,7 @@
       </div>
 
       <div class="foot-note">
-        <span>Embodied Technicity · 具身本能 · HKUST(GZ), Nansha, Guangzhou</span>
+        <span>ETIO · Embodied Technicity and Interactive Organology · 具身本能实验室 · HKUST(GZ)</span>
         <span><a href="/">qiushi-zhou.github.io</a></span>
       </div>
     </footer>

@@ -9,7 +9,7 @@ Drop 3:4 portrait images (`JPEG` or `WebP`, recommended `480 × 640 px` or large
 - `alex.jpeg` — Alexander Bie https://scholar.google.com/citations?user=u_gpRfAAAAAJ&hl=da
 - `shuyue.jpg` — 李姝玥 Shuyue Li
 - `zhihua-zhong.png` — 钟智华 Zhihua Zhong https://isaac-paradox.github.io/
-- `qijing-li.jpeg` — 李启菁 Qijing (Zoe) Li https://zoeliswork.persona.co/bio
+- `qijing-li.jpeg` — 李启菁 Zoe Qi-Jing Li https://zoeliswork.persona.co/bio
 - `shuqi.jpeg` — 夏书淇 Shuqi Xia https://scholar.google.com/citations?user=CU0y-NEAAAAJ&hl=zh-CN
 - `yangyang.jpg` — 何杨炀 Yangyang He https://yang-yang-he.com/
 - `jinda-yang.jpg` — 杨金达 Jinda Yang
