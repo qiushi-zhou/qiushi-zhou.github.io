@@ -3,16 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>ETIO · 具身本能实验室 — Embodied Technicity &amp; Interactive Organology | HKUST(GZ)</title>
-  <meta name="description" content="ETIO — Embodied Technicity &amp; Interactive Organology (具身本能实验室), led by Qiushi Zhou at HKUST(GZ), Thrust of Computational Media and Arts &amp; Internet of Things." />
-  <meta property="og:title" content="ETIO · 具身本能实验室 — Embodied Technicity &amp; Interactive Organology" />
-  <meta property="og:description" content="Investigating the root sensorimotor and organological mechanisms of human–computer interaction at HKUST(GZ)." />
+  <title>ETIO · 具身本能研究组 — Embodied Technicity / Interactive Organology</title>
+  <meta name="description" content="ETIO — Embodied Technicity / Interactive Organology (具身本能研究组), led by Qiushi Zhou at Information Hub, HKUST(GZ)." />
+  <meta property="og:title" content="ETIO — Embodied Technicity / Interactive Organology" />
+  <meta property="og:description" content="Investigating the root sensorimotor and organological mechanisms of human–computer interaction at Information Hub, HKUST(GZ)." />
   <meta property="og:url" content="https://qiushi-zhou.github.io/group/" />
   <meta property="og:image" content="https://qiushi-zhou.github.io/assets/images/group/qiushi.png" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0D0C'/%3E%3Crect x='9' y='13' width='3.5' height='38' fill='%23F2F0EA'/%3E%3Cpolygon points='17,22 31,17 36,22 22,27' fill='none' stroke='%23F2F0EA' stroke-width='1.4'/%3E%3Cpolygon points='17,33 31,28 36,33 22,38' fill='none' stroke='%23D6372E' stroke-width='1.6'/%3E%3Cpolygon points='17,44 31,39 36,44 22,49' fill='%23E0A832'/%3E%3Ccircle cx='48' cy='32' r='10.5' fill='none' stroke='%23F2F0EA' stroke-width='2.4' stroke-dasharray='4.3 2.3'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0D0C'/%3E%3Cpolygon points='8,44 33,34 52,42 27,52' fill='%23E0A832'/%3E%3Cpolygon points='11,34 36,24 55,32 30,42' fill='none' stroke='%23D6372E' stroke-width='1.8'/%3E%3Cpolygon points='14,24 39,14 58,22 33,32' fill='none' stroke='%23F2F0EA' stroke-width='1.2' stroke-dasharray='2.5 2.5'/%3E%3Crect x='22' y='11' width='4.2' height='42' fill='%23F2F0EA'/%3E%3Ccircle cx='46' cy='33' r='11' fill='none' stroke='%23F2F0EA' stroke-width='2.6' stroke-dasharray='4.3 2.6'/%3E%3C/svg%3E" />
 
   <script>
-    /* Set theme (Day Gallery / Night Proun Room) and language before first paint to prevent flash */
     (function () {
       try {
         var params = new URLSearchParams(window.location.search);
@@ -36,8 +35,7 @@
 
   <style>
     /* ==========================================================================
-       ETIO — El Lissitzky Proun Architectural System (Proposal II)
-       7-Step Neutral Relief Scale + Surgical Vermilion + Oxidized Ochre-Yellow
+       ETIO — Spatial Relief System (Day Gallery / Night Room)
        ========================================================================== */
     :root,
     :root[data-theme="light"] {
@@ -78,7 +76,6 @@
       --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
     }
 
-    /* Bilingual Visibility */
     html[data-lang="en"] .zh { display: none !important; }
     html[data-lang="zh"] .en { display: none !important; }
 
@@ -116,7 +113,6 @@
       outline-offset: 2px;
     }
 
-    /* Draftsman Rulers & Axonometric Background Grid */
     .ruler-h {
       height: 10px;
       background: repeating-linear-gradient(90deg, var(--ink) 0px, var(--ink) 1px, transparent 1px, transparent 12px);
@@ -136,7 +132,6 @@
       background-size: 40px 40px;
     }
 
-    /* Architectural Overshoot Corner Hairlines */
     .overshoot {
       position: relative;
     }
@@ -270,7 +265,7 @@
     }
 
     /* ==========================================================================
-       Outer Proun Shell (Left Calibrated Millimeter Spine + Main Content)
+       Outer Shell (Left Calibrated Millimeter Spine + Main Content)
        ========================================================================== */
     .proun-shell {
       max-width: 1280px;
@@ -331,7 +326,7 @@
     }
 
     /* ==========================================================================
-       Hero Stage: Centered Tri-Strata Proun Masthead + Optical Video & Organ Deck
+       Hero Stage: Centered Masthead + Secondary Video Loop & Protagonist Organ Deck
        ========================================================================== */
     .hero-frame {
       border: 1px solid var(--ink);
@@ -389,14 +384,14 @@
       background-color: var(--bg);
       border: 1px solid var(--ink);
       box-shadow: 9px 9px 0 var(--g2);
-      padding: 1.65rem 2rem 1.5rem;
+      padding: 1.65rem 2rem 1.55rem;
       text-align: center;
     }
 
     .etio-logo-svg {
       display: block;
       width: 100%;
-      max-width: 410px;
+      max-width: 395px;
       height: auto;
       margin: 0 auto;
     }
@@ -405,138 +400,80 @@
       margin: 0.9rem 0 0;
       font-family: var(--font-geo);
       font-weight: 700;
-      font-size: clamp(1.32rem, 2.25vw, 1.82rem);
-      line-height: 1.25;
-      letter-spacing: 0.03em;
+      font-size: clamp(1.38rem, 2.3vw, 1.9rem);
+      line-height: 1.2;
+      letter-spacing: 0.04em;
       color: var(--ink);
     }
 
     html[data-lang="zh"] .lab-title-primary {
       letter-spacing: 0.16em;
       padding-left: 0.16em;
-      font-size: clamp(1.45rem, 2.4vw, 1.95rem);
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
     }
 
     .lab-title-secondary {
-      margin: 0.3rem 0 0;
+      margin: 0.35rem 0 0;
       font-family: var(--font-geo);
       font-weight: 500;
-      font-size: clamp(0.88rem, 1.3vw, 1.02rem);
-      letter-spacing: 0.08em;
+      font-size: clamp(0.88rem, 1.25vw, 1rem);
+      letter-spacing: 0.06em;
       color: var(--g3);
     }
 
-    /* Above-the-Fold Split: Left Optical Video Stage + Right Organ Schematic */
+    /* Above-the-Fold Split: Compact Left Silent Loop + Protagonist Right Functional Organ */
     .hero-deck {
       display: grid;
-      grid-template-columns: minmax(0, 1.36fr) minmax(0, 1fr);
+      grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.38fr);
     }
 
     .optical-col {
-      padding: 1.65rem;
+      padding: 1.5rem;
       border-right: 1px solid var(--ink);
       background-color: var(--paper);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 1.35rem;
+      gap: 1.2rem;
     }
 
-    .video-plinth {
-      background-color: #0D0D0C;
-      color: #F2F0EA;
-      border: 1px solid var(--ink);
-      box-shadow: 7px 7px 0 var(--g2);
-      display: flex;
-      flex-direction: column;
-    }
-
-    .video-topbar {
-      padding: 0.48rem 0.85rem;
-      border-bottom: 1px solid #282825;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      font-family: var(--font-mono);
-      font-size: 11px;
-      letter-spacing: 0.06em;
-    }
-
-    .video-rec-dot {
-      display: inline-block;
-      width: 7px;
-      height: 7px;
-      background-color: #D6372E;
-      margin-right: 0.45rem;
-    }
-
-    .video-viewport {
+    /* Silent Borderless 4:3 Motion Plate (Acts Purely Like an Animated Spatial GIF) */
+    .motion-plate {
       position: relative;
       width: 100%;
-      aspect-ratio: 16 / 9;
-      background-color: #050505;
+      aspect-ratio: 4 / 3;
+      background-color: #080808;
+      border: 1px solid var(--ink);
+      box-shadow: 5px 5px 0 var(--g2);
       overflow: hidden;
+      pointer-events: none;
+      user-select: none;
     }
 
-    .video-viewport iframe,
-    .video-viewport #etio-yt-player {
+    .motion-plate video {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
-      border: 0;
+      object-fit: cover;
       display: block;
-    }
-
-    .video-footbar {
-      padding: 0.45rem 0.85rem;
-      border-top: 1px solid #282825;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      font-family: var(--font-mono);
-      font-size: 11px;
-      color: #A09D94;
-    }
-
-    .video-ctrl-btn {
-      appearance: none;
-      background: transparent;
-      border: 1px solid #44433E;
-      color: #F2F0EA;
-      font-family: var(--font-mono);
-      font-size: 10.5px;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      padding: 0.18rem 0.55rem;
-      cursor: pointer;
-      transition: border-color 0.15s ease, background-color 0.15s ease;
-    }
-
-    .video-ctrl-btn:hover {
-      border-color: #D6372E;
-      background-color: #B8231B;
-      color: #FFFFFF;
+      pointer-events: none;
     }
 
     .thesis-box {
       background-color: var(--bg);
       border: 1px solid var(--hair);
       border-left: 3px solid var(--red);
-      padding: 1rem 1.15rem;
-      font-size: 0.96rem;
-      line-height: 1.8;
+      padding: 0.95rem 1.1rem;
+      font-size: 0.92rem;
+      line-height: 1.78;
       color: var(--ink);
     }
 
     html[data-lang="zh"] .thesis-box {
       font-family: var(--font-serif);
-      font-size: 0.95rem;
-      line-height: 1.9;
+      font-size: 0.93rem;
+      line-height: 1.88;
     }
 
     .thesis-box strong {
@@ -544,21 +481,25 @@
       border-bottom: 1px solid var(--red);
     }
 
-    /* Right Hero Column: Functional Organ Diagram + Bodily Action Note + Etymology */
+    /* Protagonist Right Column: Large Functional Organ Diagram + Bodily Action Note */
     .organ-col {
-      padding: 1.65rem;
+      padding: 1.75rem;
       background-color: var(--bg);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 1.15rem;
+      gap: 1.25rem;
     }
 
     .organ-diagram-box {
       border: 1px solid var(--ink);
       background-color: var(--paper);
-      padding: 0.9rem 0.85rem 0.75rem;
-      box-shadow: 5px 5px 0 var(--g1);
+      padding: 1.2rem 1.15rem 1rem;
+      box-shadow: 7px 7px 0 var(--g1);
+      flex: 1 1 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .triad-svg {
@@ -570,8 +511,8 @@
     .action-note {
       border: 1px solid var(--hair);
       background-color: var(--paper);
-      padding: 0.85rem 1rem;
-      font-size: 12.8px;
+      padding: 0.9rem 1.1rem;
+      font-size: 13px;
       line-height: 1.72;
       color: var(--g4);
     }
@@ -636,7 +577,7 @@
     }
 
     /* ==========================================================================
-       Proun Cantilevered Section Joint Headers
+       Cantilevered Section Joint Headers
        ========================================================================== */
     .proun-joint {
       display: flex;
@@ -693,7 +634,6 @@
       padding-bottom: 1px;
     }
 
-    /* Shared Proun Extruded Plinth Card */
     .proun-card {
       position: relative;
       background-color: var(--bg);
@@ -708,7 +648,7 @@
     }
 
     /* ==========================================================================
-       Section 01 — Public Discourse (3 Illustrated Proun Plinths)
+       Section 01 — Public Discourse
        ========================================================================== */
     .feature-grid {
       display: grid;
@@ -892,7 +832,7 @@
     }
 
     /* ==========================================================================
-       Section 02 — Selected Works Ledger (with Filter Tabs)
+       Section 02 — Selected Works Ledger
        ========================================================================== */
     .works-box {
       border: 1px solid var(--ink);
@@ -1026,7 +966,7 @@
     }
 
     /* ==========================================================================
-       Section 03 — Collective Directory (13 Proun Portrait Plinths)
+       Section 03 — Collective Directory
        ========================================================================== */
     .tier-group {
       margin-top: 2.1rem;
@@ -1068,7 +1008,7 @@
       grid-template-columns: 140px minmax(0, 1fr);
       gap: 1.5rem;
       padding: 1.25rem;
-      max-width: 780px;
+      max-width: 820px;
       align-items: start;
     }
 
@@ -1131,7 +1071,6 @@
       user-select: none;
     }
 
-    /* Day / Night B&W Tonal Masking + Full Color Hover Reveal */
     .portrait:has(img)::after {
       content: "";
       position: absolute;
@@ -1282,7 +1221,7 @@
     }
 
     /* ==========================================================================
-       Section 04 — Colophon / Prospective Members & Institutional Home
+       Section 04 — Colophon
        ========================================================================== */
     .colophon-box {
       border: 1px solid var(--ink);
@@ -1456,7 +1395,7 @@
 
       <div class="topbar-right">
         <nav class="topbar-nav" aria-label="Page sections">
-          <a href="#thesis"><span class="en">00 Thesis &amp; Stage</span><span class="zh">00 纲领与视场</span></a>
+          <a href="#thesis"><span class="en">00 Thesis</span><span class="zh">00 纲领与视场</span></a>
           <a href="#featured"><span class="en">01 Discourse</span><span class="zh">01 公共对话</span></a>
           <a href="#research"><span class="en">02 Works</span><span class="zh">02 文献档案</span></a>
           <a href="#people"><span class="en">03 People</span><span class="zh">03 研究团队</span></a>
@@ -1472,11 +1411,11 @@
   </header>
 
   <div class="proun-shell">
-    <!-- Left Calibrated Millimeter Scale Spine -->
+    <!-- Left Calibrated Millimeter Scale Spine (No "PROUN" label) -->
     <aside class="proun-spine" aria-hidden="true">
       <div class="proun-spine-ticks ruler-v"></div>
       <span class="spine-num">000</span>
-      <span class="spine-text spine-text--accent">ET·I/O · PROUN</span>
+      <span class="spine-text spine-text--accent">ET·I/O</span>
       <span class="spine-text">22°47′N 113°32′E</span>
       <span class="spine-num">360</span>
     </aside>
@@ -1484,14 +1423,13 @@
     <main class="page-main">
 
       <!-- ====================================================================
-           SECTION 00: CENTERED PROUN MASTHEAD + OPTICAL VIDEO & ORGAN DECK
+           SECTION 00: CENTERED MASTHEAD + SILENT LOOP & PROTAGONIST ORGAN DECK
            ==================================================================== -->
       <section id="thesis" class="hero-frame" aria-labelledby="lab-primary-title">
         <div class="ruler-h" aria-hidden="true"></div>
 
         <!-- Centered Tri-Strata Masthead Band -->
         <header class="masthead-band axon-grid" id="proun-masthead">
-          <!-- Subtle Proun Axonometric Construction Lines Behind Centered Plinth -->
           <svg class="masthead-bg-svg" viewBox="0 0 1180 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
             <g id="proun-layer-bg" style="transition: transform 0.14s ease-out;">
               <line x1="0" y1="115" x2="1180" y2="115" stroke="var(--hair)" stroke-width="0.75" />
@@ -1507,165 +1445,120 @@
 
           <!-- Left Flank: Activity Strata Key -->
           <div class="masthead-side">
-            <div><strong style="color:var(--ink);"><span class="en">ACTIVITY STRATA</span><span class="zh">活动理论三层级</span></strong></div>
+            <div><strong style="color:var(--ink);"><span class="en" data-slot="masthead.strata.heading.en">ACTIVITY STRATA</span><span class="zh" data-slot="masthead.strata.heading.zh">活动理论三层级</span></strong></div>
             <div>
               <span class="strata-tag">
                 <span class="strata-swatch" style="border:1.4px solid var(--ink);"></span>
-                <span class="en">III · Motive / Activity</span>
-                <span class="zh">III · 动机与活动 (Activity)</span>
+                <span class="en" data-slot="masthead.strata.top.en">III · Motive / Activity</span>
+                <span class="zh" data-slot="masthead.strata.top.zh">III · 动机与活动 (Activity)</span>
               </span>
             </div>
             <div>
               <span class="strata-tag">
                 <span class="strata-swatch" style="border:1.6px solid var(--red);"></span>
-                <span class="en">II · Goal / Bodily Action</span>
-                <span class="zh">II · 目标与身体行动 (Action)</span>
+                <span class="en" data-slot="masthead.strata.mid.en">II · Goal / Bodily Action</span>
+                <span class="zh" data-slot="masthead.strata.mid.zh">II · 目标与身体行动 (Action)</span>
               </span>
             </div>
             <div>
               <span class="strata-tag">
                 <span class="strata-swatch" style="background:var(--ochre);border:1px solid var(--ink);"></span>
-                <span class="en">I · Tacit Operation</span>
-                <span class="zh">I · 前反思操作 (Operation)</span>
+                <span class="en" data-slot="masthead.strata.bot.en">I · Tacit Operation</span>
+                <span class="zh" data-slot="masthead.strata.bot.zh">I · 前反思操作 (Operation)</span>
               </span>
             </div>
           </div>
 
-          <!-- Strictly Centered Logo & Complete Title -->
+          <!-- Strictly Centered Logo (Exact Proposal II minus filled red loop, yellow bottom layer, dashed O) & Title -->
           <div class="masthead-center overshoot">
-            <!-- Proposal II Logo: Clean I + 3-Layer Activity Structure (Ochre Bottom) + Dashed Generative O (Zero Filled Center Circle) -->
-            <svg class="etio-logo-svg" viewBox="0 0 440 104" role="img" aria-label="ETIO — Embodied Technicity &amp; Interactive Organology">
-              <!-- I: Clean Vertical Bodily Axis -->
-              <rect x="20" y="18" width="6" height="68" fill="var(--ink)" />
-              <line x1="15" y1="18" x2="31" y2="18" stroke="var(--ink)" stroke-width="1.5" />
-              <line x1="15" y1="86" x2="31" y2="86" stroke="var(--ink)" stroke-width="1.5" />
+            <svg class="etio-logo-svg" viewBox="0 0 420 102" role="img" aria-label="ETIO — Embodied Technicity Interactive Organology">
+              <!-- Three 30° Axonometric Strata: Operation (bottom yellow), Action (crimson middle), Activity/Motive (top dashed) -->
+              <polygon points="16,68 74,46 120,64 62,86" fill="var(--ochre)" stroke="var(--ink)" stroke-width="0.9" />
+              <polygon points="22,50 80,28 126,46 68,68" fill="none" stroke="var(--red)" stroke-width="1.4" />
+              <polygon points="28,32 86,10 132,28 74,50" fill="none" stroke="var(--ink)" stroke-width="1" stroke-dasharray="3 3" />
+              <!-- Bodily Axis (I) piercing vertically across all 3 strata -->
+              <rect x="48" y="14" width="7" height="72" fill="var(--ink)" />
+              <!-- Dashed Generative & Plastic Organ O (Filled red loop removed) -->
+              <circle cx="98" cy="50" r="21" fill="none" stroke="var(--ink)" stroke-width="3.6" stroke-dasharray="6.8 4.2" />
 
-              <!-- 3-Layer Activity Structure (Clean Parallel Spacing, Yellow Bottom Layer) -->
-              <line x1="62" y1="12" x2="62" y2="90" stroke="var(--hair)" stroke-width="0.9" stroke-dasharray="2.5 2.5" />
-              <!-- Top Layer: Activity / Motive -->
-              <polygon points="40,30 78,20 92,30 54,40" fill="none" stroke="var(--ink)" stroke-width="1.45" />
-              <!-- Middle Layer: Bodily Action -->
-              <polygon points="40,52 78,42 92,52 54,62" fill="none" stroke="var(--red)" stroke-width="1.75" />
-              <!-- Bottom Layer: Tacit Operation (Filled Ochre-Yellow) -->
-              <polygon points="40,74 78,64 92,74 54,84" fill="var(--ochre)" stroke="var(--ink)" stroke-width="1.2" />
+              <!-- Calibrated Datum Baseline -->
+              <rect x="150" y="80" width="242" height="2" fill="var(--ink)" />
+              <rect x="150" y="80" width="58" height="4.5" fill="var(--ochre)" />
 
-              <!-- O: Dashed Circle (12 uniform dashes = Organ Generativity & Plasticity, zero filled center) -->
-              <circle cx="126" cy="52" r="22" fill="none" stroke="var(--ink)" stroke-width="3.2" stroke-dasharray="7.2 4.32" />
-
-              <!-- Vertical Hairline Divider -->
-              <line x1="166" y1="18" x2="166" y2="86" stroke="var(--hair)" stroke-width="1.1" />
-
-              <!-- Clean Geometric Proun Wordmark: ET / I/O (Dashed O, zero filled middle dot) -->
+              <!-- Pure Geometric ET · I/O Wordmark (Dashed O) -->
               <g fill="var(--ink)">
-                <!-- E -->
-                <rect x="186" y="25" width="5.5" height="48" />
-                <rect x="186" y="25" width="29" height="5.2" />
-                <rect x="186" y="46.4" width="22.5" height="4.8" />
-                <rect x="186" y="67.8" width="30" height="5.2" />
-                <!-- T -->
-                <rect x="230" y="25" width="35" height="5.2" />
-                <rect x="244.8" y="25" width="5.5" height="48" />
+                <rect x="152" y="25" width="5.5" height="46" />
+                <rect x="152" y="25" width="28" height="5.2" />
+                <rect x="152" y="45.5" width="22" height="4.8" />
+                <rect x="152" y="65.8" width="29" height="5.2" />
+                <rect x="195" y="25" width="34" height="5.2" />
+                <rect x="209.2" y="25" width="5.5" height="46" />
               </g>
-
-              <!-- I / Dashed O -->
-              <rect x="292" y="25" width="5.5" height="48" fill="var(--ink)" />
-              <polygon points="310,73 327,25 331.8,25 314.8,73" fill="var(--red)" />
-              <circle cx="368" cy="49" r="23.5" fill="none" stroke="var(--ink)" stroke-width="5.2" stroke-dasharray="7.8 4.5" />
-
-              <!-- Calibrated Datum Baseline with Ochre Segment -->
-              <rect x="186" y="84" width="208" height="1.8" fill="var(--ink)" />
-              <rect x="186" y="84" width="54" height="4" fill="var(--ochre)" />
+              <circle cx="246" cy="48" r="4.2" fill="var(--red)" />
+              <rect x="268" y="25" width="5.5" height="46" fill="var(--ink)" />
+              <polygon points="286,71 303,25 307.5,25 290.5,71" fill="var(--red)" />
+              <circle cx="342" cy="48" r="22.5" fill="none" stroke="var(--ink)" stroke-width="5.2" stroke-dasharray="7.3 4.5" />
             </svg>
 
             <h1 id="lab-primary-title" class="lab-title-primary">
-              <span class="en">Embodied Technicity &amp; Interactive Organology</span>
-              <span class="zh">具身本能实验室</span>
+              <span class="en" data-slot="hero.title.en">Embodied Technicity<br />Interactive Organology</span>
+              <span class="zh" data-slot="hero.title.zh">具身本能研究组</span>
             </h1>
-            <p class="lab-title-secondary">
-              <span class="en">具身本能实验室</span>
-              <span class="zh">Embodied Technicity &amp; Interactive Organology</span>
-            </p>
+            <p class="lab-title-secondary zh" data-slot="hero.subtitle.zh">Embodied Technicity · Interactive Organology</p>
           </div>
 
-          <!-- Right Flank: Institutional Coordinates -->
+          <!-- Right Flank: Coordinates (HKUST(GZ) removed from top-right) -->
           <div class="masthead-side masthead-side--right">
-            <div><strong style="color:var(--ink);">HKUST(GZ)</strong></div>
-            <div><span class="en">Information Hub</span><span class="zh">香港科技大学（广州）信息枢纽</span></div>
-            <div><span class="en">CMA × IoT Thrusts</span><span class="zh">计算媒体与艺术 × 物联网学域</span></div>
-            <div style="color:var(--red);">22°47′N 113°32′E</div>
+            <div><strong style="color:var(--ink);"><span class="en" data-slot="masthead.right.line1.en">Information Hub</span><span class="zh" data-slot="masthead.right.line1.zh">信息枢纽</span></strong></div>
+            <div><span class="en" data-slot="masthead.right.line2.en">CMA × IoT Thrusts</span><span class="zh" data-slot="masthead.right.line2.zh">计算媒体与艺术 × 物联网学域</span></div>
+            <div style="color:var(--red);" data-slot="masthead.right.coords">22°47′N 113°32′E</div>
           </div>
         </header>
 
-        <!-- Above-the-Fold Split: Single Optical Video Stage (5:50–11:07 Loop) + Updated Functional Organ Diagram -->
+        <!-- Hero Deck: Compact Left Silent Loop + Protagonist Right Functional Organ Diagram -->
         <div class="hero-deck">
-          <!-- Left Column: Recessed Optical Video Aperture + Core Thesis -->
+          <!-- Left Column: Silent Borderless 4:3 Loop Plate + Thesis -->
           <div class="optical-col">
-            <div class="video-plinth">
-              <div class="video-topbar">
-                <span><span class="video-rec-dot" aria-hidden="true"></span>OPTICAL STAGE // 05:50 – 11:07 LOOP</span>
-                <span style="color:#E0A832;">SPATIAL INSCRIPTION</span>
-              </div>
-
-              <div class="video-viewport">
-                <iframe
-                  id="etio-yt-player"
-                  src="https://www.youtube.com/embed/Vx0fe9R1D7E?enablejsapi=1&amp;start=350&amp;end=667&amp;autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=Vx0fe9R1D7E&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"
-                  title="Spatial Movement and Geometric Inscription (05:50–11:07 Loop)"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  allowfullscreen
-                ></iframe>
-              </div>
-
-              <div class="video-footbar">
-                <div style="display:flex;align-items:center;gap:0.5rem;">
-                  <button type="button" class="video-ctrl-btn" id="yt-replay-segment">↺ 05:50</button>
-                  <button type="button" class="video-ctrl-btn" id="yt-mute-toggle">🔇 Unmute</button>
-                </div>
-                <a href="https://www.youtube.com/watch?v=Vx0fe9R1D7E&amp;t=350s" target="_blank" rel="noopener" style="color:#F2F0EA;border-bottom:1px dotted #888;">
-                  YouTube (05:50–11:07) ↗
-                </a>
-              </div>
+            <div class="motion-plate" aria-hidden="true">
+              <video
+                src="/assets/videos/forsythe-loop.mp4"
+                autoplay
+                loop
+                muted
+                playsinline
+                disablepictureinpicture
+                controlslist="nodownload noplaybackrate nofullscreen"
+                tabindex="-1"
+              ></video>
             </div>
 
             <div class="thesis-box">
-              <span class="en">
-                Departing from <em>gesture-recognition</em> paradigms that encode bodily movement into machine commands—and from black-box automation under the banner of <em>Embodied AI</em>—we take the coupling of <strong>Bodily Capacity × Technical Mechanism × Associated Milieu</strong> as our fundamental unit of analysis and design, uniting Simondon’s philosophy of technology and Activity Theory with hands-on spatial interaction engineering to build systems genuinely compatible with evolving human skill.
-              </span>
-              <span class="zh">
-                不同于将动作编码为机器指令的「手势识别」或追求黑箱顺滑的「具身智能」，我们以「<strong>身体能力 × 技术机制 × 关联环境</strong>」的耦合为基本分析与设计单元，结合西蒙东技术哲学、活动理论与一线空间交互工程，探索真正兼容于人类技艺演进的交互系统。
-              </span>
+              <span class="en" data-slot="hero.thesis.en">Departing from <em>gesture-recognition</em> paradigms that encode bodily movement into machine commands—and from black-box automation under the banner of <em>Embodied AI</em>—we take the coupling of <strong>Bodily Capacity × Technical Mechanism × Associated Milieu</strong> as our fundamental unit of analysis and design, uniting Simondon’s philosophy of technology and Activity Theory with hands-on spatial interaction engineering to build systems genuinely compatible with evolving human skill.</span>
+              <span class="zh" data-slot="hero.thesis.zh">不同于将动作编码为机器指令的「手势识别」或追求黑箱顺滑的「具身智能」，我们以「<strong>身体能力 × 技术机制 × 关联环境</strong>」的耦合为基本分析与设计单元，结合西蒙东技术哲学、活动理论与一线空间交互工程，探索真正兼容于人类技艺演进的交互系统。</span>
             </div>
           </div>
 
-          <!-- Right Column: Updated Functional Organ Diagram + Bodily Action Stance -->
+          <!-- Protagonist Right Column: Large Functional Organ Diagram + Bodily Action Note -->
           <div class="organ-col">
             <div class="organ-diagram-box" aria-label="Functional Organ as Unit of Analysis and Design">
-              <!-- English SVG: Clean I + 3-Layer Activity Structure (Ochre Bottom) + Dashed Generative O -->
+              <!-- English SVG -->
               <svg class="triad-svg en" viewBox="0 0 440 252" role="img" aria-label="Embodied Technicity (I and three-layer Activity structure) coupled via Interaction (I/O) with a dashed generative and plastic Technical Mechanism (O) within an Associated Milieu">
                 <text x="220" y="18" text-anchor="middle" fill="var(--red)" font-size="11.2" font-weight="700" letter-spacing="0.9" font-family="IBM Plex Mono, monospace">FUNCTIONAL ORGAN AS UNIT OF ANALYSIS &amp; DESIGN</text>
 
-                <!-- Associated Milieu Field -->
                 <rect x="14" y="28" width="412" height="190" fill="none" stroke="var(--hair)" stroke-dasharray="4 4" stroke-width="1.3" />
 
-                <!-- Left Pole: I + 3-Layer Activity Structure -->
                 <text x="86" y="49" text-anchor="middle" fill="var(--ink)" font-size="11.5" font-weight="600" font-family="IBM Plex Mono, monospace">Embodied Technicity</text>
                 <rect x="38" y="66" width="5.5" height="106" fill="var(--ink)" />
                 <line x1="33" y1="66" x2="48.5" y2="66" stroke="var(--ink)" stroke-width="1.4" />
                 <line x1="33" y1="172" x2="48.5" y2="172" stroke="var(--ink)" stroke-width="1.4" />
 
-                <!-- Vertical alignment axis & 3 clean parallel Activity planes -->
                 <line x1="82" y1="62" x2="82" y2="176" stroke="var(--hair)" stroke-width="0.9" stroke-dasharray="2.5 2.5" />
-                <!-- III. Motive / Activity -->
                 <polygon points="58,82 102,70 118,82 74,94" fill="none" stroke="var(--ink)" stroke-width="1.4" />
-                <!-- II. Bodily Action -->
                 <polygon points="58,119 102,107 118,119 74,131" fill="none" stroke="var(--red)" stroke-width="1.7" />
-                <!-- I. Tacit Operation (Filled Ochre-Yellow) -->
                 <polygon points="58,156 102,144 118,156 74,168" fill="var(--ochre)" stroke="var(--ink)" stroke-width="1.2" />
 
                 <text x="82" y="196" text-anchor="middle" fill="var(--g3)" font-size="10.5" font-family="IBM Plex Mono, monospace">I · Activity / Action / Operation</text>
 
-                <!-- Bidirectional Constitutive Loop -->
                 <path d="M 132 98 C 180 68, 246 68, 292 98" fill="none" stroke="var(--red)" stroke-width="1.8" />
                 <polyline points="209,72 216,76 209,80" fill="none" stroke="var(--red)" stroke-width="1.45" />
                 <path d="M 292 140 C 246 170, 180 170, 132 140" fill="none" stroke="var(--red)" stroke-width="1.8" />
@@ -1674,7 +1567,6 @@
                 <text x="212" y="116" text-anchor="middle" fill="var(--red)" font-size="11" font-weight="600" font-family="IBM Plex Mono, monospace">Interaction (I/O)</text>
                 <text x="212" y="131" text-anchor="middle" fill="var(--g3)" font-size="10.2" font-family="IBM Plex Mono, monospace">Constitutive Feedback</text>
 
-                <!-- Right Pole: Dashed Generative & Plastic Organ O (Zero Filled Center) -->
                 <text x="346" y="49" text-anchor="middle" fill="var(--ink)" font-size="11.5" font-weight="600" font-family="IBM Plex Mono, monospace">Technical Mechanism</text>
                 <circle cx="346" cy="119" r="42" fill="none" stroke="var(--ink)" stroke-width="3.2" stroke-dasharray="10.5 6" />
                 <text x="346" y="116" text-anchor="middle" fill="var(--ochre)" font-size="10.5" font-weight="700" font-family="IBM Plex Mono, monospace">PLASTIC &amp;</text>
@@ -1684,30 +1576,24 @@
                 <text x="220" y="237" text-anchor="middle" fill="var(--g3)" font-size="10.8" font-family="IBM Plex Mono, monospace">Associated Milieu (Condition &amp; Co-Product)</text>
               </svg>
 
-              <!-- Chinese SVG: Clean I + 3-Layer Activity Structure (Ochre Bottom) + Dashed Generative O -->
+              <!-- Chinese SVG -->
               <svg class="triad-svg zh" viewBox="0 0 440 252" role="img" aria-label="具身技术性（I 与三层活动结构）同虚线可塑生成性技术机制（O）经由交互耦合（I/O）在关联环境中构成功能器官">
                 <text x="220" y="18" text-anchor="middle" fill="var(--red)" font-size="12" font-weight="700" letter-spacing="1" font-family="Noto Sans SC, PingFang SC, sans-serif">功能器官作为分析与设计单元 · FUNCTIONAL ORGAN</text>
 
-                <!-- Associated Milieu Field -->
                 <rect x="14" y="28" width="412" height="190" fill="none" stroke="var(--hair)" stroke-dasharray="4 4" stroke-width="1.3" />
 
-                <!-- Left Pole: I + 3-Layer Activity Structure -->
                 <text x="84" y="50" text-anchor="middle" fill="var(--ink)" font-size="12.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">具身技术性</text>
                 <rect x="38" y="66" width="5.5" height="106" fill="var(--ink)" />
                 <line x1="33" y1="66" x2="48.5" y2="66" stroke="var(--ink)" stroke-width="1.4" />
                 <line x1="33" y1="172" x2="48.5" y2="172" stroke="var(--ink)" stroke-width="1.4" />
 
                 <line x1="82" y1="62" x2="82" y2="176" stroke="var(--hair)" stroke-width="0.9" stroke-dasharray="2.5 2.5" />
-                <!-- III. 动机/活动 -->
                 <polygon points="58,82 102,70 118,82 74,94" fill="none" stroke="var(--ink)" stroke-width="1.4" />
-                <!-- II. 身体行动 -->
                 <polygon points="58,119 102,107 118,119 74,131" fill="none" stroke="var(--red)" stroke-width="1.7" />
-                <!-- I. 前反思操作 (Filled Ochre-Yellow) -->
                 <polygon points="58,156 102,144 118,156 74,168" fill="var(--ochre)" stroke="var(--ink)" stroke-width="1.2" />
 
                 <text x="82" y="196" text-anchor="middle" fill="var(--g3)" font-size="11" font-family="Noto Sans SC, PingFang SC, sans-serif">I · 动机 / 身体行动 / 操作</text>
 
-                <!-- Bidirectional Constitutive Loop -->
                 <path d="M 132 98 C 180 68, 246 68, 292 98" fill="none" stroke="var(--red)" stroke-width="1.8" />
                 <polyline points="209,72 216,76 209,80" fill="none" stroke="var(--red)" stroke-width="1.45" />
                 <path d="M 292 140 C 246 170, 180 170, 132 140" fill="none" stroke="var(--red)" stroke-width="1.8" />
@@ -1716,7 +1602,6 @@
                 <text x="212" y="116" text-anchor="middle" fill="var(--red)" font-size="12" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">交互耦合 (I/O)</text>
                 <text x="212" y="132" text-anchor="middle" fill="var(--g3)" font-size="10.8" font-family="Noto Sans SC, PingFang SC, sans-serif">构成性感知—运动回路</text>
 
-                <!-- Right Pole: Dashed Generative & Plastic Organ O -->
                 <text x="346" y="50" text-anchor="middle" fill="var(--ink)" font-size="12.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">技术机制</text>
                 <circle cx="346" cy="119" r="42" fill="none" stroke="var(--ink)" stroke-width="3.2" stroke-dasharray="10.5 6" />
                 <text x="346" y="116" text-anchor="middle" fill="var(--ochre)" font-size="11.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">生成性</text>
@@ -1729,15 +1614,11 @@
 
             <div class="action-note">
               <div class="action-note-head">
-                <span class="en">From Gesture Recognition to Bodily Action</span>
-                <span class="zh">从「手势识别」转向「身体行动」与可塑器官</span>
+                <span class="en" data-slot="hero.action.heading.en">From Gesture Recognition to Bodily Action</span>
+                <span class="zh" data-slot="hero.action.heading.zh">从「手势识别」转向「身体行动」与可塑器官</span>
               </div>
-              <span class="en">
-                Rooted in the interaction-technique lineage of Buxton, Hinckley, and Pfeuffer, we weave input, output, and constitutive feedback directly into bodily action—allowing conscious actions (red stratum) to crystallize into tacit operations (ochre stratum) while keeping the dashed organ open to human retuning and neuro-bodily plasticity.
-              </span>
-              <span class="zh">
-                立足于 Buxton、Hinckley 与 Pfeuffer 的交互技术发明传统，我们将输入、输出与构成性反馈直接织入身体行动（中层红框），使其在实践中下沉结晶为前反思的身体操作（底层黄面），并以虚线敞口保留功能器官（<em>O</em>）的可塑性、生成性与人的调校权。
-              </span>
+              <span class="en" data-slot="hero.action.body.en">Rooted in the interaction-technique lineage of Buxton, Hinckley, and Pfeuffer, we weave input, output, and constitutive feedback directly into bodily action—allowing conscious actions (red stratum) to crystallize into tacit operations (ochre stratum) while keeping the dashed organ open to human retuning and neuro-bodily plasticity.</span>
+              <span class="zh" data-slot="hero.action.body.zh">立足于 Buxton、Hinckley 与 Pfeuffer 的交互技术发明传统，我们将输入、输出与构成性反馈直接织入身体行动（中层红框），使其在实践中下沉结晶为前反思的身体操作（底层黄面），并以虚线敞口保留功能器官（<em>O</em>）的可塑性、生成性与人的调校权。</span>
             </div>
           </div>
         </div>
@@ -1745,41 +1626,37 @@
         <!-- Lower Band: Etymology / Pharmakon + P1–P4 Principles -->
         <div class="etymology-strip">
           <p class="etymology-text">
-            <span class="en">
-              <strong>ETIO</strong> — <strong>E</strong>mbodied <strong>T</strong>echnicity <em>&amp;</em> <strong>I</strong>nteractive <strong>O</strong>rganology. Echoing <em>etiology</em> (αἰτιολογία, the study of root causes and generative mechanisms), the name couples Latin <em>et</em> (“and”) with computing’s elemental <em>I/O</em> (input/output), while—in Bernard Stiegler’s pharmacological sense (<em>pharmakon</em>)—examining how technical interfaces act simultaneously as <em>poison</em> (grammatization and deskilling) and <em>remedy</em> (cultivating bodily <em>savoir-faire</em> and agency).
-            </span>
-            <span class="zh">
-              <strong>ETIO · 具身本能实验室</strong> —— <strong>E</strong>mbodied <strong>T</strong>echnicity <em>&amp;</em> <strong>I</strong>nteractive <strong>O</strong>rganology（具身技术性与交互器官学）。缩写谐音医学与哲学中的 <em>etiology</em>（病因学／本源机制研究），将拉丁语连词 <em>et</em>（“与／耦合”）同计算底层单元 <em>I/O</em>（输入／输出）相连；同时在斯蒂格勒的技术药理学（<em>pharmakon</em>）意义上，审视技术界面何以同时作为消解身体技艺的“毒药”与滋养个体化的“解药”。
-            </span>
+            <span class="en" data-slot="hero.etymology.en"><strong>ETIO</strong> — <strong>E</strong>mbodied <strong>T</strong>echnicity, <strong>I</strong>nteractive <strong>O</strong>rganology. Echoing <em>etiology</em> (αἰτιολογία, the study of root causes and generative mechanisms), the name couples Latin <em>et</em> (“and”) with computing’s elemental <em>I/O</em> (input/output), while—in Bernard Stiegler’s pharmacological sense (<em>pharmakon</em>)—examining how technical interfaces act simultaneously as <em>poison</em> (grammatization and deskilling) and <em>remedy</em> (cultivating bodily <em>savoir-faire</em> and agency).</span>
+            <span class="zh" data-slot="hero.etymology.zh"><strong>ETIO · 具身本能研究组</strong> —— <strong>E</strong>mbodied <strong>T</strong>echnicity / <strong>I</strong>nteractive <strong>O</strong>rganology（具身技术性与交互器官学）。缩写谐音医学与哲学中的 <em>etiology</em>（病因学／本源机制研究），将拉丁语连词 <em>et</em>（“与／耦合”）同计算底层单元 <em>I/O</em>（输入／输出）相连；同时在斯蒂格勒的技术药理学（<em>pharmakon</em>）意义上，审视技术界面何以同时作为消解身体技艺的“毒药”与滋养个体化的“解药”。</span>
           </p>
 
           <div class="principles-mini">
             <div class="p-chip">
               <div class="p-chip-code">P1 · Milieu</div>
               <div class="p-chip-label">
-                <span class="en">Associated milieu as condition &amp; product</span>
-                <span class="zh">关联环境：运作条件与共同产物</span>
+                <span class="en" data-slot="principles.p1.en">Associated milieu as condition &amp; product</span>
+                <span class="zh" data-slot="principles.p1.zh">关联环境：运作条件与共同产物</span>
               </div>
             </div>
             <div class="p-chip">
               <div class="p-chip-code">P2 · Feedback</div>
               <div class="p-chip-label">
-                <span class="en">Constitutive feedback perceived in action</span>
-                <span class="zh">构成性反馈：在行动中透过反馈感知</span>
+                <span class="en" data-slot="principles.p2.en">Constitutive feedback perceived in action</span>
+                <span class="zh" data-slot="principles.p2.zh">构成性反馈：在行动中透过反馈感知</span>
               </div>
             </div>
             <div class="p-chip">
               <div class="p-chip-code">P3 · Contingencies</div>
               <div class="p-chip-label">
-                <span class="en">Sensorimotor perception–action laws</span>
-                <span class="zh">感知运动偶发规律：知觉与动作统一</span>
+                <span class="en" data-slot="principles.p3.en">Sensorimotor perception–action laws</span>
+                <span class="zh" data-slot="principles.p3.zh">感知运动偶发规律：知觉与动作统一</span>
               </div>
             </div>
             <div class="p-chip">
               <div class="p-chip-code">P4 · Plasticity</div>
               <div class="p-chip-label">
-                <span class="en">Open margin preserving retuning agency</span>
-                <span class="zh">不确定性余地：保留个体对回路调校权</span>
+                <span class="en" data-slot="principles.p4.en">Open margin preserving retuning agency</span>
+                <span class="zh" data-slot="principles.p4.zh">不确定性余地：保留个体对回路调校权</span>
               </div>
             </div>
           </div>
@@ -1802,8 +1679,8 @@
             <div class="proun-joint-title-wrap">
               <span class="proun-joint-num">01</span>
               <h2 id="featured-title" class="proun-joint-title">
-                <span class="en">Public Discourse, Symposium &amp; Podcast</span>
-                <span class="zh">公共对话、研讨会与播客</span>
+                <span class="en" data-slot="section.discourse.en">Public Discourse, Symposium &amp; Podcast</span>
+                <span class="zh" data-slot="section.discourse.zh">公共对话、研讨会与播客</span>
               </h2>
             </div>
           </div>
@@ -1821,18 +1698,18 @@
             </a>
             <div class="feature-body">
               <div class="feature-kicker">
-                <span class="en">Oct 2026 · HKUST(GZ)</span>
-                <span class="zh">2026年10月 · 港科广</span>
+                <span class="en" data-slot="discourse.1.kicker.en">Oct 2026 · HKUST(GZ)</span>
+                <span class="zh" data-slot="discourse.1.kicker.zh">2026年10月 · 港科广</span>
               </div>
               <h3 class="feature-title">
                 <a href="/theory-in-hci/">
-                  <span class="en">Theory as Organon — Symposium on Theory in HCI</span>
-                  <span class="zh">Theory as Organon · 人机交互理论研讨会</span>
+                  <span class="en" data-slot="discourse.1.title.en">Theory as Organon — Symposium on Theory in HCI</span>
+                  <span class="zh" data-slot="discourse.1.title.zh">Theory as Organon · 人机交互理论研讨会</span>
                 </a>
               </h3>
               <p class="feature-desc">
-                <span class="en">Two-day international symposium revisiting the role of theory in HCI with Kasper Hornbæk, Shengdong Zhao, Xiaojuan Ma, and Hai-Ning Liang — talks, panel recordings, and photo archive.</span>
-                <span class="zh">与 Kasper Hornbæk、赵盛东、麻晓娟、梁海宁共同探讨理论在人机交互中的位置——完整演讲实录、圆桌对谈与现场影像回顾。</span>
+                <span class="en" data-slot="discourse.1.desc.en">Two-day international symposium revisiting the role of theory in HCI with Kasper Hornbæk, Shengdong Zhao, Xiaojuan Ma, and Hai-Ning Liang — talks, panel recordings, and photo archive.</span>
+                <span class="zh" data-slot="discourse.1.desc.zh">与 Kasper Hornbæk、赵盛东、麻晓娟、梁海宁共同探讨理论在人机交互中的位置——完整演讲实录、圆桌对谈与现场影像回顾。</span>
               </p>
             </div>
             <div class="feature-actions">
@@ -1852,18 +1729,18 @@
             </a>
             <div class="feature-body">
               <div class="feature-kicker">
-                <span class="en">Bilingual Conversations</span>
-                <span class="zh">双语深度长对谈</span>
+                <span class="en" data-slot="discourse.2.kicker.en">Bilingual Conversations</span>
+                <span class="zh" data-slot="discourse.2.kicker.zh">双语深度长对谈</span>
               </div>
               <h3 class="feature-title">
                 <a href="/updates/">
-                  <span class="en">Meetings with Remarkable Humans · 与奇人相遇</span>
-                  <span class="zh">与奇人相遇 · Meetings with Remarkable Humans</span>
+                  <span class="en" data-slot="discourse.2.title.en">Meetings with Remarkable Humans · 与奇人相遇</span>
+                  <span class="zh" data-slot="discourse.2.title.zh">与奇人相遇 · Meetings with Remarkable Humans</span>
                 </a>
               </h3>
               <p class="feature-desc">
-                <span class="en">Long-form dialogues across HCI theory, sonic virtuality, literature, AI, and philosophy of technology with scholars, writers, and independent makers.</span>
-                <span class="zh">与学者、作家及创作者展开跨界长对谈，话题贯穿人机交互理论、声音虚拟性、文学性、人工智能与技术哲学。</span>
+                <span class="en" data-slot="discourse.2.desc.en">Long-form dialogues across HCI theory, sonic virtuality, literature, AI, and philosophy of technology with scholars, writers, and independent makers.</span>
+                <span class="zh" data-slot="discourse.2.desc.zh">与学者、作家及创作者展开跨界长对谈，话题贯穿人机交互理论、声音虚拟性、文学性、人工智能与技术哲学。</span>
               </p>
             </div>
             <div class="feature-actions">
@@ -1884,18 +1761,18 @@
             </a>
             <div class="feature-body">
               <div class="feature-kicker">
-                <span class="en">WeChat Official Account · Essays</span>
-                <span class="zh">微信公众号 · 专栏写作</span>
+                <span class="en" data-slot="discourse.3.kicker.en">WeChat Official Account · Essays</span>
+                <span class="zh" data-slot="discourse.3.kicker.zh">微信公众号 · 专栏写作</span>
               </div>
               <h3 class="feature-title">
                 <a href="/updates/">
-                  <span class="en">具身本能 · Beyond the Interface (界面之外)</span>
-                  <span class="zh">公众号「具身本能」· 专栏「界面之外」</span>
+                  <span class="en" data-slot="discourse.3.title.en">具身本能 · Beyond the Interface (界面之外)</span>
+                  <span class="zh" data-slot="discourse.3.title.zh">公众号「具身本能」· 专栏「界面之外」</span>
                 </a>
               </h3>
               <p class="feature-desc">
-                <span class="en">Public essays in Chinese and English on embodied computing, philosophy of technology, spatial media, and critical reflections beyond the interface.</span>
-                <span class="zh">面向公众与学界的双语评论与理论随笔，聚焦具身计算、技术哲学、空间媒介与界面之外的现实处境。</span>
+                <span class="en" data-slot="discourse.3.desc.en">Public essays in Chinese and English on embodied computing, philosophy of technology, spatial media, and critical reflections beyond the interface.</span>
+                <span class="zh" data-slot="discourse.3.desc.zh">面向公众与学界的双语评论与理论随笔，聚焦具身计算、技术哲学、空间媒介与界面之外的现实处境。</span>
               </p>
               <div class="feature-badge">
                 <span class="en">WeChat Search: 具身本能</span>
@@ -1926,8 +1803,8 @@
             <div class="proun-joint-title-wrap">
               <span class="proun-joint-num">02</span>
               <h2 id="research-title" class="proun-joint-title">
-                <span class="en">Representative Works &amp; Exhibited Exemplars</span>
-                <span class="zh">研究脉络与代表作</span>
+                <span class="en" data-slot="section.works.en">Representative Works &amp; Exhibited Exemplars</span>
+                <span class="zh" data-slot="section.works.zh">研究脉络与代表作</span>
               </h2>
             </div>
             <a class="proun-joint-link" href="/publications/">
@@ -1963,12 +1840,12 @@
           <div>
             <article class="work-row" data-thread="eye-hand">
               <div class="work-code">01</div>
-              <div class="work-venue">UIST 2025</div>
+              <div class="work-venue" data-slot="works.01.venue">UIST 2025</div>
               <div class="work-main">
-                <h3 class="work-title">SightWarp: Direct Manipulation for Distant Objects Through Gaze-Based Summoning</h3>
+                <h3 class="work-title" data-slot="works.01.title">SightWarp: Direct Manipulation for Distant Objects Through Gaze-Based Summoning</h3>
                 <p class="work-note">
-                  <span class="en">Instantiating near-space object proxies at the fingertips via eye–hand coordination.</span>
-                  <span class="zh">借助眼手协调在指尖即时召唤远距对象代理，弥合间接选择与直接操作。</span>
+                  <span class="en" data-slot="works.01.note.en">Instantiating near-space object proxies at the fingertips via eye–hand coordination.</span>
+                  <span class="zh" data-slot="works.01.note.zh">借助眼手协调在指尖即时召唤远距对象代理，弥合间接选择与直接操作。</span>
                 </p>
               </div>
               <div class="work-links"><a href="/PDF/UIST-2025-SightWarp.pdf">PDF</a></div>
@@ -1976,12 +1853,12 @@
 
             <article class="work-row" data-thread="eye-hand">
               <div class="work-code">02</div>
-              <div class="work-venue">CHI 2025</div>
+              <div class="work-venue" data-slot="works.02.venue">CHI 2025</div>
               <div class="work-main">
-                <h3 class="work-title">PinchCatcher: Enabling Multi-Selection for Gaze+Pinch</h3>
+                <h3 class="work-title" data-slot="works.02.title">PinchCatcher: Enabling Multi-Selection for Gaze+Pinch</h3>
                 <p class="work-note">
-                  <span class="en">Semi-pinch quasi-modes enabling fluid multi-target gathering along a single pinch gesture.</span>
-                  <span class="zh">利用半捏合准模态在连续捏合轨迹中完成空间多目标选择。</span>
+                  <span class="en" data-slot="works.02.note.en">Semi-pinch quasi-modes enabling fluid multi-target gathering along a single pinch gesture.</span>
+                  <span class="zh" data-slot="works.02.note.zh">利用半捏合准模态在连续捏合轨迹中完成空间多目标选择。</span>
                 </p>
               </div>
               <div class="work-links"><a href="/PDF/CHI-2025-Pinch.pdf">PDF</a></div>
@@ -1989,12 +1866,12 @@
 
             <article class="work-row" data-thread="eye-hand">
               <div class="work-code">03</div>
-              <div class="work-venue">CHI 2026</div>
+              <div class="work-venue" data-slot="works.03.venue">CHI 2026</div>
               <div class="work-main">
-                <h3 class="work-title">Preshaping &amp; StylusPort: Hand Kinematics and Stylus-Flip Mode Switching</h3>
+                <h3 class="work-title" data-slot="works.03.title">Preshaping &amp; StylusPort: Hand Kinematics and Stylus-Flip Mode Switching</h3>
                 <p class="work-note">
-                  <span class="en">Preparatory hand posing before 3D grasping and gaze-assisted VR stylus teleportation.</span>
-                  <span class="zh">揭示三维抓取前的手部预塑形规律，以及结合视线与笔身翻转的多模态空间导航。</span>
+                  <span class="en" data-slot="works.03.note.en">Preparatory hand posing before 3D grasping and gaze-assisted VR stylus teleportation.</span>
+                  <span class="zh" data-slot="works.03.note.zh">揭示三维抓取前的手部预塑形规律，以及结合视线与笔身翻转的多模态空间导航。</span>
                 </p>
               </div>
               <div class="work-links">
@@ -2005,12 +1882,12 @@
 
             <article class="work-row" data-thread="eye-hand">
               <div class="work-code">04</div>
-              <div class="work-venue">TVCG 2020 · ISMAR 2022</div>
+              <div class="work-venue" data-slot="works.04.venue">TVCG 2020 · ISMAR 2022</div>
               <div class="work-main">
-                <h3 class="work-title">Eyes-Free Walking Acquisition, Occluded Selection &amp; BodyOn</h3>
+                <h3 class="work-title" data-slot="works.04.title">Eyes-Free Walking Acquisition, Occluded Selection &amp; BodyOn</h3>
                 <p class="work-note">
-                  <span class="en">Torso-centered peripersonal reach during locomotion and blended on-body + mid-air VR input.</span>
-                  <span class="zh">行走中的躯干参考系盲抓定位、完全遮挡目标选择与体表—空中混合交互模式。</span>
+                  <span class="en" data-slot="works.04.note.en">Torso-centered peripersonal reach during locomotion and blended on-body + mid-air VR input.</span>
+                  <span class="zh" data-slot="works.04.note.zh">行走中的躯干参考系盲抓定位、完全遮挡目标选择与体表—空中混合交互模式。</span>
                 </p>
               </div>
               <div class="work-links">
@@ -2022,12 +1899,12 @@
 
             <article class="work-row" data-thread="mirrors">
               <div class="work-code">05</div>
-              <div class="work-venue">PACM IMWUT 2023</div>
+              <div class="work-venue" data-slot="works.05.venue">PACM IMWUT 2023</div>
               <div class="work-main">
-                <h3 class="work-title">Reflected Reality: Augmented Reality through the Mirror</h3>
+                <h3 class="work-title" data-slot="works.05.title">Reflected Reality: Augmented Reality through the Mirror</h3>
                 <p class="work-note">
-                  <span class="en">Expanding augmented space into physical mirror reflections across bodily and specular frames of reference.</span>
-                  <span class="zh">将增强现实拓展至真实镜面反射空间，确立物理身体与镜像协同的交互设计空间。</span>
+                  <span class="en" data-slot="works.05.note.en">Expanding augmented space into physical mirror reflections across bodily and specular frames of reference.</span>
+                  <span class="zh" data-slot="works.05.note.zh">将增强现实拓展至真实镜面反射空间，确立物理身体与镜像协同的交互设计空间。</span>
                 </p>
               </div>
               <div class="work-links"><a href="/PDF/IMWUT-2023-RR.pdf">PDF</a></div>
@@ -2035,12 +1912,12 @@
 
             <article class="work-row" data-thread="mirrors">
               <div class="work-code">06</div>
-              <div class="work-venue">CHI 2023 · DIS 2022</div>
+              <div class="work-venue" data-slot="works.06.venue">CHI 2023 · DIS 2022</div>
               <div class="work-main">
-                <h3 class="work-title">Here and Now: Improvisational Dance &amp; Movement Guidance with MR Mirrors</h3>
+                <h3 class="work-title" data-slot="works.06.title">Here and Now: Improvisational Dance &amp; Movement Guidance with MR Mirrors</h3>
                 <p class="work-note">
-                  <span class="en">Two-way mixed-reality mirrors supporting choreographic spatial-temporal perception and motor skill acquisition.</span>
-                  <span class="zh">以双向混合现实镜面作为技术探针，支持舞者时空知觉拓展与上肢动作技能习得。</span>
+                  <span class="en" data-slot="works.06.note.en">Two-way mixed-reality mirrors supporting choreographic spatial-temporal perception and motor skill acquisition.</span>
+                  <span class="zh" data-slot="works.06.note.zh">以双向混合现实镜面作为技术探针，支持舞者时空知觉拓展与上肢动作技能习得。</span>
                 </p>
               </div>
               <div class="work-links">
@@ -2051,12 +1928,12 @@
 
             <article class="work-row" data-thread="mirrors">
               <div class="work-code">07</div>
-              <div class="work-venue">AH 2026 · HRI 2025</div>
+              <div class="work-venue" data-slot="works.07.venue">AH 2026 · HRI 2025</div>
               <div class="work-main">
-                <h3 class="work-title">Ghost Arm: Aligning Human and Robot Kinematics in MoCap Teleoperation</h3>
+                <h3 class="work-title" data-slot="works.07.title">Ghost Arm: Aligning Human and Robot Kinematics in MoCap Teleoperation</h3>
                 <p class="work-note">
-                  <span class="en">Co-located AR body-schema overlays bridging kinematic mismatches during robotic arm teleoperation.</span>
-                  <span class="zh">通过虚实同位的人体手臂增强现实叠影，弥合动作捕捉遥操作中的人机运动学差异。</span>
+                  <span class="en" data-slot="works.07.note.en">Co-located AR body-schema overlays bridging kinematic mismatches during robotic arm teleoperation.</span>
+                  <span class="zh" data-slot="works.07.note.zh">通过虚实同位的人体手臂增强现实叠影，弥合动作捕捉遥操作中的人机运动学差异。</span>
                 </p>
               </div>
               <div class="work-links">
@@ -2067,12 +1944,12 @@
 
             <article class="work-row" data-thread="theory">
               <div class="work-code">08</div>
-              <div class="work-venue">GEMINI 2026 · TVCG 2026</div>
+              <div class="work-venue" data-slot="works.08.venue">GEMINI 2026 · TVCG 2026</div>
               <div class="work-main">
-                <h3 class="work-title">Eye–Hand Interaction as Instrumental Interaction &amp; Adaptive AR Placement</h3>
+                <h3 class="work-title" data-slot="works.08.title">Eye–Hand Interaction as Instrumental Interaction &amp; Adaptive AR Placement</h3>
                 <p class="work-note">
-                  <span class="en">Reframing eye–hand techniques beyond WIMP usability metrics as XR-native instruments, alongside probabilistic spatial UI adaptation.</span>
-                  <span class="zh">超越二维可用性指标，从工具性交互视角重释眼手范式，并建立空间界面布局的概率适应模型。</span>
+                  <span class="en" data-slot="works.08.note.en">Reframing eye–hand techniques beyond WIMP usability metrics as XR-native instruments, alongside probabilistic spatial UI adaptation.</span>
+                  <span class="zh" data-slot="works.08.note.zh">超越二维可用性指标，从工具性交互视角重释眼手范式，并建立空间界面布局的概率适应模型。</span>
                 </p>
               </div>
               <div class="work-links">
@@ -2083,12 +1960,12 @@
 
             <article class="work-row" data-thread="theory">
               <div class="work-code">09</div>
-              <div class="work-venue">CHI 2021 (HM) · CHI 2024</div>
+              <div class="work-venue" data-slot="works.09.venue">CHI 2021 (HM) · CHI 2024</div>
               <div class="work-main">
-                <h3 class="work-title">Dance &amp; Choreography in HCI (Two-Decade Retrospective) &amp; Generative AI Fixation</h3>
+                <h3 class="work-title" data-slot="works.09.title">Dance &amp; Choreography in HCI (Two-Decade Retrospective) &amp; Generative AI Fixation</h3>
                 <p class="work-note">
-                  <span class="en">Twenty years of movement and felt creativity in HCI, and empirical evidence of design fixation under generative AI ideation.</span>
-                  <span class="zh">系统回顾人机交互二十年舞蹈与身体创造力研究，并实证揭示生成式 AI 对设计思维固着的影响。</span>
+                  <span class="en" data-slot="works.09.note.en">Twenty years of movement and felt creativity in HCI, and empirical evidence of design fixation under generative AI ideation.</span>
+                  <span class="zh" data-slot="works.09.note.zh">系统回顾人机交互二十年舞蹈与身体创造力研究，并实证揭示生成式 AI 对设计思维固着的影响。</span>
                 </p>
               </div>
               <div class="work-links">
@@ -2099,12 +1976,12 @@
 
             <article class="work-row" data-thread="theory">
               <div class="work-code">10</div>
-              <div class="work-venue">Exhibitions 2022–2023</div>
+              <div class="work-venue" data-slot="works.10.venue">Exhibitions 2022–2023</div>
               <div class="work-main">
-                <h3 class="work-title">Guài (Melbourne Fringe) · Anthropomorphic Machine (Science Gallery Melbourne)</h3>
+                <h3 class="work-title" data-slot="works.10.title">Guài (Melbourne Fringe) · Anthropomorphic Machine (Science Gallery Melbourne)</h3>
                 <p class="work-note">
-                  <span class="en">Exhibited interactive installations combining mixed-reality mirrors, AI, and pneumatic tensegrity muscles (in collaboration with Stelarc, Mindy Meng Wang, and Monica Lim).</span>
-                  <span class="zh">结合混合现实镜面、人工智能与气动张拉整体结构（与 Stelarc、Mindy Meng Wang、Monica Lim 合作），展出于墨尔本艺穗节与墨尔本科学画廊。</span>
+                  <span class="en" data-slot="works.10.note.en">Exhibited interactive installations combining mixed-reality mirrors, AI, and pneumatic tensegrity muscles (in collaboration with Stelarc, Mindy Meng Wang, and Monica Lim).</span>
+                  <span class="zh" data-slot="works.10.note.zh">结合混合现实镜面、人工智能与气动张拉整体结构（与 Stelarc、Mindy Meng Wang、Monica Lim 合作），展出于墨尔本艺穗节与墨尔本科学画廊。</span>
                 </p>
               </div>
               <div class="work-links"><a href="/publications/">INFO</a></div>
@@ -2114,7 +1991,7 @@
       </section>
 
       <!-- ====================================================================
-           SECTION 03: PEOPLE (13 PROUN PORTRAIT PLINTHS)
+           SECTION 03: PEOPLE
            ==================================================================== -->
       <section id="people" aria-labelledby="people-title">
         <div class="proun-joint">
@@ -2129,8 +2006,8 @@
             <div class="proun-joint-title-wrap">
               <span class="proun-joint-num">03</span>
               <h2 id="people-title" class="proun-joint-title">
-                <span class="en">People</span>
-                <span class="zh">研究团队</span>
+                <span class="en" data-slot="section.people.en">People</span>
+                <span class="zh" data-slot="section.people.zh">研究团队</span>
               </h2>
             </div>
           </div>
@@ -2152,7 +2029,7 @@
             <div>
               <div class="person-top-meta">
                 <span class="person-id">ETIO · 01</span>
-                <span>HKUST(GZ)</span>
+                <span>Information Hub · HKUST(GZ)</span>
               </div>
               <h4 class="person-name">
                 <a href="/">
@@ -2161,17 +2038,18 @@
                 </a>
               </h4>
               <p class="person-role-line">
-                <span class="en">Assistant Professor · Thrust of Computational Media and Arts (CMA) &amp; Thrust of Internet of Things (IoT), HKUST(GZ)</span>
-                <span class="zh">助理教授 · 香港科技大学（广州）计算媒体与艺术学域（CMA）/ 物联网学域（IoT）</span>
+                <span class="en" data-slot="person.qiushi.role.en">Assistant Professor · Thrust of Computational Media and Arts (CMA) &amp; Thrust of Internet of Things (IoT), Information Hub, HKUST(GZ)</span>
+                <span class="zh" data-slot="person.qiushi.role.zh">助理教授 · 香港科技大学（广州）信息枢纽 · 计算媒体与艺术学域（CMA）/ 物联网学域（IoT）</span>
               </p>
               <p class="person-keywords">
-                <span class="en">Spatial &amp; Eye–Hand Interaction · Mixed-Reality Mirrors · Philosophy of Technology · Activity Theory</span>
-                <span class="zh">空间与眼手交互 · 混合现实镜面 · 技术哲学 · 活动理论</span>
+                <span class="en" data-slot="person.qiushi.keywords.en">Spatial &amp; Eye–Hand Interaction · Mixed-Reality Mirrors · Philosophy of Technology · Activity Theory</span>
+                <span class="zh" data-slot="person.qiushi.keywords.zh">空间与眼手交互 · 混合现实镜面 · 技术哲学 · 活动理论</span>
               </p>
               <div class="pi-links">
                 <a href="/"><span class="en">Personal Page →</span><span class="zh">个人主页 →</span></a>
                 <a href="https://scholar.google.com.au/citations?user=a-FggqcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
                 <a href="/publications/"><span class="en">Publications →</span><span class="zh">论文列表 →</span></a>
+                <a href="https://qiushizhou.substack.com/" target="_blank" rel="noopener">Substack ↗</a>
               </div>
             </div>
           </article>
@@ -2200,13 +2078,13 @@
                   </a>
                 </h4>
                 <p class="person-keywords">
-                  <span class="en">HCI Theory · Media Archaeology · Philosophy of Technology</span>
-                  <span class="zh">人机交互理论 · 媒介考古学 · 技术哲学</span>
+                  <span class="en" data-slot="person.xuanyi.keywords.en">HCI Theory · Media Archaeology · Philosophy of Technology</span>
+                  <span class="zh" data-slot="person.xuanyi.keywords.zh">人机交互理论 · 媒介考古学 · 技术哲学</span>
                 </p>
               </div>
               <p class="person-supervision">
-                <span class="en">Primary supervisor · Co-supervisor: <a href="https://cma.hkust-gz.edu.cn/faculty-regular/ingeborg-reichle/" target="_blank" rel="noopener">Ingeborg Reichle</a></span>
-                <span class="zh">主指导 · 副导师：<a href="https://cma.hkust-gz.edu.cn/faculty-regular/ingeborg-reichle/" target="_blank" rel="noopener">Ingeborg Reichle</a></span>
+                <span class="en" data-slot="person.xuanyi.sup.en">Primary supervisor · Co-supervisor: <a href="https://cma.hkust-gz.edu.cn/faculty-regular/ingeborg-reichle/" target="_blank" rel="noopener">Ingeborg Reichle</a></span>
+                <span class="zh" data-slot="person.xuanyi.sup.zh">主指导 · 副导师：<a href="https://cma.hkust-gz.edu.cn/faculty-regular/ingeborg-reichle/" target="_blank" rel="noopener">Ingeborg Reichle</a></span>
               </p>
             </article>
 
@@ -2224,13 +2102,13 @@
                   </a>
                 </h4>
                 <p class="person-keywords">
-                  <span class="en">XR Interaction Techniques · Human–Robot &amp; Human–Agent Interaction</span>
-                  <span class="zh">扩展现实交互技术 · 人机与人智交互</span>
+                  <span class="en" data-slot="person.diyang.keywords.en">XR Interaction Techniques · Human–Robot &amp; Human–Agent Interaction</span>
+                  <span class="zh" data-slot="person.diyang.keywords.zh">扩展现实交互技术 · 人机与人智交互</span>
                 </p>
               </div>
               <p class="person-supervision">
-                <span class="en">Primary supervisor · Co-supervisor: <a href="https://cma.hkust-gz.edu.cn/faculty-regular/hai-ning-liang/" target="_blank" rel="noopener">Hai-Ning Liang</a></span>
-                <span class="zh">主指导 · 副导师：<a href="https://cma.hkust-gz.edu.cn/faculty-regular/hai-ning-liang/" target="_blank" rel="noopener">Hai-Ning Liang</a></span>
+                <span class="en" data-slot="person.diyang.sup.en">Primary supervisor · Co-supervisor: <a href="https://cma.hkust-gz.edu.cn/faculty-regular/hai-ning-liang/" target="_blank" rel="noopener">Hai-Ning Liang</a></span>
+                <span class="zh" data-slot="person.diyang.sup.zh">主指导 · 副导师：<a href="https://cma.hkust-gz.edu.cn/faculty-regular/hai-ning-liang/" target="_blank" rel="noopener">Hai-Ning Liang</a></span>
               </p>
             </article>
 
@@ -2248,13 +2126,13 @@
                   </a>
                 </h4>
                 <p class="person-keywords">
-                  <span class="en">Game Design · AR/XR Application Design · Computer Graphics</span>
-                  <span class="zh">游戏设计研究 · 扩展现实应用设计 · 计算机图形学</span>
+                  <span class="en" data-slot="person.zhihua.keywords.en">Game Design · AR/XR Application Design · Computer Graphics</span>
+                  <span class="zh" data-slot="person.zhihua.keywords.zh">游戏设计研究 · 扩展现实应用设计 · 计算机图形学</span>
                 </p>
               </div>
               <p class="person-supervision">
-                <span class="en">Co-supervised with <a href="https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/" target="_blank" rel="noopener">Tengjia Zuo</a></span>
-                <span class="zh">联合指导 · 与 <a href="https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/" target="_blank" rel="noopener">Tengjia Zuo</a></span>
+                <span class="en" data-slot="person.zhihua.sup.en">Co-supervised with <a href="https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/" target="_blank" rel="noopener">Tengjia Zuo</a></span>
+                <span class="zh" data-slot="person.zhihua.sup.zh">联合指导 · 与 <a href="https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/" target="_blank" rel="noopener">Tengjia Zuo</a></span>
               </p>
             </article>
 
@@ -2271,13 +2149,13 @@
                   </a>
                 </h4>
                 <p class="person-keywords">
-                  <span class="en">Philosophy of Technology · Artificial Intelligence · Phenomenology &amp; Creativity</span>
-                  <span class="zh">技术哲学 · 人工智能 · 现象学与创造力</span>
+                  <span class="en" data-slot="person.alex.keywords.en">Philosophy of Technology · Artificial Intelligence · Phenomenology &amp; Creativity</span>
+                  <span class="zh" data-slot="person.alex.keywords.zh">技术哲学 · 人工智能 · 现象学与创造力</span>
                 </p>
               </div>
               <p class="person-supervision">
-                <span class="en">Co-supervised with <a href="https://cma.hkust-gz.edu.cn/faculty-regular/mark-grimshaw-aagaard/" target="_blank" rel="noopener">Mark Grimshaw-Aagaard</a></span>
-                <span class="zh">联合指导 · 与 <a href="https://cma.hkust-gz.edu.cn/faculty-regular/mark-grimshaw-aagaard/" target="_blank" rel="noopener">Mark Grimshaw-Aagaard</a></span>
+                <span class="en" data-slot="person.alex.sup.en">Co-supervised with <a href="https://cma.hkust-gz.edu.cn/faculty-regular/mark-grimshaw-aagaard/" target="_blank" rel="noopener">Mark Grimshaw-Aagaard</a></span>
+                <span class="zh" data-slot="person.alex.sup.zh">联合指导 · 与 <a href="https://cma.hkust-gz.edu.cn/faculty-regular/mark-grimshaw-aagaard/" target="_blank" rel="noopener">Mark Grimshaw-Aagaard</a></span>
               </p>
             </article>
 
@@ -2295,13 +2173,13 @@
                   </a>
                 </h4>
                 <p class="person-keywords">
-                  <span class="en">Mixed-Reality Curation · Exhibition Studies</span>
-                  <span class="zh">混合现实策展 · 公共展览研究</span>
+                  <span class="en" data-slot="person.shuyue.keywords.en">Mixed-Reality Curation · Exhibition Studies</span>
+                  <span class="zh" data-slot="person.shuyue.keywords.zh">混合现实策展 · 公共展览研究</span>
                 </p>
               </div>
               <p class="person-supervision">
-                <span class="en">Co-supervised with <a href="https://panhui.people.ust.hk/" target="_blank" rel="noopener">Pan Hui</a></span>
-                <span class="zh">联合指导 · 与 <a href="https://panhui.people.ust.hk/" target="_blank" rel="noopener">Pan Hui</a></span>
+                <span class="en" data-slot="person.shuyue.sup.en">Co-supervised with <a href="https://panhui.people.ust.hk/" target="_blank" rel="noopener">Pan Hui</a></span>
+                <span class="zh" data-slot="person.shuyue.sup.zh">联合指导 · 与 <a href="https://panhui.people.ust.hk/" target="_blank" rel="noopener">Pan Hui</a></span>
               </p>
             </article>
 
@@ -2319,13 +2197,13 @@
                   </a>
                 </h4>
                 <p class="person-keywords">
-                  <span class="en">Creative Robotics · Human–Machine Configurations · Embodied New Media Art</span>
-                  <span class="zh">创意机器人 · 人机关系构型 · 具身新媒体艺术</span>
+                  <span class="en" data-slot="person.zoe.keywords.en">Creative Robotics · Human–Machine Configurations · Embodied New Media Art</span>
+                  <span class="zh" data-slot="person.zoe.keywords.zh">创意机器人 · 人机关系构型 · 具身新媒体艺术</span>
                 </p>
               </div>
               <p class="person-supervision">
-                <span class="en">Co-supervised with <a href="https://cma.hkust-gz.edu.cn/faculty-regular/clea-von-chamier-waite/" target="_blank" rel="noopener">Clea von Chamier-Waite</a></span>
-                <span class="zh">联合指导 · 与 <a href="https://cma.hkust-gz.edu.cn/faculty-regular/clea-von-chamier-waite/" target="_blank" rel="noopener">Clea von Chamier-Waite</a></span>
+                <span class="en" data-slot="person.zoe.sup.en">Co-supervised with <a href="https://cma.hkust-gz.edu.cn/faculty-regular/clea-von-chamier-waite/" target="_blank" rel="noopener">Clea von Chamier-Waite</a></span>
+                <span class="zh" data-slot="person.zoe.sup.zh">联合指导 · 与 <a href="https://cma.hkust-gz.edu.cn/faculty-regular/clea-von-chamier-waite/" target="_blank" rel="noopener">Clea von Chamier-Waite</a></span>
               </p>
             </article>
           </div>
@@ -2355,8 +2233,8 @@
                 </h4>
                 <p class="person-role-line"><span class="en">MPhil Student</span><span class="zh">硕士研究生</span></p>
                 <p class="person-keywords">
-                  <span class="en">Extended Reality · Human–Computer Interaction · Computer Vision</span>
-                  <span class="zh">扩展现实 · 人机交互 · 计算机视觉</span>
+                  <span class="en" data-slot="person.shuqi.keywords.en">Extended Reality · Human–Computer Interaction · Computer Vision</span>
+                  <span class="zh" data-slot="person.shuqi.keywords.zh">扩展现实 · 人机交互 · 计算机视觉</span>
                 </p>
               </div>
             </article>
@@ -2376,8 +2254,8 @@
                 </h4>
                 <p class="person-role-line"><span class="en">Research Assistant</span><span class="zh">研究助理</span></p>
                 <p class="person-keywords">
-                  <span class="en">Extended Reality · Human–AI Collaboration · Human–Robot Interaction</span>
-                  <span class="zh">扩展现实 · 人智协同 · 人机与机器人交互</span>
+                  <span class="en" data-slot="person.yangyang.keywords.en">Extended Reality · Human–AI Collaboration · Human–Robot Interaction</span>
+                  <span class="zh" data-slot="person.yangyang.keywords.zh">扩展现实 · 人智协同 · 人机与机器人交互</span>
                 </p>
               </div>
             </article>
@@ -2397,15 +2275,15 @@
                 </h4>
                 <p class="person-role-line"><span class="en">Research Assistant</span><span class="zh">研究助理</span></p>
                 <p class="person-keywords">
-                  <span class="en">Interactive Systems · Spatial Computing · Prototyping</span>
-                  <span class="zh">交互系统 · 空间计算 · 原型开发</span>
+                  <span class="en" data-slot="person.jinda.keywords.en">Interactive Systems · Spatial Computing · Prototyping</span>
+                  <span class="zh" data-slot="person.jinda.keywords.zh">交互系统 · 空间计算 · 原型开发</span>
                 </p>
               </div>
             </article>
           </div>
         </div>
 
-        <!-- Student Collaborators -->
+        <!-- Student Collaborators (Kenny placed BEFORE Yuri) -->
         <div class="tier-group">
           <h3 class="tier-header">
             <span class="tier-swatch" aria-hidden="true"></span>
@@ -2414,29 +2292,9 @@
           </h3>
 
           <div class="member-grid">
-            <article class="proun-card person-card" id="yuri-kuzmin">
-              <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 11</span><span>Collaborator</span></div>
-                <a class="portrait" href="https://alakouzmin.github.io/" target="_blank" rel="noopener" aria-label="Yuri Kuzmin website">
-                  <span class="portrait-initials" aria-hidden="true">YK</span>
-                  <img src="/assets/images/group/yuri.jpeg" alt="Yuri Kuzmin" loading="lazy" onerror="this.remove()" />
-                </a>
-                <h4 class="person-name">
-                  <a class="ext-link" href="https://alakouzmin.github.io/" target="_blank" rel="noopener">
-                    <span>Yuri Kuzmin</span>
-                  </a>
-                </h4>
-                <p class="person-role-line"><span class="en">PhD Candidate</span><span class="zh">博士候选人</span></p>
-                <p class="person-keywords">
-                  <span class="en">Handmade Electronic Music · Experimental Instruments · Media, Mending &amp; Maintenance</span>
-                  <span class="zh">手工电子音乐 · 实验乐器建造 · 媒介修复与维护</span>
-                </p>
-              </div>
-            </article>
-
             <article class="proun-card person-card" id="kenny-zhengyang-ma">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 12</span><span>Collaborator</span></div>
+                <div class="person-top-meta"><span class="person-id">ETIO · 11</span><span>Collaborator</span></div>
                 <a class="portrait" href="https://zmk5566.github.io/" target="_blank" rel="noopener" aria-label="Kenny Zhengyang Ma website">
                   <span class="portrait-initials" aria-hidden="true">KM</span>
                   <img src="/assets/images/group/kenny.jpg" alt="Kenny Zhengyang Ma 马正阳" loading="lazy" onerror="this.remove()" />
@@ -2449,8 +2307,28 @@
                 </h4>
                 <p class="person-role-line"><span class="en">PhD Candidate</span><span class="zh">博士候选人</span></p>
                 <p class="person-keywords">
-                  <span class="en">Post-Shanzhai · Low-Fidelity Embodied Intelligence</span>
-                  <span class="zh">后山寨 · 低保真具身智能</span>
+                  <span class="en" data-slot="person.kenny.keywords.en">Post-Shanzhai · Low-Fidelity Embodied Intelligence</span>
+                  <span class="zh" data-slot="person.kenny.keywords.zh">后山寨 · 低保真具身智能</span>
+                </p>
+              </div>
+            </article>
+
+            <article class="proun-card person-card" id="yuri-kuzmin">
+              <div>
+                <div class="person-top-meta"><span class="person-id">ETIO · 12</span><span>Collaborator</span></div>
+                <a class="portrait" href="https://alakouzmin.github.io/" target="_blank" rel="noopener" aria-label="Yuri Kuzmin website">
+                  <span class="portrait-initials" aria-hidden="true">YK</span>
+                  <img src="/assets/images/group/yuri.jpeg" alt="Yuri Kuzmin" loading="lazy" onerror="this.remove()" />
+                </a>
+                <h4 class="person-name">
+                  <a class="ext-link" href="https://alakouzmin.github.io/" target="_blank" rel="noopener">
+                    <span>Yuri Kuzmin</span>
+                  </a>
+                </h4>
+                <p class="person-role-line"><span class="en">PhD Candidate</span><span class="zh">博士候选人</span></p>
+                <p class="person-keywords">
+                  <span class="en" data-slot="person.yuri.keywords.en">Handmade Electronic Music · Experimental Instruments · Media, Mending &amp; Maintenance</span>
+                  <span class="zh" data-slot="person.yuri.keywords.zh">手工电子音乐 · 实验乐器建造 · 媒介修复与维护</span>
                 </p>
               </div>
             </article>
@@ -2469,8 +2347,8 @@
                   </a>
                 </h4>
                 <p class="person-keywords">
-                  <span class="en">Interactive Art · Extended Reality · Human–Computer Interaction</span>
-                  <span class="zh">交互艺术 · 扩展现实 · 人机交互</span>
+                  <span class="en" data-slot="person.yilin.keywords.en">Interactive Art · Extended Reality · Human–Computer Interaction</span>
+                  <span class="zh" data-slot="person.yilin.keywords.zh">交互艺术 · 扩展现实 · 人机交互</span>
                 </p>
               </div>
             </article>
@@ -2490,12 +2368,8 @@
                 <span class="zh">04 · 加入研究组</span>
               </h3>
               <p>
-                <span class="en">
-                  We welcome inquiries from self-motivated PhD and MPhil students, Postdoctoral Fellows, and Research Assistants with strong technical prototyping skills in spatial computing or deep engagement with philosophy of technology and interaction theory.
-                </span>
-                <span class="zh">
-                  研究组长期招收对空间计算与新交互技术开发、或对技术哲学与交互理论研究具有强烈内驱力的博士生（PhD）、硕士生（MPhil）、博士后与研究助理（RA）。
-                </span>
+                <span class="en" data-slot="footer.join.en">We welcome inquiries from self-motivated PhD and MPhil students, Postdoctoral Fellows, and Research Assistants with strong technical prototyping skills in spatial computing or deep engagement with philosophy of technology and interaction theory.</span>
+                <span class="zh" data-slot="footer.join.zh">研究组长期招收对空间计算与新交互技术开发、或对技术哲学与交互理论研究具有强烈内驱力的博士生（PhD）、硕士生（MPhil）、博士后与研究助理（RA）。</span>
               </p>
             </div>
             <div class="channel-links">
@@ -2511,12 +2385,8 @@
                 <span class="zh">所在机构</span>
               </h3>
               <p>
-                <span class="en">
-                  Thrust of Computational Media and Arts (CMA) &amp; Thrust of Internet of Things (IoT), Information Hub, The Hong Kong University of Science and Technology (Guangzhou).
-                </span>
-                <span class="zh">
-                  香港科技大学（广州）信息枢纽 · 计算媒体与艺术学域（CMA）与物联网学域（IoT），中国广州南沙。
-                </span>
+                <span class="en" data-slot="footer.home.en">Thrust of Computational Media and Arts (CMA) &amp; Thrust of Internet of Things (IoT), Information Hub, The Hong Kong University of Science and Technology (Guangzhou).</span>
+                <span class="zh" data-slot="footer.home.zh">香港科技大学（广州）信息枢纽 · 计算媒体与艺术学域（CMA）与物联网学域（IoT），中国广州南沙。</span>
               </p>
             </div>
             <div class="channel-links">
@@ -2528,7 +2398,10 @@
         </div>
 
         <div class="foot-note">
-          <span>ETIO · Embodied Technicity &amp; Interactive Organology · 具身本能实验室 · HKUST(GZ)</span>
+          <span>
+            <span class="en">ETIO · Embodied Technicity · Interactive Organology · Information Hub, HKUST(GZ)</span>
+            <span class="zh">ETIO · 具身本能研究组 · 香港科技大学（广州）信息枢纽</span>
+          </span>
           <span><a href="/">qiushi-zhou.github.io</a></span>
         </div>
       </footer>
@@ -2536,7 +2409,7 @@
     </main>
   </div>
 
-  <!-- Theme, Language, Parallax, Filter & Precision YouTube 5:50–11:07 Loop Controller -->
+  <!-- Theme, Language, Parallax & Filter Controller -->
   <script>
     (function () {
       var html = document.documentElement;
@@ -2601,7 +2474,6 @@
         });
       }
 
-      /* Subtle Proun Masthead Parallax */
       if (masthead && layerBg && layerFg) {
         masthead.addEventListener('mousemove', function (e) {
           var r = masthead.getBoundingClientRect();
@@ -2617,71 +2489,6 @@
       }
 
       syncButtons();
-
-      /* Precision YouTube Segment Loop: 05:50 (350s) -> 11:07 (667s) -> 05:50 */
-      var LOOP_START = 350;
-      var LOOP_END = 667;
-      var ytPlayer = null;
-      var muteBtn = document.getElementById('yt-mute-toggle');
-      var replayBtn = document.getElementById('yt-replay-segment');
-
-      window.onYouTubeIframeAPIReady = function () {
-        ytPlayer = new YT.Player('etio-yt-player', {
-          events: {
-            onReady: function (ev) {
-              try {
-                ev.target.mute();
-                ev.target.seekTo(LOOP_START, true);
-                ev.target.playVideo();
-              } catch (e) {}
-            },
-            onStateChange: function (ev) {
-              if (ev.data === YT.PlayerState.ENDED) {
-                ev.target.seekTo(LOOP_START, true);
-                ev.target.playVideo();
-              }
-            }
-          }
-        });
-
-        setInterval(function () {
-          if (!ytPlayer || typeof ytPlayer.getCurrentTime !== 'function') return;
-          try {
-            var t = ytPlayer.getCurrentTime();
-            if (t >= LOOP_END || (t > 0 && t < LOOP_START - 2)) {
-              ytPlayer.seekTo(LOOP_START, true);
-              ytPlayer.playVideo();
-            }
-          } catch (e) {}
-        }, 500);
-      };
-
-      if (replayBtn) {
-        replayBtn.addEventListener('click', function () {
-          if (ytPlayer && typeof ytPlayer.seekTo === 'function') {
-            ytPlayer.seekTo(LOOP_START, true);
-            ytPlayer.playVideo();
-          }
-        });
-      }
-
-      if (muteBtn) {
-        muteBtn.addEventListener('click', function () {
-          if (!ytPlayer || typeof ytPlayer.isMuted !== 'function') return;
-          if (ytPlayer.isMuted()) {
-            ytPlayer.unMute();
-            muteBtn.textContent = '🔊 Mute';
-          } else {
-            ytPlayer.mute();
-            muteBtn.textContent = '🔇 Unmute';
-          }
-        });
-      }
-
-      var tag = document.createElement('script');
-      tag.src = 'https://www.youtube.com/iframe_api';
-      var firstScript = document.getElementsByTagName('script')[0];
-      firstScript.parentNode.insertBefore(tag, firstScript);
     })();
   </script>
 </body>
