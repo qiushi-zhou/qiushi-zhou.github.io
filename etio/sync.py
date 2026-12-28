@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Sync all editable copy from group/content.md into group/index.html.
+Sync all editable copy from etio/content.md into etio/index.html.
 Usage:
-    python3 group/sync.py
+    python3 etio/sync.py
 """
 import html as html_lib
 import os
@@ -14,18 +14,11 @@ HTML_PATH = os.path.join(DIR, "index.html")
 
 
 def md_inline_to_html(text: str) -> str:
-    """Convert inline Markdown (**bold**, *italic*, [label](url), <br />) safely to HTML."""
-    # Temporarily protect explicit <br /> tags
     BR_TOKEN = "__ETIO_BR_TOKEN__"
     text = re.sub(r"<br\s*/?>", BR_TOKEN, text.strip())
-
-    # Escape raw HTML characters (&, <, >)
     text = html_lib.escape(text, quote=False)
-
-    # Restore <br />
     text = text.replace(BR_TOKEN, "<br />")
 
-    # Convert Markdown links [label](url)
     def _link(m):
         label, url = m.group(1), m.group(2)
         if url.startswith(("http://", "https://")):
@@ -33,8 +26,6 @@ def md_inline_to_html(text: str) -> str:
         return f'<a href="{url}">{label}</a>'
 
     text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", _link, text)
-
-    # Bold **...** then italic *...*
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", text)
     return text
@@ -79,7 +70,6 @@ def sync():
     missing = []
 
     for key, rendered in slots.items():
-        # Match <tag ... data-slot="key" ...>...</tag> (non-greedy, single-level tag)
         pattern = re.compile(
             r'(<(?P<tag>[a-zA-Z0-9]+)\b[^>]*\bdata-slot="'
             + re.escape(key)
@@ -95,7 +85,7 @@ def sync():
     with open(HTML_PATH, "w", encoding="utf-8") as f:
         f.write(doc)
 
-    print(f"Synced {updated} slots from group/content.md -> group/index.html.")
+    print(f"Synced {updated} slots from etio/content.md -> etio/index.html.")
     if missing:
         print("WARNING - slots in content.md not found in index.html:", missing)
         raise SystemExit(1)

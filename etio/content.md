@@ -1,63 +1,48 @@
-# ETIO 主页文案总控文档（`group/content.md`）
+# ETIO 主页文案总控文档（`etio/content.md`）
 
 > 直接修改本文件中的对应段落后，在仓库根目录运行：
 > ```bash
-> python3 group/sync.py
+> python3 etio/sync.py
 > ```
-> （或者直接告诉我“同步 `group/content.md`”），即可自动将修改同步到 `group/index.html`。
+> （或者直接告诉我“同步 `etio/content.md`”），即可自动将修改同步到 `etio/index.html`。
 > 支持行内 Markdown：`**加粗**`、`*斜体*`、`[链接文字](https://...)` 以及 `<br />` 换行。请勿修改 `### ` 后反引号内的槽位 ID。
 
 ---
 
-## 00 · 报头与研究纲领（Masthead & Thesis）
+## 00 · 报头、概念界定与研究纲领（Masthead & Thesis）
 
 ### `hero.title.en`
-Embodied Technicity<br />Interactive Organology
+Embodied Technicity &<br />Interactive Organology
 
 ### `hero.title.zh`
 具身本能研究组
 
 ### `hero.subtitle.zh`
-Embodied Technicity · Interactive Organology
+Embodied Technicity & Interactive Organology
 
-### `masthead.strata.heading.en`
-ACTIVITY STRATA
+### `masthead.left.heading.en`
+Embodied Technicity
 
-### `masthead.strata.heading.zh`
-活动理论三层级
+### `masthead.left.heading.zh`
+具身技术性 · 具身本能
 
-### `masthead.strata.top.en`
-III · Motive / Activity
+### `masthead.left.body.en`
+Human bodily skill (*savoir-faire*) and plastic body schema cultivated through action. Used here against “Embodied AI” to anchor computing in living human perceptual agency rather than machine autonomy.
 
-### `masthead.strata.top.zh`
-III · 动机与活动 (Activity)
+### `masthead.left.body.zh`
+人在行动中习得的可塑身体图式与局部技艺。以此对抗当下狂热的「具身智能」，将计算锚回活体人的感知能动性，而非机器的伪自主。
 
-### `masthead.strata.mid.en`
-II · Goal / Bodily Action
+### `masthead.right.heading.en`
+Interactive Organology
 
-### `masthead.strata.mid.zh`
-II · 目标与身体行动 (Action)
+### `masthead.right.heading.zh`
+交互器官学
 
-### `masthead.strata.bot.en`
-I · Tacit Operation
+### `masthead.right.body.en`
+The study of how bodily capacities, open technical mechanisms, and associated milieus co-individuate into functional organs—turning philosophy of technology into generative HCI design.
 
-### `masthead.strata.bot.zh`
-I · 前反思操作 (Operation)
-
-### `masthead.right.line1.en`
-Information Hub
-
-### `masthead.right.line1.zh`
-信息枢纽
-
-### `masthead.right.line2.en`
-CMA × IoT Thrusts
-
-### `masthead.right.line2.zh`
-计算媒体与艺术 × 物联网学域
-
-### `masthead.right.coords`
-22°47′N 113°32′E
+### `masthead.right.body.zh`
+研究身体能力、开放技术机制与关联环境如何共同具体化为功能器官——将技术哲学与活动理论转化为生成性人机交互设计方法。
 
 ### `hero.thesis.en`
 Departing from *gesture-recognition* paradigms that encode bodily movement into machine commands—and from black-box automation under the banner of *Embodied AI*—we take the coupling of **Bodily Capacity × Technical Mechanism × Associated Milieu** as our fundamental unit of analysis and design, uniting Simondon’s philosophy of technology and Activity Theory with hands-on spatial interaction engineering to build systems genuinely compatible with evolving human skill.
@@ -72,16 +57,16 @@ From Gesture Recognition to Bodily Action
 从「手势识别」转向「身体行动」与可塑器官
 
 ### `hero.action.body.en`
-Rooted in the interaction-technique lineage of Buxton, Hinckley, and Pfeuffer, we weave input, output, and constitutive feedback directly into bodily action—allowing conscious actions (red stratum) to crystallize into tacit operations (ochre stratum) while keeping the dashed organ open to human retuning and neuro-bodily plasticity.
+Rooted in the interaction-technique lineage of Buxton, Hinckley, and Pfeuffer, we weave input, output, and constitutive feedback directly into bodily action—allowing conscious actions (solid red plane) to crystallize into tacit operations (translucent ochre plane) while keeping the dashed organ open to human retuning and neuro-bodily plasticity.
 
 ### `hero.action.body.zh`
-立足于 Buxton、Hinckley 与 Pfeuffer 的交互技术发明传统，我们将输入、输出与构成性反馈直接织入身体行动（中层红框），使其在实践中下沉结晶为前反思的身体操作（底层黄面），并以虚线敞口保留功能器官（*O*）的可塑性、生成性与人的调校权。
+立足于 Buxton、Hinckley 与 Pfeuffer 的交互技术发明传统，我们将输入、输出与构成性反馈直接织入身体行动（中层实心红面），使其在实践中下沉结晶为前反思的身体操作（底层无边界半透明黄面），并以虚线敞口保留功能器官（*O*）的可塑性、生成性与人的调校权。
 
 ### `hero.etymology.en`
-**ETIO** — **E**mbodied **T**echnicity, **I**nteractive **O**rganology. Echoing *etiology* (αἰτιολογία, the study of root causes and generative mechanisms), the name couples Latin *et* (“and”) with computing’s elemental *I/O* (input/output), while—in Bernard Stiegler’s pharmacological sense (*pharmakon*)—examining how technical interfaces act simultaneously as *poison* (grammatization and deskilling) and *remedy* (cultivating bodily *savoir-faire* and agency).
+**ETIO** — **E**mbodied **T**echnicity & **I**nteractive **O**rganology. Echoing *etiology* (αἰτιολογία, the study of root causes and generative mechanisms), the name couples Latin *et* (“and”) with computing’s elemental *I/O* (input/output), while—in Bernard Stiegler’s pharmacological sense (*pharmakon*)—examining how technical interfaces act simultaneously as *poison* (grammatization and deskilling) and *remedy* (cultivating bodily *savoir-faire* and agency).
 
 ### `hero.etymology.zh`
-**ETIO · 具身本能研究组** —— **E**mbodied **T**echnicity / **I**nteractive **O**rganology（具身技术性与交互器官学）。缩写谐音医学与哲学中的 *etiology*（病因学／本源机制研究），将拉丁语连词 *et*（“与／耦合”）同计算底层单元 *I/O*（输入／输出）相连；同时在斯蒂格勒的技术药理学（*pharmakon*）意义上，审视技术界面何以同时作为消解身体技艺的“毒药”与滋养个体化的“解药”。
+**ETIO · 具身本能研究组** —— **E**mbodied **T**echnicity & **I**nteractive **O**rganology（具身技术性与交互器官学）。缩写谐音医学与哲学中的 *etiology*（病因学／本源机制研究），将拉丁语连词 *et*（“与／耦合”）同计算底层单元 *I/O*（输入／输出）相连；同时在斯蒂格勒的技术药理学（*pharmakon*）意义上，审视技术界面何以同时作为消解身体技艺的“毒药”与滋养个体化的“解药”。
 
 ### `principles.p1.en`
 Associated milieu as condition & product
@@ -124,10 +109,10 @@ Oct 2026 · HKUST(GZ)
 2026年10月 · 港科广
 
 ### `discourse.1.title.en`
-Theory as Organon — Symposium on Theory in HCI
+Theory as Organon for HCI
 
 ### `discourse.1.title.zh`
-Theory as Organon · 人机交互理论研讨会
+Theory as Organon for HCI
 
 ### `discourse.1.desc.en`
 Two-day international symposium revisiting the role of theory in HCI with Kasper Hornbæk, Shengdong Zhao, Xiaojuan Ma, and Hai-Ning Liang — talks, panel recordings, and photo archive.
@@ -142,10 +127,10 @@ Bilingual Conversations
 双语深度长对谈
 
 ### `discourse.2.title.en`
-Meetings with Remarkable Humans · 与奇人相遇
+Meetings with Remarkable Humans
 
 ### `discourse.2.title.zh`
-与奇人相遇 · Meetings with Remarkable Humans
+与奇人相遇
 
 ### `discourse.2.desc.en`
 Long-form dialogues across HCI theory, sonic virtuality, literature, AI, and philosophy of technology with scholars, writers, and independent makers.
@@ -160,10 +145,10 @@ WeChat Official Account · Essays
 微信公众号 · 专栏写作
 
 ### `discourse.3.title.en`
-具身本能 · Beyond the Interface (界面之外)
+具身本能 · Beyond the Interface
 
 ### `discourse.3.title.zh`
-公众号「具身本能」· 专栏「界面之外」
+公众号「具身本能」
 
 ### `discourse.3.desc.en`
 Public essays in Chinese and English on embodied computing, philosophy of technology, spatial media, and critical reflections beyond the interface.
