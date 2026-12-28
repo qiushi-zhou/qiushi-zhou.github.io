@@ -63,10 +63,10 @@ Design, Development, Application
 设计、开发与应用
 
 ### `principles.p4.en`
-Reflective thinking and critical building
+Reflective writing and critical making
 
 ### `principles.p4.zh`
-反思性思考与批判性建造
+反思性写作与批判性造物
 
 ---
 
