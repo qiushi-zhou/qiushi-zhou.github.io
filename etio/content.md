@@ -91,10 +91,10 @@ Theory as Organon for HCI
 Theory as Organon for HCI
 
 ### `discourse.1.desc.en`
-Two-day international symposium revisiting the role of theory in HCI with Kasper Hornbæk, Shengdong Zhao, Xiaojuan Ma, and Hai-Ning Liang — talks, panel recordings, and photo archive.
+Two-day international symposium revisiting the role of theory in HCI with Kasper Hornbæk, Shengdong Zhao, Xiaojuan Ma, Hai-Ning Liang, Joanna Bergström, Can Liu, Difeng Yu, and Tao Luo — talks, panel recordings, and photo archive.
 
 ### `discourse.1.desc.zh`
-与 Kasper Hornbæk、赵盛东、麻晓娟、梁海宁共同探讨理论在人机交互中的位置——完整演讲实录、圆桌对谈与现场影像回顾。
+与 Kasper Hornbæk、赵盛东、麻晓娟、梁海宁、Joanna Bergström、Can Liu、Difeng Yu、Tao Luo 共同探讨理论在人机交互中的位置——完整演讲实录、圆桌对谈与现场影像回顾。
 
 ### `discourse.2.kicker.en`
 Bilingual Conversations

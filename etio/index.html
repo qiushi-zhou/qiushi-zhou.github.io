@@ -1844,8 +1844,8 @@
                 </a>
               </h3>
               <p class="feature-desc">
-                <span class="en" data-slot="discourse.1.desc.en">Two-day international symposium revisiting the role of theory in HCI with Kasper Hornbæk, Shengdong Zhao, Xiaojuan Ma, and Hai-Ning Liang — talks, panel recordings, and photo archive.</span>
-                <span class="zh" data-slot="discourse.1.desc.zh">与 Kasper Hornbæk、赵盛东、麻晓娟、梁海宁共同探讨理论在人机交互中的位置——完整演讲实录、圆桌对谈与现场影像回顾。</span>
+                <span class="en" data-slot="discourse.1.desc.en">Two-day international symposium revisiting the role of theory in HCI with Kasper Hornbæk, Shengdong Zhao, Xiaojuan Ma, Hai-Ning Liang, Joanna Bergström, Can Liu, Difeng Yu, and Tao Luo — talks, panel recordings, and photo archive.</span>
+                <span class="zh" data-slot="discourse.1.desc.zh">与 Kasper Hornbæk、赵盛东、麻晓娟、梁海宁、Joanna Bergström、Can Liu、Difeng Yu、Tao Luo 共同探讨理论在人机交互中的位置——完整演讲实录、圆桌对谈与现场影像回顾。</span>
               </p>
             </div>
             <div class="feature-actions">
@@ -1954,8 +1954,8 @@
           <div class="filter-bar">
             <div class="filter-tabs" role="group" aria-label="Filter representative works">
               <button type="button" class="filter-tab" data-filter="all" aria-pressed="true">
-                <span class="en">ALL (10)</span>
-                <span class="zh">全部 (10)</span>
+                <span class="en">ALL (08)</span>
+                <span class="zh">全部 (08)</span>
               </button>
               <button type="button" class="filter-tab" data-filter="eye-hand" aria-pressed="false">
                 <span class="en">I · EYE–HAND &amp; SPACE (04)</span>
@@ -1970,7 +1970,7 @@
                 <span class="zh">III · 理论反思与装置实践 (03)</span>
               </button>
             </div>
-            <span class="filter-count" id="filter-count">SHOWING 10 / 10</span>
+            <span class="filter-count" id="filter-count">SHOWING 8 / 8</span>
           </div>
 
           <div>
@@ -1987,7 +1987,7 @@
               <div class="work-links"><a href="/PDF/UIST-2025-SightWarp.pdf">PDF</a></div>
             </article>
 
-            <article class="work-row" data-thread="eye-hand">
+            <article class="work-row" data-thread="eye-hand" data-hide-in-all="true" hidden>
               <div class="work-code">02</div>
               <div class="work-venue" data-slot="works.02.venue">CHI 2025</div>
               <div class="work-main">
@@ -2062,7 +2062,7 @@
               </div>
             </article>
 
-            <article class="work-row" data-thread="mirrors">
+            <article class="work-row" data-thread="mirrors" data-hide-in-all="true" hidden>
               <div class="work-code">07</div>
               <div class="work-venue" data-slot="works.07.venue">AH 2026 · HRI 2025</div>
               <div class="work-main">
@@ -2541,15 +2541,26 @@
       var layerBg = document.getElementById('proun-layer-bg');
       var layerFg = document.getElementById('proun-layer-fg');
 
-      function updateFilterCount() {
+      function updateFilterCount(activeKey) {
         var visible = 0;
+        var total = activeKey === 'all' ? 0 : workRows.length;
         for (var i = 0; i < workRows.length; i++) {
+          if (activeKey === 'all' && workRows[i].getAttribute('data-hide-in-all') !== 'true') total++;
           if (!workRows[i].hidden) visible++;
         }
         var lang = html.getAttribute('data-lang') || 'en';
         filterCount.textContent = lang === 'zh'
-          ? '显示 ' + visible + ' / ' + workRows.length
-          : 'SHOWING ' + visible + ' / ' + workRows.length;
+          ? '显示 ' + visible + ' / ' + total
+          : 'SHOWING ' + visible + ' / ' + total;
+      }
+
+      function getActiveFilter() {
+        for (var i = 0; i < filterTabs.length; i++) {
+          if (filterTabs[i].getAttribute('aria-pressed') === 'true') {
+            return filterTabs[i].getAttribute('data-filter');
+          }
+        }
+        return 'all';
       }
 
       function syncButtons() {
@@ -2561,7 +2572,7 @@
         } else {
           themeBtn.textContent = lang === 'zh' ? '☾ 夜间' : '☾ Dark';
         }
-        updateFilterCount();
+        updateFilterCount(getActiveFilter());
       }
 
       langBtn.addEventListener('click', function () {
@@ -2587,9 +2598,10 @@
           }
           for (var j = 0; j < workRows.length; j++) {
             var t = workRows[j].getAttribute('data-thread');
-            workRows[j].hidden = !(key === 'all' || t === key);
+            var hideInAll = workRows[j].getAttribute('data-hide-in-all') === 'true';
+            workRows[j].hidden = key === 'all' ? hideInAll : (t !== key);
           }
-          updateFilterCount();
+          updateFilterCount(key);
         });
       }
 
