@@ -279,10 +279,10 @@ Thrust of Computational Media and Arts (CMA) & Thrust of Internet of Things (IoT
 香港科技大学（广州）信息枢纽 · 计算媒体与艺术学域（CMA）/ 物联网学域（IoT）
 
 ### `person.qiushi.keywords.en`
-Spatial & Eye–Hand Interaction · Mixed-Reality Mirrors · Philosophy of Technology · Activity Theory
+Spatial & Eye–Hand Interaction · Mixed-Reality Mirrors · Philosophy of Technology · HCI Theory
 
 ### `person.qiushi.keywords.zh`
-空间与眼手交互 · 混合现实镜面 · 技术哲学 · 活动理论
+空间与眼手交互 · 混合现实镜面 · 技术哲学 · 人机交互理论
 
 ### `person.xuanyi.keywords.en`
 HCI Theory · Media Archaeology · Philosophy of Technology
