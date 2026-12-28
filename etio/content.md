@@ -45,28 +45,28 @@ Human technical practice unfolds across Leontiev’s three strata: oriented by m
 **ETIO · 具身本能研究组** —— **E**mbodied **T**echnicity & **I**nteractive **O**rganology（具身技术性与交互器官学）。缩写谐音医学与哲学中的 *etiology*（病因学／本源机制研究），将人机交互底层单元 *I/O*（输入／输出）置于斯蒂格勒的技术药理学（*pharmakon*）透镜下加以审视：技术界面何以同时作为消解身体技艺的“毒药”（语法化与去技能化），又作为滋养身体技艺与能动性——即具身技术性——的“解药”。
 
 ### `principles.p1.en`
-Extended Reality
+Novel Interaction, Immersive Art
 
 ### `principles.p1.zh`
-扩展现实
+新颖交互、沉浸式艺术
 
 ### `principles.p2.en`
-Theoretical Discussion (HCI)
+Interaction Theories and Concepts
 
 ### `principles.p2.zh`
-理论探讨（HCI）
+交互理论与核心概念
 
 ### `principles.p3.en`
-Interaction Techniques
+Design, Development, Application
 
 ### `principles.p3.zh`
-交互技术
+设计、开发与应用
 
 ### `principles.p4.en`
-Organology (Critical Philosophy of Technology)
+Reflective thinking and critical building
 
 ### `principles.p4.zh`
-器官学（技术哲学批判）
+反思性思考与批判性建造
 
 ---
 
