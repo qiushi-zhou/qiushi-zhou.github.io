@@ -27,10 +27,10 @@ Organological Coupling
 器官学耦合与生成
 
 ### `hero.theory.lead.en`
-Departing from *gesture-recognition* paradigms that encode bodily movement into machine commands—and from black-box automation under *Embodied AI*—we take the coupling of **Embodied Technicity × Functional Organ × Associated Milieu** as our fundamental unit of inquiry and design.
+Rather than treating interactive systems as discrete input–output pipelines, we design computational instruments that co-evolve with human perception and motor skill—taking the coupling of **Embodied Technicity × Functional Organ** as our fundamental unit for analyzing, prototyping, and cultivating new interactive systems.
 
 ### `hero.theory.lead.zh`
-不同于将动作编码为机器指令的「手势识别」或追求黑箱顺滑的「具身智能」，我们以「**具身技术性 × 功能器官 × 关联环境**」的耦合为基本分析与设计单元。
+我们不止于将交互系统视为离散的输入—输出通道，而是致力于设计能够与人的知觉和动作技艺共同演进的计算工具，以「**具身技术性 × 功能器官**」的耦合作为基础单元，用以分析、原型化并培育新一代交互系统。
 
 ### `hero.theory.body.en`
 Human technical practice unfolds across Leontiev’s three strata: oriented by motive (*Activity*), enacted through conscious bodily engagement (*Action*, solid red plane), and crystallized through practice into tacit, pre-reflective readiness (*Operation*, translucent ochre plane). Rather than an external decoder, an open technical artifact becomes a plastic, generative *Functional Organ* (dashed *O*) only through continuous *Constitutive Feedback*—shaping bodily skill and becoming together within a shared *Associated Milieu*.
