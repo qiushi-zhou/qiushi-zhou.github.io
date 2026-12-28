@@ -20,30 +20,6 @@ Embodied Technicity &<br />Interactive Organology
 ### `hero.subtitle.zh`
 Embodied Technicity & Interactive Organology
 
-### `masthead.left.heading.en`
-Embodied Technicity
-
-### `masthead.left.heading.zh`
-具身技术性 · 具身本能
-
-### `masthead.left.body.en`
-Human bodily skill (*savoir-faire*) and plastic body schema cultivated through action. Used here against “Embodied AI” to anchor computing in living human perceptual agency rather than machine autonomy.
-
-### `masthead.left.body.zh`
-人在行动中习得的可塑身体图式与局部技艺。以此对抗当下狂热的「具身智能」，将计算锚回活体人的感知能动性，而非机器的伪自主。
-
-### `masthead.right.heading.en`
-Interactive Organology
-
-### `masthead.right.heading.zh`
-交互器官学
-
-### `masthead.right.body.en`
-The study of how bodily capacities, open technical mechanisms, and associated milieus co-individuate into functional organs—turning philosophy of technology into generative HCI design.
-
-### `masthead.right.body.zh`
-研究身体能力、开放技术机制与关联环境如何共同具体化为功能器官——将技术哲学与活动理论转化为生成性人机交互设计方法。
-
 ### `hero.theory.kicker.en`
 Organological Coupling
 
@@ -63,10 +39,10 @@ Human technical practice unfolds across Leontiev’s three strata: oriented by m
 人的技术实践在活动理论的三重层级间往复展开：受动机牵引（*活动 Activity*）、经由有意识的身体行动落位（*行动 Action*，实心红面），并在反复演练中下沉结晶为前反思的身体准备状态（*操作 Operation*，无边界半透明黄面）。交互技术并非等待解码手势的外部代理，而是经由持续的**构成性反馈**与身体双向塑形，在关联环境中不断生成为可习得、可调校、充满可塑性的**功能器官**（虚线 *O*）。
 
 ### `hero.etymology.en`
-**ETIO** — **E**mbodied **T**echnicity & **I**nteractive **O**rganology. Echoing *etiology* (αἰτιολογία, the study of root causes and generative mechanisms), the name couples Latin *et* (“and”) with computing’s elemental *I/O* (input/output), while—in Bernard Stiegler’s pharmacological sense (*pharmakon*)—examining how technical interfaces act simultaneously as *poison* (grammatization and deskilling) and *remedy* (cultivating bodily *savoir-faire* and agency).
+**ETIO** — **E**mbodied **T**echnicity & **I**nteractive **O**rganology. Echoing *etiology* (αἰτιολογία, the study of root causes and generative mechanisms), the name puts Human-Computer Interaction’s elemental *I/O* (input/output) under Bernard Stiegler’s pharmacological lens (*pharmakon*), examining how technical interfaces act simultaneously as *poison* (grammatization and deskilling) and *remedy* (cultivating bodily *savoir-faire* and agency—embodied technicity).
 
 ### `hero.etymology.zh`
-**ETIO · 具身本能研究组** —— **E**mbodied **T**echnicity & **I**nteractive **O**rganology（具身技术性与交互器官学）。缩写谐音医学与哲学中的 *etiology*（病因学／本源机制研究），将拉丁语连词 *et*（“与／耦合”）同计算底层单元 *I/O*（输入／输出）相连；同时在斯蒂格勒的技术药理学（*pharmakon*）意义上，审视技术界面何以同时作为消解身体技艺的“毒药”与滋养个体化的“解药”。
+**ETIO · 具身本能研究组** —— **E**mbodied **T**echnicity & **I**nteractive **O**rganology（具身技术性与交互器官学）。缩写谐音医学与哲学中的 *etiology*（病因学／本源机制研究），将人机交互底层单元 *I/O*（输入／输出）置于斯蒂格勒的技术药理学（*pharmakon*）透镜下加以审视：技术界面何以同时作为消解身体技艺的“毒药”（语法化与去技能化），又作为滋养身体技艺与能动性——即具身技术性——的“解药”。
 
 ### `principles.p1.en`
 Associated milieu as condition & product

@@ -352,38 +352,28 @@
       pointer-events: none;
     }
 
-    .masthead-concept {
+    .masthead-flank {
       position: relative;
-      z-index: 2;
-      background-color: var(--bg);
-      border: 1px solid var(--hair);
-      border-top: 2px solid var(--red);
-      padding: 0.9rem 1rem;
-      font-size: 12.2px;
-      line-height: 1.65;
-      color: var(--g4);
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 185px;
+      pointer-events: none;
+      user-select: none;
     }
 
-    .masthead-concept--right {
-      border-top-color: var(--ochre);
+    .masthead-schematic {
+      display: block;
+      width: 100%;
+      max-width: 295px;
+      height: auto;
+      opacity: 0.72;
+      transition: opacity 0.2s ease;
     }
 
-    .masthead-concept-title {
-      font-family: var(--font-mono);
-      font-size: 10.8px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--red);
-      margin-bottom: 0.35rem;
-    }
-
-    .masthead-concept--right .masthead-concept-title {
-      color: var(--ink);
-    }
-
-    .masthead-concept p {
-      margin: 0;
+    :root[data-theme="dark"] .masthead-schematic {
+      opacity: 0.68;
     }
 
     .masthead-center {
@@ -1297,6 +1287,9 @@
         padding: 1.5rem;
         gap: 1rem;
       }
+      .masthead-flank {
+        display: none;
+      }
       .organ-stage-deck,
       .etymology-strip,
       .colophon-box {
@@ -1427,22 +1420,82 @@
               <circle cx="590" cy="120" r="225" fill="none" stroke="var(--hair)" stroke-width="0.8" stroke-dasharray="5 5" />
             </g>
             <g id="proun-layer-fg" style="transition: transform 0.09s ease-out;">
-              <polygon points="185,26 268,8 282,20 199,38" fill="var(--g1)" stroke="var(--hair)" stroke-width="0.75" />
-              <polygon points="898,196 986,174 996,188 908,210" fill="var(--ochre)" opacity="0.45" />
-              <rect x="916" y="24" width="10" height="10" fill="var(--red)" />
+              <line x1="362" y1="22" x2="376" y2="22" stroke="var(--hair)" stroke-width="0.8" />
+              <line x1="369" y1="15" x2="369" y2="29" stroke="var(--hair)" stroke-width="0.8" />
+              <line x1="804" y1="218" x2="818" y2="218" stroke="var(--hair)" stroke-width="0.8" />
+              <line x1="811" y1="211" x2="811" y2="225" stroke="var(--hair)" stroke-width="0.8" />
             </g>
           </svg>
 
-          <!-- Left Flank: Embodied Technicity Definition & Rationale -->
-          <div class="masthead-concept">
-            <div class="masthead-concept-title">
-              <span class="en" data-slot="masthead.left.heading.en">Embodied Technicity</span>
-              <span class="zh" data-slot="masthead.left.heading.zh">具身技术性 · 具身本能</span>
-            </div>
-            <p>
-              <span class="en" data-slot="masthead.left.body.en">Human bodily skill (<em>savoir-faire</em>) and plastic body schema cultivated through action. Used here against “Embodied AI” to anchor computing in living human perceptual agency rather than machine autonomy.</span>
-              <span class="zh" data-slot="masthead.left.body.zh">人在行动中习得的可塑身体图式与局部技艺。以此对抗当下狂热的「具身智能」，将计算锚回活体人的感知能动性，而非机器的伪自主。</span>
-            </p>
+          <!-- Left Flank: Brand-Agnostic Schematic XR Headset Technical Blueprint -->
+          <div class="masthead-flank masthead-flank--left" aria-hidden="true">
+            <svg class="masthead-schematic" viewBox="0 0 310 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Subtle Drafting Reference Circle & Crosshair -->
+              <circle cx="152" cy="108" r="78" stroke="var(--hair)" stroke-width="0.7" stroke-dasharray="2 4" />
+              <line x1="16" y1="138" x2="292" y2="74" stroke="var(--hair)" stroke-width="0.7" stroke-dasharray="4 4" />
+
+              <!-- Forward Binocular Optical Field-of-View Frustum (projecting down-left from visor) -->
+              <polygon points="74,102 18,128 38,176 110,140" fill="var(--ochre)" fill-opacity="0.07" stroke="none" />
+              <line x1="88" y1="104" x2="18" y2="128" stroke="var(--red)" stroke-width="0.8" stroke-dasharray="4 3" opacity="0.75" />
+              <line x1="126" y1="124" x2="54" y2="174" stroke="var(--red)" stroke-width="0.8" stroke-dasharray="4 3" opacity="0.75" />
+              <!-- Optical Axis Centerline Rays -->
+              <line x1="108" y1="112" x2="28" y2="148" stroke="var(--red)" stroke-width="0.75" stroke-dasharray="2 3" opacity="0.65" />
+              <line x1="142" y1="102" x2="62" y2="138" stroke="var(--red)" stroke-width="0.75" stroke-dasharray="2 3" opacity="0.5" />
+              <path d="M 32,124 A 62,62 0 0,0 56,168" stroke="var(--g3)" stroke-width="0.8" stroke-dasharray="2 3" />
+
+              <!-- Rear Cranial Halo Strap & Top Stabilizer Band (3/4 Isometric) -->
+              <!-- Back Far Strap Arm -->
+              <path d="M 184,74 C 218,58 258,64 274,84 C 282,94 278,108 264,118" stroke="var(--g3)" stroke-width="1.15" stroke-dasharray="4 2.5" />
+              <!-- Near Foreground Strap Arm -->
+              <path d="M 180,118 C 214,132 252,130 270,116 C 280,108 282,94 274,84" stroke="var(--ink)" stroke-width="1.25" />
+              <path d="M 180,108 C 212,121 248,120 264,108" stroke="var(--g3)" stroke-width="0.85" />
+              <!-- Top Crown Stabilizer Arch -->
+              <path d="M 122,68 C 148,26 226,24 260,72" stroke="var(--g3)" stroke-width="1.15" />
+              <path d="M 134,64 C 158,34 220,33 250,74" stroke="var(--hair)" stroke-width="0.8" stroke-dasharray="3 2.5" />
+              <!-- Occipital Counterweight Pad -->
+              <polygon points="260,92 276,86 280,112 264,118" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.15" />
+              <line x1="266" y1="98" x2="275" y2="95" stroke="var(--g3)" stroke-width="0.8" />
+              <line x1="267" y1="106" x2="276" y2="103" stroke="var(--g3)" stroke-width="0.8" />
+              <!-- Side Temple Pivot Joint -->
+              <circle cx="182" cy="112" r="5.5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.15" />
+              <circle cx="182" cy="112" r="1.9" fill="var(--red)" />
+
+              <!-- Facial Interface Cushion Gasket (Recessed Step Behind Visor) -->
+              <polygon points="154,64 188,78 188,120 154,106" fill="var(--paper)" fill-opacity="0.35" stroke="var(--g3)" stroke-width="1" stroke-dasharray="3 2" />
+              <line x1="100" y1="78" x2="154" y2="64" stroke="var(--g3)" stroke-width="0.9" stroke-dasharray="3 2" />
+
+              <!-- Main Horizontal Brand-Agnostic Geometric Optical Visor Chassis (~2.1:1 Horizontal Ratio) -->
+              <!-- Top Face of Visor -->
+              <polygon points="66,94 148,68 180,82 98,108" fill="var(--paper)" fill-opacity="0.65" stroke="var(--ink)" stroke-width="1.35" />
+              <!-- Right Side Cheek Wall -->
+              <polygon points="148,68 180,82 180,126 148,112" fill="var(--paper)" fill-opacity="0.35" stroke="var(--ink)" stroke-width="1.3" />
+              <!-- Front Horizontal Optical Faceplate (Facing Front-Left) -->
+              <polygon points="66,94 148,68 148,112 117,122 108,116 99,128 66,138" fill="var(--bg)" fill-opacity="0.84" stroke="var(--ink)" stroke-width="1.45" />
+              <!-- Subtle Bevel Frame Inset on Front Visor -->
+              <polygon points="73,98 141,76 141,107 116,115 108,110 100,120 73,129" fill="none" stroke="var(--g3)" stroke-width="0.75" />
+              <!-- Bottom Underside Edge -->
+              <line x1="98" y1="108" x2="98" y2="128" stroke="var(--hair)" stroke-width="0.7" stroke-dasharray="2 2" />
+              <line x1="148" y1="112" x2="180" y2="126" stroke="var(--ink)" stroke-width="1.3" />
+
+              <!-- Internal X-Ray Binocular Optical Lenses (Side-by-Side Horizontal Pair) -->
+              <ellipse cx="95" cy="109" rx="11" ry="8.5" transform="rotate(-17 95 109)" fill="var(--bg)" fill-opacity="0.4" stroke="var(--ink)" stroke-width="1.1" stroke-dasharray="2.5 2" />
+              <ellipse cx="129" cy="98" rx="11" ry="8.5" transform="rotate(-17 129 98)" fill="var(--bg)" fill-opacity="0.4" stroke="var(--ink)" stroke-width="1.1" stroke-dasharray="2.5 2" />
+              <!-- Optical Centers / Reticles -->
+              <circle cx="95" cy="109" r="2.6" stroke="var(--red)" stroke-width="1" />
+              <circle cx="129" cy="98" r="2.6" stroke="var(--red)" stroke-width="1" />
+              <!-- IPD Baseline Connecting Lens Centers -->
+              <line x1="95" y1="109" x2="129" y2="98" stroke="var(--red)" stroke-width="0.8" stroke-dasharray="2 2" />
+              <!-- Symmetric Minimal Tracking Apertures -->
+              <circle cx="78" cy="102" r="1.9" stroke="var(--ink)" stroke-width="0.95" />
+              <circle cx="136" cy="84" r="1.9" stroke="var(--ink)" stroke-width="0.95" />
+
+              <!-- IPD & Blueprint Dimension Callouts -->
+              <line x1="95" y1="96" x2="95" y2="54" stroke="var(--g3)" stroke-width="0.7" stroke-dasharray="2 2" />
+              <line x1="129" y1="85" x2="129" y2="43" stroke="var(--g3)" stroke-width="0.7" stroke-dasharray="2 2" />
+              <line x1="95" y1="58" x2="129" y2="47" stroke="var(--red)" stroke-width="0.9" />
+              <text x="110" y="42" text-anchor="middle" fill="var(--g3)" font-family="IBM Plex Mono, monospace" font-size="7.5" letter-spacing="0.8">IPD · OPTICAL AXIS</text>
+              <text x="155" y="182" text-anchor="middle" fill="var(--g3)" font-family="IBM Plex Mono, monospace" font-size="7.5" letter-spacing="0.9">XR HEADSET · SCHEMATIC</text>
+            </svg>
           </div>
 
           <!-- Strictly Centered Logo (3D Perspective Piercing: Red Plane passes THROUGH Tilted Dashed Ring O) & Title -->
@@ -1492,16 +1545,83 @@
             <p class="lab-title-secondary zh" data-slot="hero.subtitle.zh">Embodied Technicity &amp; Interactive Organology</p>
           </div>
 
-          <!-- Right Flank: Interactive Organology Definition & Rationale -->
-          <div class="masthead-concept masthead-concept--right">
-            <div class="masthead-concept-title">
-              <span class="en" data-slot="masthead.right.heading.en">Interactive Organology</span>
-              <span class="zh" data-slot="masthead.right.heading.zh">交互器官学</span>
-            </div>
-            <p>
-              <span class="en" data-slot="masthead.right.body.en">The study of how bodily capacities, open technical mechanisms, and associated milieus co-individuate into functional organs—turning philosophy of technology into generative HCI design.</span>
-              <span class="zh" data-slot="masthead.right.body.zh">研究身体能力、开放技术机制与关联环境如何共同具体化为功能器官——将技术哲学与活动理论转化为生成性人机交互设计方法。</span>
-            </p>
+          <!-- Right Flank: Schematic of Doug Engelbart's 1964 Wooden Mouse Prototype (SRI / CHM 1876) -->
+          <div class="masthead-flank masthead-flank--right" aria-hidden="true">
+            <svg class="masthead-schematic" viewBox="0 0 310 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Ground-Plane Cartesian Tracking Reference Grid -->
+              <circle cx="144" cy="116" r="74" stroke="var(--hair)" stroke-width="0.7" stroke-dasharray="2 4" />
+              <line x1="22" y1="156" x2="262" y2="82" stroke="var(--hair)" stroke-width="0.75" stroke-dasharray="4 4" />
+              <line x1="48" y1="90" x2="256" y2="168" stroke="var(--hair)" stroke-width="0.75" stroke-dasharray="4 4" />
+
+              <!-- Trailing Braided "Tail" Cord exiting Rear Center of Wooden Shell -->
+              <path d="M 206,82 C 234,74 246,94 268,86 C 280,82 288,72 296,64" stroke="var(--g3)" stroke-width="1.4" />
+              <path d="M 206,82 C 234,74 246,94 268,86 C 280,82 288,72 296,64" stroke="var(--bg)" stroke-width="0.55" stroke-dasharray="2 3" />
+              <!-- Rear Cord Grommet -->
+              <ellipse cx="204" cy="83" rx="3.5" ry="5" transform="rotate(-18 204 83)" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.05" />
+
+              <!-- Projected Ground Footprint beneath Wooden Shell -->
+              <polygon points="62,126 154,96 212,118 120,148" fill="var(--ochre)" fill-opacity="0.08" stroke="var(--hair)" stroke-width="0.75" stroke-dasharray="3 3" />
+
+              <!-- Hidden Back Edges of Hollowed Wooden Block (Cutaway X-Ray) -->
+              <line x1="62" y1="120" x2="154" y2="90" stroke="var(--g3)" stroke-width="0.8" stroke-dasharray="3 2.5" />
+              <line x1="154" y1="54" x2="154" y2="90" stroke="var(--g3)" stroke-width="0.8" stroke-dasharray="3 2.5" />
+              <line x1="154" y1="90" x2="212" y2="112" stroke="var(--g3)" stroke-width="0.8" stroke-dasharray="3 2.5" />
+
+              <!-- TWO VERTICALLY STANDING 90° KNIFE-EDGE METAL TRACKING WHEELS (Authentic 1964 SRI Mechanism) -->
+              <!-- Wheel 1 (X-Axis Transverse Upright Wheel standing in Front-Left Plane, protruding beneath underside) -->
+              <g>
+                <!-- Upright Knife-Edge Metal Disc (vertical plane parallel to front edge +58,+22) -->
+                <ellipse cx="96" cy="128" rx="9" ry="18.5" transform="rotate(-22 96 128)" fill="var(--paper)" fill-opacity="0.9" stroke="var(--ink)" stroke-width="1.4" />
+                <ellipse cx="96" cy="128" rx="5.5" ry="12" transform="rotate(-22 96 128)" stroke="var(--g3)" stroke-width="0.7" stroke-dasharray="2 2" />
+                <circle cx="96" cy="128" r="2.2" fill="var(--red)" />
+                <!-- Longitudinal Potentiometer Shaft & Drum (perpendicular to X-wheel) -->
+                <line x1="96" y1="128" x2="132" y2="116" stroke="var(--red)" stroke-width="1.1" stroke-dasharray="2.5 1.5" />
+                <ellipse cx="136" cy="115" rx="5.5" ry="9" transform="rotate(-18 136 115)" fill="var(--bg)" stroke="var(--red)" stroke-width="1" />
+                <line x1="133" y1="106" x2="144" y2="103" stroke="var(--red)" stroke-width="0.9" />
+                <line x1="138" y1="123" x2="149" y2="120" stroke="var(--red)" stroke-width="0.9" />
+              </g>
+
+              <!-- Wheel 2 (Y-Axis Longitudinal Upright Wheel standing at EXACT 90° along Right Underside) -->
+              <g>
+                <!-- Upright Knife-Edge Metal Disc (vertical plane parallel to side edge +92,-30) -->
+                <ellipse cx="164" cy="126" rx="10" ry="19" transform="rotate(19 164 126)" fill="var(--paper)" fill-opacity="0.9" stroke="var(--ink)" stroke-width="1.4" />
+                <ellipse cx="164" cy="126" rx="6" ry="12.5" transform="rotate(19 164 126)" stroke="var(--g3)" stroke-width="0.7" stroke-dasharray="2 2" />
+                <circle cx="164" cy="126" r="2.2" fill="var(--red)" />
+                <!-- Transverse Potentiometer Shaft & Drum (perpendicular to Y-wheel) -->
+                <line x1="164" y1="126" x2="138" y2="116" stroke="var(--red)" stroke-width="1.1" stroke-dasharray="2.5 1.5" />
+                <ellipse cx="152" cy="99" rx="5" ry="8" transform="rotate(20 152 99)" fill="var(--bg)" stroke="var(--red)" stroke-width="0.95" opacity="0.8" />
+                <line x1="164" y1="126" x2="152" y2="99" stroke="var(--hair)" stroke-width="0.65" stroke-dasharray="2 2" />
+              </g>
+
+              <!-- Outer Hand-Carved Wooden Block Shell (Elongated Rectangular Block, Cutaway Translucent Walls) -->
+              <!-- Top Carved Wooden Surface -->
+              <polygon points="62,84 154,54 212,76 120,106" fill="var(--bg)" fill-opacity="0.72" stroke="var(--ink)" stroke-width="1.45" />
+              <!-- Subtle Carved Wood-Grain Lines along Length -->
+              <line x1="78" y1="90" x2="168" y2="60" stroke="var(--hair)" stroke-width="0.65" />
+              <line x1="94" y1="96" x2="184" y2="66" stroke="var(--hair)" stroke-width="0.65" />
+              <line x1="108" y1="101" x2="198" y2="71" stroke="var(--hair)" stroke-width="0.65" />
+
+              <!-- Front Face (Short Edge) -->
+              <polygon points="62,84 120,106 120,142 62,120" fill="var(--paper)" fill-opacity="0.34" stroke="var(--ink)" stroke-width="1.35" />
+              <!-- Right Side Wall (Long Edge) -->
+              <polygon points="120,106 212,76 212,112 120,142" fill="var(--paper)" fill-opacity="0.22" stroke="var(--ink)" stroke-width="1.35" />
+
+              <!-- Iconic Single Small Square Push-Button tucked into Front-Right Top Corner -->
+              <polygon points="99,88 117,82 129,87 111,93" fill="var(--red)" fill-opacity="0.88" stroke="var(--ink)" stroke-width="1.05" />
+              <polygon points="99,88 111,93 111,98 99,93" fill="var(--red)" fill-opacity="0.62" stroke="var(--ink)" stroke-width="0.95" />
+              <polygon points="111,93 129,87 129,92 111,98" fill="var(--red)" fill-opacity="0.45" stroke="var(--ink)" stroke-width="0.95" />
+
+              <!-- Orthogonal X / Y Rolling Direction Arrows & 90° Right-Angle Symbol -->
+              <line x1="56" y1="146" x2="96" y2="161" stroke="var(--red)" stroke-width="1" />
+              <polyline points="90,162 96,161 92,156" stroke="var(--red)" stroke-width="1" />
+              <line x1="148" y1="158" x2="196" y2="142" stroke="var(--red)" stroke-width="1" />
+              <polyline points="190,141 196,142 192,147" stroke="var(--red)" stroke-width="1" />
+              <polyline points="118,153 125,156 131,152" stroke="var(--g3)" stroke-width="0.85" />
+
+              <text x="58" y="170" fill="var(--g3)" font-family="IBM Plex Mono, monospace" font-size="7.5" letter-spacing="0.6">X-WHEEL</text>
+              <text x="192" y="156" fill="var(--g3)" font-family="IBM Plex Mono, monospace" font-size="7.5" letter-spacing="0.6">Y-WHEEL · 90°</text>
+              <text x="144" y="38" text-anchor="middle" fill="var(--g3)" font-family="IBM Plex Mono, monospace" font-size="7.5" letter-spacing="0.8">ENGELBART · SRI 1964</text>
+            </svg>
           </div>
         </header>
 
@@ -1540,54 +1660,52 @@
               <div class="organ-stage-scrim" aria-hidden="true"></div>
               <div class="organ-stage-overlay">
                 <!-- English 4:3 SVG -->
-                <svg class="triad-svg en" viewBox="0 0 480 360" role="img" aria-label="An Organology of Interactive Technologies: Embodied Technicity (Activity, Action, Operation) coupled through Constitutive Feedback with a Plastic and Generative Functional Organ, Shaping and Becoming in the Associated Milieu">
+                <svg class="triad-svg en" viewBox="0 0 480 360" role="img" aria-label="An Organology of Interactive Technologies: Embodied Technicity (Activity, Action, Operation) coupled through Constitutive Feedback Loop with a Plastic and Generative Functional Organ, Shaping and Becoming in the Associated Milieu">
                   <text x="240" y="28" text-anchor="middle" fill="#F05248" font-size="12.5" font-weight="700" letter-spacing="1.1" font-family="IBM Plex Mono, monospace">AN ORGANOLOGY OF INTERACTIVE TECHNOLOGIES</text>
 
                   <rect x="18" y="42" width="444" height="278" fill="none" stroke="rgba(242,240,234,0.42)" stroke-dasharray="5 5" stroke-width="1.35" />
 
                   <text x="104" y="70" text-anchor="middle" fill="#F5F3EC" font-size="12.8" font-weight="600" font-family="IBM Plex Mono, monospace">Embodied Technicity</text>
 
-                  <!-- Vertical Axis I -->
+                  <!-- Vertical Axis -->
                   <rect x="42" y="96" width="6.5" height="176" fill="#F5F3EC" />
                   <line x1="36" y1="96" x2="54.5" y2="96" stroke="#F5F3EC" stroke-width="1.6" />
                   <line x1="36" y1="272" x2="54.5" y2="272" stroke="#F5F3EC" stroke-width="1.6" />
-                  <text x="45" y="295" text-anchor="middle" fill="#D6D3C9" font-size="11.5" font-weight="700" font-family="IBM Plex Mono, monospace">I</text>
 
-                  <!-- 3-Layer Activity Structure with Activity / Action / Operation floating cleanly ABOVE each plane -->
+                  <!-- 3-Layer Activity Structure with Activity / Action / Operation tilted parallel to each plane (-15.95°) -->
 
-                  <!-- Top Plane + Floating "Activity" -->
-                  <text x="106" y="102" text-anchor="middle" fill="#F5F3EC" font-size="11.5" font-weight="600" font-family="IBM Plex Mono, monospace">Activity</text>
+                  <!-- Top Plane + Tilted "Activity" -->
+                  <text x="98" y="110" text-anchor="middle" transform="rotate(-15.95 98 110)" fill="#F5F3EC" font-size="11.5" font-weight="600" font-family="IBM Plex Mono, monospace">Activity</text>
                   <polygon points="72,126 128,110 148,126 92,142" fill="none" stroke="#F5F3EC" stroke-width="1.35" stroke-dasharray="3.5 3.5" />
 
-                  <!-- Middle Plane (Solid Red) + Floating "Action" -->
-                  <text x="106" y="164" text-anchor="middle" fill="#FF8A82" font-size="11.5" font-weight="700" font-family="IBM Plex Mono, monospace">Action</text>
+                  <!-- Middle Plane (Solid Red) + Tilted "Action" -->
+                  <text x="98" y="172" text-anchor="middle" transform="rotate(-15.95 98 172)" fill="#FF8A82" font-size="11.5" font-weight="700" font-family="IBM Plex Mono, monospace">Action</text>
                   <polygon points="72,188 128,172 148,188 92,204" fill="#D6372E" stroke="none" />
 
-                  <!-- Bottom Plane (Borderless Translucent Yellow) + Floating "Operation" -->
-                  <text x="106" y="226" text-anchor="middle" fill="#F5CA66" font-size="11.5" font-weight="700" font-family="IBM Plex Mono, monospace">Operation</text>
+                  <!-- Bottom Plane (Borderless Translucent Yellow) + Tilted "Operation" -->
+                  <text x="98" y="234" text-anchor="middle" transform="rotate(-15.95 98 234)" fill="#F5CA66" font-size="11.5" font-weight="700" font-family="IBM Plex Mono, monospace">Operation</text>
                   <polygon points="72,250 128,234 148,250 92,266" fill="#E8AE38" fill-opacity="0.46" stroke="none" />
 
-                  <!-- Bidirectional Constitutive Feedback Arcs -->
+                  <!-- Bidirectional Constitutive Feedback Loop Arcs -->
                   <path d="M 162 154 C 210 118, 272 118, 316 154" fill="none" stroke="#F05248" stroke-width="2.1" />
                   <polyline points="236,123 244,127.5 236,132" fill="none" stroke="#F05248" stroke-width="1.7" />
                   <path d="M 316 214 C 272 250, 210 250, 162 214" fill="none" stroke="#F05248" stroke-width="2.1" />
                   <polyline points="244,238 236,242.5 244,247" fill="none" stroke="#F05248" stroke-width="1.7" />
 
-                  <text x="239" y="180" text-anchor="middle" fill="#F5F3EC" font-size="12" font-weight="700" font-family="IBM Plex Mono, monospace">Constitutive</text>
-                  <text x="239" y="197" text-anchor="middle" fill="#F5F3EC" font-size="12" font-weight="700" font-family="IBM Plex Mono, monospace">Feedback</text>
+                  <text x="239" y="179" text-anchor="middle" fill="#F5F3EC" font-size="11.8" font-weight="700" font-family="IBM Plex Mono, monospace">Constitutive</text>
+                  <text x="239" y="196" text-anchor="middle" fill="#F5F3EC" font-size="11.8" font-weight="700" font-family="IBM Plex Mono, monospace">Feedback Loop</text>
 
                   <!-- Right Pole: Functional Organ (Dashed O) -->
                   <text x="380" y="70" text-anchor="middle" fill="#F5F3EC" font-size="12.8" font-weight="600" font-family="IBM Plex Mono, monospace">Functional Organ</text>
                   <circle cx="380" cy="184" r="52" fill="none" stroke="#F5F3EC" stroke-width="3.6" stroke-dasharray="13 7.4" />
                   <text x="380" y="180" text-anchor="middle" fill="#F0B63A" font-size="12" font-weight="700" font-family="IBM Plex Mono, monospace">PLASTIC &amp;</text>
                   <text x="380" y="197" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">GENERATIVE</text>
-                  <text x="380" y="295" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">O · Open Tunable Organ</text>
 
                   <text x="240" y="344" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">Shaping and Becoming in the Associated Milieu</text>
                 </svg>
 
                 <!-- Chinese 4:3 SVG -->
-                <svg class="triad-svg zh" viewBox="0 0 480 360" role="img" aria-label="交互技术的器官学：具身技术性（活动、行动、操作）经由构成性反馈与可塑生成性功能器官耦合，在关联环境中塑形与生成">
+                <svg class="triad-svg zh" viewBox="0 0 480 360" role="img" aria-label="交互技术的器官学：具身技术性（活动、行动、操作）经由构成性反馈回路与可塑生成性功能器官耦合，在关联环境中塑形与生成">
                   <text x="240" y="28" text-anchor="middle" fill="#F05248" font-size="10.4" font-weight="700" letter-spacing="0.35" font-family="Noto Sans SC, PingFang SC, sans-serif">交互技术的器官学 · AN ORGANOLOGY OF INTERACTIVE TECHNOLOGIES</text>
 
                   <rect x="18" y="42" width="444" height="278" fill="none" stroke="rgba(242,240,234,0.42)" stroke-dasharray="5 5" stroke-width="1.35" />
@@ -1597,35 +1715,33 @@
                   <rect x="42" y="96" width="6.5" height="176" fill="#F5F3EC" />
                   <line x1="36" y1="96" x2="54.5" y2="96" stroke="#F5F3EC" stroke-width="1.6" />
                   <line x1="36" y1="272" x2="54.5" y2="272" stroke="#F5F3EC" stroke-width="1.6" />
-                  <text x="45" y="295" text-anchor="middle" fill="#D6D3C9" font-size="11.5" font-weight="700" font-family="IBM Plex Mono, monospace">I</text>
 
-                  <!-- Top Plane + Floating "活动 Activity" -->
-                  <text x="106" y="102" text-anchor="middle" fill="#F5F3EC" font-size="11.8" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">活动 Activity</text>
+                  <!-- Top Plane + Tilted "活动 Activity" -->
+                  <text x="100" y="109" text-anchor="middle" transform="rotate(-15.95 100 109)" fill="#F5F3EC" font-size="11.2" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">活动 Activity</text>
                   <polygon points="72,126 128,110 148,126 92,142" fill="none" stroke="#F5F3EC" stroke-width="1.35" stroke-dasharray="3.5 3.5" />
 
-                  <!-- Middle Plane (Solid Red) + Floating "行动 Action" -->
-                  <text x="106" y="164" text-anchor="middle" fill="#FF8A82" font-size="11.8" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">行动 Action</text>
+                  <!-- Middle Plane (Solid Red) + Tilted "行动 Action" -->
+                  <text x="100" y="171" text-anchor="middle" transform="rotate(-15.95 100 171)" fill="#FF8A82" font-size="11.2" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">行动 Action</text>
                   <polygon points="72,188 128,172 148,188 92,204" fill="#D6372E" stroke="none" />
 
-                  <!-- Bottom Plane (Borderless Translucent Yellow) + Floating "操作 Operation" -->
-                  <text x="106" y="226" text-anchor="middle" fill="#F5CA66" font-size="11.8" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">操作 Operation</text>
+                  <!-- Bottom Plane (Borderless Translucent Yellow) + Tilted "操作 Operation" -->
+                  <text x="100" y="233" text-anchor="middle" transform="rotate(-15.95 100 233)" fill="#F5CA66" font-size="11.2" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">操作 Operation</text>
                   <polygon points="72,250 128,234 148,250 92,266" fill="#E8AE38" fill-opacity="0.46" stroke="none" />
 
-                  <!-- Bidirectional Constitutive Feedback Arcs -->
+                  <!-- Bidirectional Constitutive Feedback Loop Arcs -->
                   <path d="M 162 154 C 210 118, 272 118, 316 154" fill="none" stroke="#F05248" stroke-width="2.1" />
                   <polyline points="236,123 244,127.5 236,132" fill="none" stroke="#F05248" stroke-width="1.7" />
                   <path d="M 316 214 C 272 250, 210 250, 162 214" fill="none" stroke="#F05248" stroke-width="2.1" />
                   <polyline points="244,238 236,242.5 244,247" fill="none" stroke="#F05248" stroke-width="1.7" />
 
-                  <text x="239" y="182" text-anchor="middle" fill="#F5F3EC" font-size="13" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">构成性反馈</text>
-                  <text x="239" y="199" text-anchor="middle" fill="#D6D3C9" font-size="11" font-family="IBM Plex Mono, monospace">Constitutive Feedback</text>
+                  <text x="239" y="180" text-anchor="middle" fill="#F5F3EC" font-size="12.6" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">构成性反馈回路</text>
+                  <text x="239" y="197" text-anchor="middle" fill="#D6D3C9" font-size="9.6" font-family="IBM Plex Mono, monospace">Constitutive Feedback Loop</text>
 
                   <!-- Right Pole: Functional Organ (Dashed O) -->
                   <text x="380" y="70" text-anchor="middle" fill="#F5F3EC" font-size="13.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">功能器官</text>
                   <circle cx="380" cy="184" r="52" fill="none" stroke="#F5F3EC" stroke-width="3.6" stroke-dasharray="13 7.4" />
                   <text x="380" y="180" text-anchor="middle" fill="#F0B63A" font-size="13" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">生成性</text>
                   <text x="380" y="198" text-anchor="middle" fill="#D6D3C9" font-size="12" font-family="Noto Sans SC, PingFang SC, sans-serif">可塑器官</text>
-                  <text x="380" y="295" text-anchor="middle" fill="#D6D3C9" font-size="11.5" font-family="Noto Sans SC, PingFang SC, sans-serif">O · 保留调校余地的器官</text>
 
                   <text x="240" y="344" text-anchor="middle" fill="#D6D3C9" font-size="10.6" font-family="Noto Sans SC, PingFang SC, sans-serif">在关联环境中塑形与生成 · Shaping and Becoming in the Associated Milieu</text>
                 </svg>
@@ -1637,8 +1753,8 @@
         <!-- Lower Band: Etymology / Pharmakon + P1–P4 Principles -->
         <div class="etymology-strip">
           <p class="etymology-text">
-            <span class="en" data-slot="hero.etymology.en"><strong>ETIO</strong> — <strong>E</strong>mbodied <strong>T</strong>echnicity &amp; <strong>I</strong>nteractive <strong>O</strong>rganology. Echoing <em>etiology</em> (αἰτιολογία, the study of root causes and generative mechanisms), the name couples Latin <em>et</em> (“and”) with computing’s elemental <em>I/O</em> (input/output), while—in Bernard Stiegler’s pharmacological sense (<em>pharmakon</em>)—examining how technical interfaces act simultaneously as <em>poison</em> (grammatization and deskilling) and <em>remedy</em> (cultivating bodily <em>savoir-faire</em> and agency).</span>
-            <span class="zh" data-slot="hero.etymology.zh"><strong>ETIO · 具身本能研究组</strong> —— <strong>E</strong>mbodied <strong>T</strong>echnicity &amp; <strong>I</strong>nteractive <strong>O</strong>rganology（具身技术性与交互器官学）。缩写谐音医学与哲学中的 <em>etiology</em>（病因学／本源机制研究），将拉丁语连词 <em>et</em>（“与／耦合”）同计算底层单元 <em>I/O</em>（输入／输出）相连；同时在斯蒂格勒的技术药理学（<em>pharmakon</em>）意义上，审视技术界面何以同时作为消解身体技艺的“毒药”与滋养个体化的“解药”。</span>
+            <span class="en" data-slot="hero.etymology.en"><strong>ETIO</strong> — <strong>E</strong>mbodied <strong>T</strong>echnicity &amp; <strong>I</strong>nteractive <strong>O</strong>rganology. Echoing <em>etiology</em> (αἰτιολογία, the study of root causes and generative mechanisms), the name puts Human-Computer Interaction’s elemental <em>I/O</em> (input/output) under Bernard Stiegler’s pharmacological lens (<em>pharmakon</em>), examining how technical interfaces act simultaneously as <em>poison</em> (grammatization and deskilling) and <em>remedy</em> (cultivating bodily <em>savoir-faire</em> and agency—embodied technicity).</span>
+            <span class="zh" data-slot="hero.etymology.zh"><strong>ETIO · 具身本能研究组</strong> —— <strong>E</strong>mbodied <strong>T</strong>echnicity &amp; <strong>I</strong>nteractive <strong>O</strong>rganology（具身技术性与交互器官学）。缩写谐音医学与哲学中的 <em>etiology</em>（病因学／本源机制研究），将人机交互底层单元 <em>I/O</em>（输入／输出）置于斯蒂格勒的技术药理学（<em>pharmakon</em>）透镜下加以审视：技术界面何以同时作为消解身体技艺的“毒药”（语法化与去技能化），又作为滋养身体技艺与能动性——即具身技术性——的“解药”。</span>
           </p>
 
           <div class="principles-mini">
