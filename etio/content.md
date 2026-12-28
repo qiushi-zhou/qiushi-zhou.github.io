@@ -44,24 +44,6 @@ The study of how bodily capacities, open technical mechanisms, and associated mi
 ### `masthead.right.body.zh`
 研究身体能力、开放技术机制与关联环境如何共同具体化为功能器官——将技术哲学与活动理论转化为生成性人机交互设计方法。
 
-### `hero.thesis.en`
-Departing from *gesture-recognition* paradigms that encode bodily movement into machine commands—and from black-box automation under the banner of *Embodied AI*—we take the coupling of **Bodily Capacity × Technical Mechanism × Associated Milieu** as our fundamental unit of analysis and design, uniting Simondon’s philosophy of technology and Activity Theory with hands-on spatial interaction engineering to build systems genuinely compatible with evolving human skill.
-
-### `hero.thesis.zh`
-不同于将动作编码为机器指令的「手势识别」或追求黑箱顺滑的「具身智能」，我们以「**身体能力 × 技术机制 × 关联环境**」的耦合为基本分析与设计单元，结合西蒙东技术哲学、活动理论与一线空间交互工程，探索真正兼容于人类技艺演进的交互系统。
-
-### `hero.action.heading.en`
-From Gesture Recognition to Bodily Action
-
-### `hero.action.heading.zh`
-从「手势识别」转向「身体行动」与可塑器官
-
-### `hero.action.body.en`
-Rooted in the interaction-technique lineage of Buxton, Hinckley, and Pfeuffer, we weave input, output, and constitutive feedback directly into bodily action—allowing conscious actions (solid red plane) to crystallize into tacit operations (translucent ochre plane) while keeping the dashed organ open to human retuning and neuro-bodily plasticity.
-
-### `hero.action.body.zh`
-立足于 Buxton、Hinckley 与 Pfeuffer 的交互技术发明传统，我们将输入、输出与构成性反馈直接织入身体行动（中层实心红面），使其在实践中下沉结晶为前反思的身体操作（底层无边界半透明黄面），并以虚线敞口保留功能器官（*O*）的可塑性、生成性与人的调校权。
-
 ### `hero.etymology.en`
 **ETIO** — **E**mbodied **T**echnicity & **I**nteractive **O**rganology. Echoing *etiology* (αἰτιολογία, the study of root causes and generative mechanisms), the name couples Latin *et* (“and”) with computing’s elemental *I/O* (input/output), while—in Bernard Stiegler’s pharmacological sense (*pharmakon*)—examining how technical interfaces act simultaneously as *poison* (grammatization and deskilling) and *remedy* (cultivating bodily *savoir-faire* and agency).
 

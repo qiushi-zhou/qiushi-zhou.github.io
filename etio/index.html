@@ -429,68 +429,27 @@
       color: var(--g3);
     }
 
-    /* Height-Matched 2x2 Grid Deck: Row 1 = Video & Organ Diagram (Exact Same Height!) */
-    .hero-deck {
-      display: grid;
-      grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.38fr);
-      grid-template-rows: auto auto;
-    }
-
-    .deck-cell {
-      padding: 1.4rem 1.5rem;
-    }
-
-    .deck-video-cell {
-      grid-column: 1;
-      grid-row: 1;
-      border-right: 1px solid var(--ink);
-      border-bottom: 1px solid var(--hair);
+    /* Centered 4:3 Stage: Silent Forsythe Loop Background + Overlaid Functional Organ Diagram */
+    .organ-stage-wrap {
+      padding: 1.65rem 1.85rem;
       background-color: var(--paper);
       display: flex;
-      align-items: stretch;
+      justify-content: center;
+      align-items: center;
     }
 
-    .deck-organ-cell {
-      grid-column: 2;
-      grid-row: 1;
-      border-bottom: 1px solid var(--hair);
-      background-color: var(--bg);
-      display: flex;
-      align-items: stretch;
-    }
-
-    .deck-thesis-cell {
-      grid-column: 1;
-      grid-row: 2;
-      border-right: 1px solid var(--ink);
-      background-color: var(--paper);
-      display: flex;
-      align-items: stretch;
-    }
-
-    .deck-action-cell {
-      grid-column: 2;
-      grid-row: 2;
-      background-color: var(--bg);
-      display: flex;
-      align-items: stretch;
-    }
-
-    /* Silent Borderless Motion Plate Stretching to Match Right Organ Diagram Height */
-    .motion-plate {
+    .organ-stage {
       position: relative;
       width: 100%;
-      height: 100%;
-      min-height: 260px;
+      max-width: 760px;
+      aspect-ratio: 4 / 3;
       background-color: #080808;
       border: 1px solid var(--ink);
-      box-shadow: 5px 5px 0 var(--g2);
+      box-shadow: 8px 8px 0 var(--g2);
       overflow: hidden;
-      pointer-events: none;
-      user-select: none;
     }
 
-    .motion-plate video {
+    .organ-stage video {
       position: absolute;
       inset: 0;
       width: 100%;
@@ -498,67 +457,33 @@
       object-fit: cover;
       display: block;
       pointer-events: none;
+      user-select: none;
     }
 
-    /* Protagonist Right Organ Diagram Box Stretching to Exact Same Height */
-    .organ-diagram-box {
+    .organ-stage-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: radial-gradient(circle at 50% 50%, rgba(8, 8, 8, 0.32) 0%, rgba(8, 8, 8, 0.56) 100%);
+      pointer-events: none;
+    }
+
+    .organ-stage-overlay {
+      position: relative;
+      z-index: 3;
       width: 100%;
       height: 100%;
-      border: 1px solid var(--ink);
-      background-color: var(--paper);
-      padding: 1.15rem 1.15rem 0.95rem;
-      box-shadow: 7px 7px 0 var(--g1);
+      padding: 1.15rem 1.35rem;
       display: flex;
       align-items: center;
       justify-content: center;
+      pointer-events: none;
     }
 
     .triad-svg {
       display: block;
       width: 100%;
-      height: auto;
-    }
-
-    .thesis-box {
-      width: 100%;
-      background-color: var(--bg);
-      border: 1px solid var(--hair);
-      border-left: 3px solid var(--red);
-      padding: 0.95rem 1.1rem;
-      font-size: 0.92rem;
-      line-height: 1.78;
-      color: var(--ink);
-    }
-
-    html[data-lang="zh"] .thesis-box {
-      font-family: var(--font-serif);
-      font-size: 0.93rem;
-      line-height: 1.88;
-    }
-
-    .thesis-box strong {
-      font-weight: 700;
-      border-bottom: 1px solid var(--red);
-    }
-
-    .action-note {
-      width: 100%;
-      border: 1px solid var(--hair);
-      background-color: var(--paper);
-      padding: 0.95rem 1.15rem;
-      font-size: 13px;
-      line-height: 1.75;
-      color: var(--g4);
-    }
-
-    .action-note-head {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--red);
-      margin-bottom: 0.3rem;
+      height: 100%;
     }
 
     .etymology-strip {
@@ -754,42 +679,12 @@
       background-color: #141414;
     }
 
-    .feature-media--wechat::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 3;
-      pointer-events: none;
-      background-color: rgba(255, 255, 255, 0.22);
-      opacity: 1;
-      transition: opacity 0.35s ease;
-    }
-
-    :root[data-theme="dark"] .feature-media--wechat::after {
-      background-color: rgba(8, 8, 8, 0.34);
-    }
-
     .feature-media--wechat img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       object-position: center 30%;
       display: block;
-      filter: grayscale(100%) contrast(0.96) brightness(1.06);
-      transition: transform 0.35s ease, filter 0.35s ease;
-    }
-
-    :root[data-theme="dark"] .feature-media--wechat img {
-      filter: grayscale(100%) contrast(1.08) brightness(0.76);
-    }
-
-    .feature-card:hover .feature-media--wechat::after {
-      opacity: 0;
-    }
-
-    .feature-card:hover .feature-media--wechat img {
-      transform: scale(1.03);
-      filter: grayscale(100%) contrast(1.05) brightness(1);
     }
 
     .feature-body {
@@ -1039,7 +934,7 @@
 
     .pi-plinth {
       display: grid;
-      grid-template-columns: 140px minmax(0, 1fr);
+      grid-template-columns: 148px minmax(0, 1fr);
       gap: 1.5rem;
       padding: 1.25rem;
       max-width: 820px;
@@ -1048,16 +943,16 @@
 
     .member-grid {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 1.25rem;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 0.9rem;
     }
 
     .person-card {
-      padding: 0.9rem;
+      padding: 0.65rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 0.65rem;
+      gap: 0.5rem;
     }
 
     .person-top-meta {
@@ -1065,9 +960,9 @@
       align-items: center;
       justify-content: space-between;
       font-family: var(--font-mono);
-      font-size: 10.5px;
+      font-size: 9.8px;
       color: var(--g3);
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.35rem;
     }
 
     .person-id {
@@ -1158,10 +1053,10 @@
     }
 
     .person-name {
-      margin: 0.55rem 0 0.2rem;
-      font-size: 0.98rem;
+      margin: 0.45rem 0 0.15rem;
+      font-size: 0.86rem;
       font-weight: 700;
-      line-height: 1.32;
+      line-height: 1.28;
       color: var(--ink);
     }
 
@@ -1174,7 +1069,7 @@
       display: inline-flex;
       flex-wrap: wrap;
       align-items: baseline;
-      gap: 0.32rem;
+      gap: 0.22rem;
       transition: color 0.15s ease;
     }
 
@@ -1185,40 +1080,50 @@
     .person-name a.ext-link::after {
       content: "↗";
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 10px;
       color: var(--red);
     }
 
     .person-name .alt-name {
       font-family: var(--font-mono);
-      font-size: 0.78rem;
+      font-size: 0.72rem;
       font-weight: 500;
       color: var(--g3);
     }
 
     .person-role-line {
-      margin: 0 0 0.25rem;
+      margin: 0 0 0.2rem;
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 600;
       color: var(--red);
-      line-height: 1.45;
+      line-height: 1.4;
+    }
+
+    .pi-plinth .person-role-line {
+      font-size: 11.5px;
+      margin-bottom: 0.3rem;
     }
 
     .person-keywords {
       margin: 0;
-      font-size: 12.2px;
-      line-height: 1.55;
+      font-size: 11px;
+      line-height: 1.48;
       color: var(--g4);
+    }
+
+    .pi-plinth .person-keywords {
+      font-size: 12.5px;
+      line-height: 1.55;
     }
 
     .person-supervision {
       margin: 0;
-      padding-top: 0.45rem;
+      padding-top: 0.35rem;
       border-top: 1px solid var(--hair);
       font-family: var(--font-mono);
-      font-size: 10.6px;
-      line-height: 1.5;
+      font-size: 9.8px;
+      line-height: 1.45;
       color: var(--g3);
     }
 
@@ -1340,22 +1245,9 @@
         padding: 1.5rem;
         gap: 1rem;
       }
-      .hero-deck,
       .etymology-strip,
       .colophon-box {
         grid-template-columns: minmax(0, 1fr);
-      }
-      .deck-video-cell,
-      .deck-organ-cell,
-      .deck-thesis-cell,
-      .deck-action-cell {
-        grid-column: 1;
-        grid-row: auto;
-        border-right: none;
-      }
-      .motion-plate {
-        aspect-ratio: 4 / 3;
-        height: auto;
       }
       .colophon-cell {
         border-right: none;
@@ -1387,8 +1279,11 @@
       .masthead-center {
         padding: 1.25rem 1.15rem;
       }
-      .deck-cell {
-        padding: 1.1rem;
+      .organ-stage-wrap {
+        padding: 1rem;
+      }
+      .organ-stage-overlay {
+        padding: 0.65rem;
       }
       .principles-mini {
         grid-template-columns: minmax(0, 1fr);
@@ -1560,122 +1455,97 @@
           </div>
         </header>
 
-        <!-- Height-Matched 2x2 Hero Deck: Row 1 = Video & Organ Diagram (Exact Same Height!) -->
-        <div class="hero-deck">
-          <!-- Row 1 Left: Silent Borderless Motion Plate -->
-          <div class="deck-cell deck-video-cell">
-            <div class="motion-plate" aria-hidden="true">
-              <video
-                src="/assets/videos/forsythe-loop.mp4"
-                autoplay
-                loop
-                muted
-                playsinline
-                disablepictureinpicture
-                controlslist="nodownload noplaybackrate nofullscreen"
-                tabindex="-1"
-              ></video>
-            </div>
-          </div>
+        <!-- Centered 4:3 Stage: Silent Forsythe Loop as Background + Overlaid 4:3 Functional Organ Diagram -->
+        <div class="organ-stage-wrap">
+          <div class="organ-stage" aria-label="Functional Organ as Unit of Analysis and Design">
+            <video
+              src="/assets/videos/forsythe-loop.mp4"
+              autoplay
+              loop
+              muted
+              playsinline
+              disablepictureinpicture
+              controlslist="nodownload noplaybackrate nofullscreen"
+              tabindex="-1"
+              aria-hidden="true"
+            ></video>
+            <div class="organ-stage-scrim" aria-hidden="true"></div>
+            <div class="organ-stage-overlay">
+              <!-- English 4:3 SVG (High-Contrast Luminous Ink over Dark Monochrome Film) -->
+              <svg class="triad-svg en" viewBox="0 0 480 360" role="img" aria-label="Embodied Technicity (I and three-layer Activity structure) coupled via Interaction (I/O) with a dashed generative and plastic Technical Mechanism (O) within an Associated Milieu">
+                <text x="240" y="28" text-anchor="middle" fill="#F05248" font-size="12.5" font-weight="700" letter-spacing="1.1" font-family="IBM Plex Mono, monospace">FUNCTIONAL ORGAN AS UNIT OF ANALYSIS &amp; DESIGN</text>
 
-          <!-- Row 1 Right: Protagonist Functional Organ Diagram (Exact Same Height as Video) -->
-          <div class="deck-cell deck-organ-cell">
-            <div class="organ-diagram-box" aria-label="Functional Organ as Unit of Analysis and Design">
-              <!-- English SVG (Solid Red Middle Plane, Borderless Translucent Yellow Bottom Plane, Dashed O) -->
-              <svg class="triad-svg en" viewBox="0 0 440 252" role="img" aria-label="Embodied Technicity (I and three-layer Activity structure) coupled via Interaction (I/O) with a dashed generative and plastic Technical Mechanism (O) within an Associated Milieu">
-                <text x="220" y="18" text-anchor="middle" fill="var(--red)" font-size="11.2" font-weight="700" letter-spacing="0.9" font-family="IBM Plex Mono, monospace">FUNCTIONAL ORGAN AS UNIT OF ANALYSIS &amp; DESIGN</text>
+                <rect x="18" y="42" width="444" height="278" fill="none" stroke="rgba(242,240,234,0.42)" stroke-dasharray="5 5" stroke-width="1.35" />
 
-                <rect x="14" y="28" width="412" height="190" fill="none" stroke="var(--hair)" stroke-dasharray="4 4" stroke-width="1.3" />
-
-                <text x="86" y="49" text-anchor="middle" fill="var(--ink)" font-size="11.5" font-weight="600" font-family="IBM Plex Mono, monospace">Embodied Technicity</text>
+                <text x="98" y="72" text-anchor="middle" fill="#F5F3EC" font-size="13" font-weight="600" font-family="IBM Plex Mono, monospace">Embodied Technicity</text>
 
                 <!-- Left 3-Layer Activity Structure: Translucent Borderless Yellow Bottom -> Solid Red Middle -> Wireframe Top -->
-                <line x1="82" y1="62" x2="82" y2="176" stroke="var(--hair)" stroke-width="0.9" stroke-dasharray="2.5 2.5" />
-                <polygon points="58,156 102,144 118,156 74,168" fill="var(--ochre)" fill-opacity="0.42" stroke="none" />
-                <polygon points="58,119 102,107 118,119 74,131" fill="var(--red)" stroke="none" />
-                <polygon points="58,82 102,70 118,82 74,94" fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="3 3" />
+                <line x1="96" y1="90" x2="96" y2="262" stroke="rgba(242,240,234,0.35)" stroke-width="1" stroke-dasharray="3 3" />
+                <polygon points="68,236 122,220 140,236 86,252" fill="#E8AE38" fill-opacity="0.46" stroke="none" />
+                <polygon points="68,180 122,164 140,180 86,196" fill="#D6372E" stroke="none" />
+                <polygon points="68,124 122,108 140,124 86,140" fill="none" stroke="#F5F3EC" stroke-width="1.35" stroke-dasharray="3.5 3.5" />
 
                 <!-- Bodily Axis (I) -->
-                <rect x="38" y="66" width="5.5" height="106" fill="var(--ink)" />
-                <line x1="33" y1="66" x2="48.5" y2="66" stroke="var(--ink)" stroke-width="1.4" />
-                <line x1="33" y1="172" x2="48.5" y2="172" stroke="var(--ink)" stroke-width="1.4" />
+                <rect x="44" y="96" width="6.5" height="162" fill="#F5F3EC" />
+                <line x1="38" y1="96" x2="56.5" y2="96" stroke="#F5F3EC" stroke-width="1.6" />
+                <line x1="38" y1="258" x2="56.5" y2="258" stroke="#F5F3EC" stroke-width="1.6" />
 
-                <text x="82" y="196" text-anchor="middle" fill="var(--g3)" font-size="10.5" font-family="IBM Plex Mono, monospace">I · Activity / Action / Operation</text>
+                <text x="96" y="294" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">I · Activity / Action / Operation</text>
 
                 <!-- Bidirectional Constitutive Loop -->
-                <path d="M 132 98 C 180 68, 246 68, 292 98" fill="none" stroke="var(--red)" stroke-width="1.8" />
-                <polyline points="209,72 216,76 209,80" fill="none" stroke="var(--red)" stroke-width="1.45" />
-                <path d="M 292 140 C 246 170, 180 170, 132 140" fill="none" stroke="var(--red)" stroke-width="1.8" />
-                <polyline points="216,158 209,162 216,166" fill="none" stroke="var(--red)" stroke-width="1.45" />
+                <path d="M 156 150 C 206 112, 272 112, 318 150" fill="none" stroke="#F05248" stroke-width="2.1" />
+                <polyline points="234,117 242,121.5 234,126" fill="none" stroke="#F05248" stroke-width="1.7" />
+                <path d="M 318 210 C 272 248, 206 248, 156 210" fill="none" stroke="#F05248" stroke-width="2.1" />
+                <polyline points="242,234 234,238.5 242,243" fill="none" stroke="#F05248" stroke-width="1.7" />
 
-                <text x="212" y="116" text-anchor="middle" fill="var(--red)" font-size="11" font-weight="600" font-family="IBM Plex Mono, monospace">Interaction (I/O)</text>
-                <text x="212" y="131" text-anchor="middle" fill="var(--g3)" font-size="10.2" font-family="IBM Plex Mono, monospace">Constitutive Feedback</text>
+                <text x="237" y="175" text-anchor="middle" fill="#F5F3EC" font-size="12.5" font-weight="700" font-family="IBM Plex Mono, monospace">Interaction (I/O)</text>
+                <text x="237" y="194" text-anchor="middle" fill="#D6D3C9" font-size="11" font-family="IBM Plex Mono, monospace">Constitutive Feedback</text>
 
                 <!-- Right Pole: Dashed Generative & Plastic Organ O -->
-                <text x="346" y="49" text-anchor="middle" fill="var(--ink)" font-size="11.5" font-weight="600" font-family="IBM Plex Mono, monospace">Technical Mechanism</text>
-                <circle cx="346" cy="119" r="42" fill="none" stroke="var(--ink)" stroke-width="3.2" stroke-dasharray="10.5 6" />
-                <text x="346" y="116" text-anchor="middle" fill="var(--ochre)" font-size="10.5" font-weight="700" font-family="IBM Plex Mono, monospace">PLASTIC &amp;</text>
-                <text x="346" y="129" text-anchor="middle" fill="var(--g3)" font-size="10.2" font-family="IBM Plex Mono, monospace">GENERATIVE</text>
-                <text x="346" y="196" text-anchor="middle" fill="var(--g3)" font-size="10.5" font-family="IBM Plex Mono, monospace">O · Open Tunable Organ</text>
+                <text x="378" y="72" text-anchor="middle" fill="#F5F3EC" font-size="13" font-weight="600" font-family="IBM Plex Mono, monospace">Technical Mechanism</text>
+                <circle cx="378" cy="180" r="52" fill="none" stroke="#F5F3EC" stroke-width="3.6" stroke-dasharray="13 7.4" />
+                <text x="378" y="176" text-anchor="middle" fill="#F0B63A" font-size="12" font-weight="700" font-family="IBM Plex Mono, monospace">PLASTIC &amp;</text>
+                <text x="378" y="193" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">GENERATIVE</text>
+                <text x="378" y="294" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">O · Open Tunable Organ</text>
 
-                <text x="220" y="237" text-anchor="middle" fill="var(--g3)" font-size="10.8" font-family="IBM Plex Mono, monospace">Associated Milieu (Condition &amp; Co-Product)</text>
+                <text x="240" y="344" text-anchor="middle" fill="#D6D3C9" font-size="11.5" font-family="IBM Plex Mono, monospace">Associated Milieu (Condition &amp; Co-Product)</text>
               </svg>
 
-              <!-- Chinese SVG -->
-              <svg class="triad-svg zh" viewBox="0 0 440 252" role="img" aria-label="具身技术性（I 与三层活动结构）同虚线可塑生成性技术机制（O）经由交互耦合（I/O）在关联环境中构成功能器官">
-                <text x="220" y="18" text-anchor="middle" fill="var(--red)" font-size="12" font-weight="700" letter-spacing="1" font-family="Noto Sans SC, PingFang SC, sans-serif">功能器官作为分析与设计单元 · FUNCTIONAL ORGAN</text>
+              <!-- Chinese 4:3 SVG -->
+              <svg class="triad-svg zh" viewBox="0 0 480 360" role="img" aria-label="具身技术性（I 与三层活动结构）同虚线可塑生成性技术机制（O）经由交互耦合（I/O）在关联环境中构成功能器官">
+                <text x="240" y="28" text-anchor="middle" fill="#F05248" font-size="13.5" font-weight="700" letter-spacing="1.2" font-family="Noto Sans SC, PingFang SC, sans-serif">功能器官作为分析与设计单元 · FUNCTIONAL ORGAN</text>
 
-                <rect x="14" y="28" width="412" height="190" fill="none" stroke="var(--hair)" stroke-dasharray="4 4" stroke-width="1.3" />
+                <rect x="18" y="42" width="444" height="278" fill="none" stroke="rgba(242,240,234,0.42)" stroke-dasharray="5 5" stroke-width="1.35" />
 
-                <text x="84" y="50" text-anchor="middle" fill="var(--ink)" font-size="12.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">具身技术性</text>
+                <text x="96" y="72" text-anchor="middle" fill="#F5F3EC" font-size="14" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">具身技术性</text>
 
-                <line x1="82" y1="62" x2="82" y2="176" stroke="var(--hair)" stroke-width="0.9" stroke-dasharray="2.5 2.5" />
-                <polygon points="58,156 102,144 118,156 74,168" fill="var(--ochre)" fill-opacity="0.42" stroke="none" />
-                <polygon points="58,119 102,107 118,119 74,131" fill="var(--red)" stroke="none" />
-                <polygon points="58,82 102,70 118,82 74,94" fill="none" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="3 3" />
+                <line x1="96" y1="90" x2="96" y2="262" stroke="rgba(242,240,234,0.35)" stroke-width="1" stroke-dasharray="3 3" />
+                <polygon points="68,236 122,220 140,236 86,252" fill="#E8AE38" fill-opacity="0.46" stroke="none" />
+                <polygon points="68,180 122,164 140,180 86,196" fill="#D6372E" stroke="none" />
+                <polygon points="68,124 122,108 140,124 86,140" fill="none" stroke="#F5F3EC" stroke-width="1.35" stroke-dasharray="3.5 3.5" />
 
-                <rect x="38" y="66" width="5.5" height="106" fill="var(--ink)" />
-                <line x1="33" y1="66" x2="48.5" y2="66" stroke="var(--ink)" stroke-width="1.4" />
-                <line x1="33" y1="172" x2="48.5" y2="172" stroke="var(--ink)" stroke-width="1.4" />
+                <rect x="44" y="96" width="6.5" height="162" fill="#F5F3EC" />
+                <line x1="38" y1="96" x2="56.5" y2="96" stroke="#F5F3EC" stroke-width="1.6" />
+                <line x1="38" y1="258" x2="56.5" y2="258" stroke="#F5F3EC" stroke-width="1.6" />
 
-                <text x="82" y="196" text-anchor="middle" fill="var(--g3)" font-size="11" font-family="Noto Sans SC, PingFang SC, sans-serif">I · 动机 / 身体行动 / 操作</text>
+                <text x="96" y="294" text-anchor="middle" fill="#D6D3C9" font-size="12" font-family="Noto Sans SC, PingFang SC, sans-serif">I · 动机 / 身体行动 / 操作</text>
 
-                <path d="M 132 98 C 180 68, 246 68, 292 98" fill="none" stroke="var(--red)" stroke-width="1.8" />
-                <polyline points="209,72 216,76 209,80" fill="none" stroke="var(--red)" stroke-width="1.45" />
-                <path d="M 292 140 C 246 170, 180 170, 132 140" fill="none" stroke="var(--red)" stroke-width="1.8" />
-                <polyline points="216,158 209,162 216,166" fill="none" stroke="var(--red)" stroke-width="1.45" />
+                <path d="M 156 150 C 206 112, 272 112, 318 150" fill="none" stroke="#F05248" stroke-width="2.1" />
+                <polyline points="234,117 242,121.5 234,126" fill="none" stroke="#F05248" stroke-width="1.7" />
+                <path d="M 318 210 C 272 248, 206 248, 156 210" fill="none" stroke="#F05248" stroke-width="2.1" />
+                <polyline points="242,234 234,238.5 242,243" fill="none" stroke="#F05248" stroke-width="1.7" />
 
-                <text x="212" y="116" text-anchor="middle" fill="var(--red)" font-size="12" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">交互耦合 (I/O)</text>
-                <text x="212" y="132" text-anchor="middle" fill="var(--g3)" font-size="10.8" font-family="Noto Sans SC, PingFang SC, sans-serif">构成性感知—运动回路</text>
+                <text x="237" y="175" text-anchor="middle" fill="#F5F3EC" font-size="13.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">交互耦合 (I/O)</text>
+                <text x="237" y="195" text-anchor="middle" fill="#D6D3C9" font-size="11.8" font-family="Noto Sans SC, PingFang SC, sans-serif">构成性感知—运动回路</text>
 
-                <text x="346" y="50" text-anchor="middle" fill="var(--ink)" font-size="12.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">技术机制</text>
-                <circle cx="346" cy="119" r="42" fill="none" stroke="var(--ink)" stroke-width="3.2" stroke-dasharray="10.5 6" />
-                <text x="346" y="116" text-anchor="middle" fill="var(--ochre)" font-size="11.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">生成性</text>
-                <text x="346" y="131" text-anchor="middle" fill="var(--g3)" font-size="11" font-family="Noto Sans SC, PingFang SC, sans-serif">可塑器官</text>
-                <text x="346" y="196" text-anchor="middle" fill="var(--g3)" font-size="11" font-family="Noto Sans SC, PingFang SC, sans-serif">O · 保留调校余地的机制</text>
+                <text x="378" y="72" text-anchor="middle" fill="#F5F3EC" font-size="14" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">技术机制</text>
+                <circle cx="378" cy="180" r="52" fill="none" stroke="#F5F3EC" stroke-width="3.6" stroke-dasharray="13 7.4" />
+                <text x="378" y="176" text-anchor="middle" fill="#F0B63A" font-size="13" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">生成性</text>
+                <text x="378" y="195" text-anchor="middle" fill="#D6D3C9" font-size="12" font-family="Noto Sans SC, PingFang SC, sans-serif">可塑器官</text>
+                <text x="378" y="294" text-anchor="middle" fill="#D6D3C9" font-size="12" font-family="Noto Sans SC, PingFang SC, sans-serif">O · 保留调校余地的机制</text>
 
-                <text x="220" y="237" text-anchor="middle" fill="var(--g3)" font-size="11.2" font-family="Noto Sans SC, PingFang SC, sans-serif">关联环境 · Associated Milieu（运作条件与共同产物）</text>
+                <text x="240" y="344" text-anchor="middle" fill="#D6D3C9" font-size="12.2" font-family="Noto Sans SC, PingFang SC, sans-serif">关联环境 · Associated Milieu（运作条件与共同产物）</text>
               </svg>
-            </div>
-          </div>
-
-          <!-- Row 2 Left: Core Thesis -->
-          <div class="deck-cell deck-thesis-cell">
-            <div class="thesis-box">
-              <span class="en" data-slot="hero.thesis.en">Departing from <em>gesture-recognition</em> paradigms that encode bodily movement into machine commands—and from black-box automation under the banner of <em>Embodied AI</em>—we take the coupling of <strong>Bodily Capacity × Technical Mechanism × Associated Milieu</strong> as our fundamental unit of analysis and design, uniting Simondon’s philosophy of technology and Activity Theory with hands-on spatial interaction engineering to build systems genuinely compatible with evolving human skill.</span>
-              <span class="zh" data-slot="hero.thesis.zh">不同于将动作编码为机器指令的「手势识别」或追求黑箱顺滑的「具身智能」，我们以「<strong>身体能力 × 技术机制 × 关联环境</strong>」的耦合为基本分析与设计单元，结合西蒙东技术哲学、活动理论与一线空间交互工程，探索真正兼容于人类技艺演进的交互系统。</span>
-            </div>
-          </div>
-
-          <!-- Row 2 Right: Bodily Action Stance -->
-          <div class="deck-cell deck-action-cell">
-            <div class="action-note">
-              <div class="action-note-head">
-                <span class="en" data-slot="hero.action.heading.en">From Gesture Recognition to Bodily Action</span>
-                <span class="zh" data-slot="hero.action.heading.zh">从「手势识别」转向「身体行动」与可塑器官</span>
-              </div>
-              <span class="en" data-slot="hero.action.body.en">Rooted in the interaction-technique lineage of Buxton, Hinckley, and Pfeuffer, we weave input, output, and constitutive feedback directly into bodily action—allowing conscious actions (solid red plane) to crystallize into tacit operations (translucent ochre plane) while keeping the dashed organ open to human retuning and neuro-bodily plasticity.</span>
-              <span class="zh" data-slot="hero.action.body.zh">立足于 Buxton、Hinckley 与 Pfeuffer 的交互技术发明传统，我们将输入、输出与构成性反馈直接织入身体行动（中层实心红面），使其在实践中下沉结晶为前反思的身体操作（底层无边界半透明黄面），并以虚线敞口保留功能器官（<em>O</em>）的可塑性、生成性与人的调校权。</span>
             </div>
           </div>
         </div>
@@ -2086,7 +1956,6 @@
             <div>
               <div class="person-top-meta">
                 <span class="person-id">ETIO · 01</span>
-                <span>Information Hub · HKUST(GZ)</span>
               </div>
               <h4 class="person-name">
                 <a href="/">
@@ -2266,12 +2135,12 @@
           </div>
         </div>
 
-        <!-- MPhil & Research Assistants -->
+        <!-- MPhil Students, Research Assistants & Student Collaborators (6 in One Row) -->
         <div class="tier-group">
           <h3 class="tier-header">
             <span class="tier-swatch tier-swatch--ochre" aria-hidden="true"></span>
-            <span class="en">MPhil Students &amp; Research Assistants</span>
-            <span class="zh">硕士研究生与研究助理</span>
+            <span class="en">MPhil Students, Research Assistants &amp; Collaborators</span>
+            <span class="zh">硕士生、研究助理与合作学生</span>
           </h3>
 
           <div class="member-grid">
@@ -2337,21 +2206,10 @@
                 </p>
               </div>
             </article>
-          </div>
-        </div>
 
-        <!-- Student Collaborators (Kenny before Yuri; Yilin = MPhil Student) -->
-        <div class="tier-group">
-          <h3 class="tier-header">
-            <span class="tier-swatch" aria-hidden="true"></span>
-            <span class="en">Student Collaborators</span>
-            <span class="zh">合作学生</span>
-          </h3>
-
-          <div class="member-grid">
             <article class="proun-card person-card" id="kenny-zhengyang-ma">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 11</span><span>Collaborator</span></div>
+                <div class="person-top-meta"><span class="person-id">ETIO · 11</span><span>Collab.</span></div>
                 <a class="portrait" href="https://zmk5566.github.io/" target="_blank" rel="noopener" aria-label="Kenny Zhengyang Ma website">
                   <span class="portrait-initials" aria-hidden="true">KM</span>
                   <img src="/assets/images/group/kenny.jpg" alt="Kenny Zhengyang Ma 马正阳" loading="lazy" onerror="this.remove()" />
@@ -2372,7 +2230,7 @@
 
             <article class="proun-card person-card" id="yuri-kuzmin">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 12</span><span>Collaborator</span></div>
+                <div class="person-top-meta"><span class="person-id">ETIO · 12</span><span>Collab.</span></div>
                 <a class="portrait" href="https://alakouzmin.github.io/" target="_blank" rel="noopener" aria-label="Yuri Kuzmin website">
                   <span class="portrait-initials" aria-hidden="true">YK</span>
                   <img src="/assets/images/group/yuri.jpeg" alt="Yuri Kuzmin" loading="lazy" onerror="this.remove()" />
@@ -2392,7 +2250,7 @@
 
             <article class="proun-card person-card" id="yilin-luo">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 13</span><span>Collaborator</span></div>
+                <div class="person-top-meta"><span class="person-id">ETIO · 13</span><span>Collab.</span></div>
                 <a class="portrait" href="#yilin-luo" aria-label="Yilin Luo">
                   <span class="portrait-initials" aria-hidden="true">YL</span>
                   <img src="/assets/images/group/yilin-luo.jpg" alt="Yilin Luo 罗伊琳" loading="lazy" onerror="this.remove()" />
