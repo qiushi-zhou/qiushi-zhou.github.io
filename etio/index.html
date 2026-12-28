@@ -369,11 +369,20 @@
       max-width: 295px;
       height: auto;
       opacity: 0.72;
-      transition: opacity 0.2s ease;
+      will-change: transform;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+    }
+
+    .masthead-band:hover .masthead-schematic {
+      opacity: 0.94;
     }
 
     :root[data-theme="dark"] .masthead-schematic {
       opacity: 0.68;
+    }
+
+    :root[data-theme="dark"] .masthead-band:hover .masthead-schematic {
+      opacity: 0.92;
     }
 
     .masthead-center {
@@ -2103,15 +2112,15 @@
 
             <article class="work-row" data-thread="theory">
               <div class="work-code">10</div>
-              <div class="work-venue" data-slot="works.10.venue">Exhibitions 2022–2023</div>
+              <div class="work-venue" data-slot="works.10.venue">Exhibition 2022</div>
               <div class="work-main">
-                <h3 class="work-title" data-slot="works.10.title">Guài (Melbourne Fringe) · Anthropomorphic Machine (Science Gallery Melbourne)</h3>
+                <h3 class="work-title" data-slot="works.10.title">Anthropomorphic Machine (Science Gallery Melbourne)</h3>
                 <p class="work-note">
-                  <span class="en" data-slot="works.10.note.en">Exhibited interactive installations combining mixed-reality mirrors, AI, and pneumatic tensegrity muscles (in collaboration with Stelarc, Mindy Meng Wang, and Monica Lim).</span>
-                  <span class="zh" data-slot="works.10.note.zh">结合混合现实镜面、人工智能与气动张拉整体结构（与 Stelarc、Mindy Meng Wang、Monica Lim 合作），展出于墨尔本艺穗节与墨尔本科学画廊。</span>
+                  <span class="en" data-slot="works.10.note.en">Exhibited interactive installation combining mixed-reality mirrors, AI, and pneumatic tensegrity muscles (in collaboration with Stelarc).</span>
+                  <span class="zh" data-slot="works.10.note.zh">结合混合现实镜面、人工智能与气动张拉整体结构（与 Stelarc 合作），展出于墨尔本科学画廊。</span>
                 </p>
               </div>
-              <div class="work-links"><a href="/publications/">INFO</a></div>
+              <div class="work-links"><a href="https://stelarc.org/anthropomorphic_machine.php" target="_blank" rel="noopener">INFO ↗</a></div>
             </article>
           </div>
         </div>
@@ -2155,7 +2164,7 @@
             </a>
             <div>
               <div class="person-top-meta">
-                <span class="person-id">ETIO · 01</span>
+                <span class="person-id"><span class="en">Assistant Professor</span><span class="zh">助理教授</span></span>
               </div>
               <h4 class="person-name">
                 <a href="/">
@@ -2164,8 +2173,8 @@
                 </a>
               </h4>
               <p class="person-role-line">
-                <span class="en" data-slot="person.qiushi.role.en">Assistant Professor · Thrust of Computational Media and Arts (CMA) &amp; Thrust of Internet of Things (IoT), Information Hub, HKUST(GZ)</span>
-                <span class="zh" data-slot="person.qiushi.role.zh">助理教授 · 香港科技大学（广州）信息枢纽 · 计算媒体与艺术学域（CMA）/ 物联网学域（IoT）</span>
+                <span class="en" data-slot="person.qiushi.role.en">Thrust of Computational Media and Arts (CMA) &amp; Thrust of Internet of Things (IoT), Information Hub, HKUST(GZ)</span>
+                <span class="zh" data-slot="person.qiushi.role.zh">香港科技大学（广州）信息枢纽 · 计算媒体与艺术学域（CMA）/ 物联网学域（IoT）</span>
               </p>
               <p class="person-keywords">
                 <span class="en" data-slot="person.qiushi.keywords.en">Spatial &amp; Eye–Hand Interaction · Mixed-Reality Mirrors · Philosophy of Technology · Activity Theory</span>
@@ -2192,7 +2201,7 @@
           <div class="member-grid">
             <article class="proun-card person-card" id="xuanyi-zhang">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 02</span><span>PhD</span></div>
+                <div class="person-top-meta"><span class="person-id">Primary</span><span>PhD</span></div>
                 <a class="portrait" href="https://www.linkedin.com/in/xyz0731/" target="_blank" rel="noopener" aria-label="Xuanyi Zhang LinkedIn">
                   <span class="portrait-initials" aria-hidden="true">XZ</span>
                   <img src="/assets/images/group/xuanyi-zhang.webp" alt="Xuanyi Zhang 张轩逸" loading="lazy" onerror="this.remove()" />
@@ -2216,7 +2225,7 @@
 
             <article class="proun-card person-card" id="diyang-dai">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 03</span><span>PhD</span></div>
+                <div class="person-top-meta"><span class="person-id">Primary</span><span>PhD</span></div>
                 <a class="portrait" href="https://diyangdai.github.io/" target="_blank" rel="noopener" aria-label="Diyang Dai website">
                   <span class="portrait-initials" aria-hidden="true">DD</span>
                   <img src="/assets/images/group/diyang-dai.webp" alt="Diyang Dai 戴涤杨" loading="lazy" onerror="this.remove()" />
@@ -2240,7 +2249,7 @@
 
             <article class="proun-card person-card" id="zhihua-zhong">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 04</span><span>PhD</span></div>
+                <div class="person-top-meta"><span class="person-id">Secondary</span><span>PhD</span></div>
                 <a class="portrait" href="https://isaac-paradox.github.io/" target="_blank" rel="noopener" aria-label="Zhihua Zhong website">
                   <span class="portrait-initials" aria-hidden="true">ZZ</span>
                   <img src="/assets/images/group/zhihua-zhong.png" alt="Zhihua Zhong 钟智华" loading="lazy" onerror="this.remove()" />
@@ -2264,7 +2273,7 @@
 
             <article class="proun-card person-card" id="alexander-bie">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 05</span><span>PhD</span></div>
+                <div class="person-top-meta"><span class="person-id">Secondary</span><span>PhD</span></div>
                 <a class="portrait" href="https://scholar.google.com/citations?user=u_gpRfAAAAAJ&amp;hl=da" target="_blank" rel="noopener" aria-label="Alexander Bie Google Scholar">
                   <span class="portrait-initials" aria-hidden="true">AB</span>
                   <img src="/assets/images/group/alex.jpeg" alt="Alexander Bie" loading="lazy" onerror="this.remove()" />
@@ -2287,7 +2296,7 @@
 
             <article class="proun-card person-card" id="shuyue-li">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 06</span><span>PhD</span></div>
+                <div class="person-top-meta"><span class="person-id">Secondary</span><span>PhD</span></div>
                 <a class="portrait" href="#shuyue-li" aria-label="Shuyue Li">
                   <span class="portrait-initials" aria-hidden="true">SL</span>
                   <img src="/assets/images/group/shuyue.jpg" alt="Shuyue Li 李姝玥" loading="lazy" onerror="this.remove()" />
@@ -2311,7 +2320,7 @@
 
             <article class="proun-card person-card" id="qijing-li">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 07</span><span>PhD</span></div>
+                <div class="person-top-meta"><span class="person-id">Secondary</span><span>PhD</span></div>
                 <a class="portrait" href="https://zoeliswork.persona.co/bio" target="_blank" rel="noopener" aria-label="Zoe Qi-Jing Li website">
                   <span class="portrait-initials" aria-hidden="true">ZL</span>
                   <img src="/assets/images/group/qijing-li.jpeg?v=2" alt="Zoe Qi-Jing Li 李启菁" loading="lazy" style="object-position: left center;" onerror="this.remove()" />
@@ -2346,7 +2355,7 @@
           <div class="member-grid">
             <article class="proun-card person-card" id="shuqi-xia">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 08</span><span>MPhil</span></div>
+                <div class="person-top-meta"><span class="person-id">Primary</span><span>MPhil</span></div>
                 <a class="portrait" href="https://scholar.google.com/citations?user=CU0y-NEAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener" aria-label="Shuqi Xia Google Scholar">
                   <span class="portrait-initials" aria-hidden="true">SX</span>
                   <img src="/assets/images/group/shuqi.jpeg" alt="Shuqi Xia 夏书淇" loading="lazy" onerror="this.remove()" />
@@ -2357,7 +2366,6 @@
                     <span class="zh">夏书淇 <span class="alt-name">Shuqi Xia</span></span>
                   </a>
                 </h4>
-                <p class="person-role-line"><span class="en">MPhil Student</span><span class="zh">硕士研究生</span></p>
                 <p class="person-keywords">
                   <span class="en" data-slot="person.shuqi.keywords.en">Extended Reality · Human–Computer Interaction · Computer Vision</span>
                   <span class="zh" data-slot="person.shuqi.keywords.zh">扩展现实 · 人机交互 · 计算机视觉</span>
@@ -2367,7 +2375,7 @@
 
             <article class="proun-card person-card" id="yangyang-he">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 09</span><span>RA</span></div>
+                <div class="person-top-meta"><span class="person-id">Primary</span><span>RA</span></div>
                 <a class="portrait" href="https://yang-yang-he.com/" target="_blank" rel="noopener" aria-label="Yangyang He website">
                   <span class="portrait-initials" aria-hidden="true">YH</span>
                   <img src="/assets/images/group/yangyang.jpg" alt="Yangyang He 何杨炀" loading="lazy" onerror="this.remove()" />
@@ -2378,7 +2386,6 @@
                     <span class="zh">何杨炀 <span class="alt-name">Yangyang He</span></span>
                   </a>
                 </h4>
-                <p class="person-role-line"><span class="en">Research Assistant</span><span class="zh">研究助理</span></p>
                 <p class="person-keywords">
                   <span class="en" data-slot="person.yangyang.keywords.en">Extended Reality · Human–AI Collaboration · Human–Robot Interaction</span>
                   <span class="zh" data-slot="person.yangyang.keywords.zh">扩展现实 · 人智协同 · 人机与机器人交互</span>
@@ -2388,7 +2395,7 @@
 
             <article class="proun-card person-card" id="jinda-yang">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 10</span><span>RA</span></div>
+                <div class="person-top-meta"><span class="person-id">Primary</span><span>RA</span></div>
                 <a class="portrait" href="#jinda-yang" aria-label="Jinda Yang">
                   <span class="portrait-initials" aria-hidden="true">JY</span>
                   <img src="/assets/images/group/jinda-yang.jpg" alt="Jinda Yang 杨金达" loading="lazy" onerror="this.remove()" />
@@ -2399,7 +2406,6 @@
                     <span class="zh">杨金达 <span class="alt-name">Jinda Yang</span></span>
                   </a>
                 </h4>
-                <p class="person-role-line"><span class="en">Research Assistant</span><span class="zh">研究助理</span></p>
                 <p class="person-keywords">
                   <span class="en" data-slot="person.jinda.keywords.en">Interactive Systems · Spatial Computing · Prototyping</span>
                   <span class="zh" data-slot="person.jinda.keywords.zh">交互系统 · 空间计算 · 原型开发</span>
@@ -2409,7 +2415,7 @@
 
             <article class="proun-card person-card" id="kenny-zhengyang-ma">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 11</span><span>Collab.</span></div>
+                <div class="person-top-meta"><span class="person-id">Collab.</span><span>PhD</span></div>
                 <a class="portrait" href="https://zmk5566.github.io/" target="_blank" rel="noopener" aria-label="Kenny Zhengyang Ma website">
                   <span class="portrait-initials" aria-hidden="true">KM</span>
                   <img src="/assets/images/group/kenny.jpg" alt="Kenny Zhengyang Ma 马正阳" loading="lazy" onerror="this.remove()" />
@@ -2420,7 +2426,6 @@
                     <span class="zh">马正阳 <span class="alt-name">Kenny Zhengyang Ma</span></span>
                   </a>
                 </h4>
-                <p class="person-role-line"><span class="en">PhD Candidate</span><span class="zh">博士候选人</span></p>
                 <p class="person-keywords">
                   <span class="en" data-slot="person.kenny.keywords.en">Post-Shanzhai · Low-Fidelity Embodied Intelligence</span>
                   <span class="zh" data-slot="person.kenny.keywords.zh">后山寨 · 低保真具身智能</span>
@@ -2430,7 +2435,7 @@
 
             <article class="proun-card person-card" id="yuri-kuzmin">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 12</span><span>Collab.</span></div>
+                <div class="person-top-meta"><span class="person-id">Collab.</span><span>PhD</span></div>
                 <a class="portrait" href="https://alakouzmin.github.io/" target="_blank" rel="noopener" aria-label="Yuri Kuzmin website">
                   <span class="portrait-initials" aria-hidden="true">YK</span>
                   <img src="/assets/images/group/yuri.jpeg" alt="Yuri Kuzmin" loading="lazy" onerror="this.remove()" />
@@ -2440,7 +2445,6 @@
                     <span>Yuri Kuzmin</span>
                   </a>
                 </h4>
-                <p class="person-role-line"><span class="en">PhD Candidate</span><span class="zh">博士候选人</span></p>
                 <p class="person-keywords">
                   <span class="en" data-slot="person.yuri.keywords.en">Handmade Electronic Music · Experimental Instruments · Media, Mending &amp; Maintenance</span>
                   <span class="zh" data-slot="person.yuri.keywords.zh">手工电子音乐 · 实验乐器建造 · 媒介修复与维护</span>
@@ -2450,7 +2454,7 @@
 
             <article class="proun-card person-card" id="yilin-luo">
               <div>
-                <div class="person-top-meta"><span class="person-id">ETIO · 13</span><span>Collab.</span></div>
+                <div class="person-top-meta"><span class="person-id">Collab.</span><span>MPhil</span></div>
                 <a class="portrait" href="#yilin-luo" aria-label="Yilin Luo">
                   <span class="portrait-initials" aria-hidden="true">YL</span>
                   <img src="/assets/images/group/yilin-luo.jpg" alt="Yilin Luo 罗伊琳" loading="lazy" onerror="this.remove()" />
@@ -2461,7 +2465,6 @@
                     <span class="zh">罗伊琳 <span class="alt-name">Yilin Luo</span></span>
                   </a>
                 </h4>
-                <p class="person-role-line"><span class="en">MPhil Student</span><span class="zh">硕士研究生</span></p>
                 <p class="person-keywords">
                   <span class="en" data-slot="person.yilin.keywords.en">Interactive Art · Extended Reality · Human–Computer Interaction</span>
                   <span class="zh" data-slot="person.yilin.keywords.zh">交互艺术 · 扩展现实 · 人机交互</span>
@@ -2589,6 +2592,9 @@
         });
       }
 
+      var schematicLeft = document.querySelector('.masthead-flank--left .masthead-schematic');
+      var schematicRight = document.querySelector('.masthead-flank--right .masthead-schematic');
+
       if (masthead && layerBg && layerFg) {
         masthead.addEventListener('mousemove', function (e) {
           var r = masthead.getBoundingClientRect();
@@ -2596,10 +2602,18 @@
           var ny = (e.clientY - r.top) / r.height - 0.5;
           layerBg.style.transform = 'translate(' + (-nx * 8).toFixed(1) + 'px,' + (-ny * 5).toFixed(1) + 'px)';
           layerFg.style.transform = 'translate(' + (nx * 14).toFixed(1) + 'px,' + (ny * 9).toFixed(1) + 'px)';
+          if (schematicLeft) {
+            schematicLeft.style.transform = 'translate(' + (nx * 18).toFixed(1) + 'px,' + (ny * 11).toFixed(1) + 'px) rotate(' + (nx * 3.2).toFixed(2) + 'deg)';
+          }
+          if (schematicRight) {
+            schematicRight.style.transform = 'translate(' + (-nx * 18).toFixed(1) + 'px,' + (ny * 11).toFixed(1) + 'px) rotate(' + (-nx * 3.2).toFixed(2) + 'deg)';
+          }
         });
         masthead.addEventListener('mouseleave', function () {
           layerBg.style.transform = 'translate(0,0)';
           layerFg.style.transform = 'translate(0,0)';
+          if (schematicLeft) schematicLeft.style.transform = 'translate(0,0) rotate(0deg)';
+          if (schematicRight) schematicRight.style.transform = 'translate(0,0) rotate(0deg)';
         });
       }
 

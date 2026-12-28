@@ -251,16 +251,16 @@ Twenty years of movement and felt creativity in HCI, and empirical evidence of d
 系统回顾人机交互二十年舞蹈与身体创造力研究，并实证揭示生成式 AI 对设计思维固着的影响。
 
 ### `works.10.venue`
-Exhibitions 2022–2023
+Exhibition 2022
 
 ### `works.10.title`
-Guài (Melbourne Fringe) · Anthropomorphic Machine (Science Gallery Melbourne)
+Anthropomorphic Machine (Science Gallery Melbourne)
 
 ### `works.10.note.en`
-Exhibited interactive installations combining mixed-reality mirrors, AI, and pneumatic tensegrity muscles (in collaboration with Stelarc, Mindy Meng Wang, and Monica Lim).
+Exhibited interactive installation combining mixed-reality mirrors, AI, and pneumatic tensegrity muscles (in collaboration with Stelarc).
 
 ### `works.10.note.zh`
-结合混合现实镜面、人工智能与气动张拉整体结构（与 Stelarc、Mindy Meng Wang、Monica Lim 合作），展出于墨尔本艺穗节与墨尔本科学画廊。
+结合混合现实镜面、人工智能与气动张拉整体结构（与 Stelarc 合作），展出于墨尔本科学画廊。
 
 ---
 
@@ -273,10 +273,10 @@ People
 研究团队
 
 ### `person.qiushi.role.en`
-Assistant Professor · Thrust of Computational Media and Arts (CMA) & Thrust of Internet of Things (IoT), Information Hub, HKUST(GZ)
+Thrust of Computational Media and Arts (CMA) & Thrust of Internet of Things (IoT), Information Hub, HKUST(GZ)
 
 ### `person.qiushi.role.zh`
-助理教授 · 香港科技大学（广州）信息枢纽 · 计算媒体与艺术学域（CMA）/ 物联网学域（IoT）
+香港科技大学（广州）信息枢纽 · 计算媒体与艺术学域（CMA）/ 物联网学域（IoT）
 
 ### `person.qiushi.keywords.en`
 Spatial & Eye–Hand Interaction · Mixed-Reality Mirrors · Philosophy of Technology · Activity Theory
