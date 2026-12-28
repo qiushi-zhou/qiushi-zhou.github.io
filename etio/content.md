@@ -44,6 +44,24 @@ The study of how bodily capacities, open technical mechanisms, and associated mi
 ### `masthead.right.body.zh`
 研究身体能力、开放技术机制与关联环境如何共同具体化为功能器官——将技术哲学与活动理论转化为生成性人机交互设计方法。
 
+### `hero.theory.kicker.en`
+Organological Coupling
+
+### `hero.theory.kicker.zh`
+器官学耦合与生成
+
+### `hero.theory.lead.en`
+Departing from *gesture-recognition* paradigms that encode bodily movement into machine commands—and from black-box automation under *Embodied AI*—we take the coupling of **Embodied Technicity × Functional Organ × Associated Milieu** as our fundamental unit of inquiry and design.
+
+### `hero.theory.lead.zh`
+不同于将动作编码为机器指令的「手势识别」或追求黑箱顺滑的「具身智能」，我们以「**具身技术性 × 功能器官 × 关联环境**」的耦合为基本分析与设计单元。
+
+### `hero.theory.body.en`
+Human technical practice unfolds across Leontiev’s three strata: oriented by motive (*Activity*), enacted through conscious bodily engagement (*Action*, solid red plane), and crystallized through practice into tacit, pre-reflective readiness (*Operation*, translucent ochre plane). Rather than an external decoder, an open technical artifact becomes a plastic, generative *Functional Organ* (dashed *O*) only through continuous *Constitutive Feedback*—shaping bodily skill and becoming together within a shared *Associated Milieu*.
+
+### `hero.theory.body.zh`
+人的技术实践在活动理论的三重层级间往复展开：受动机牵引（*活动 Activity*）、经由有意识的身体行动落位（*行动 Action*，实心红面），并在反复演练中下沉结晶为前反思的身体准备状态（*操作 Operation*，无边界半透明黄面）。交互技术并非等待解码手势的外部代理，而是经由持续的**构成性反馈**与身体双向塑形，在关联环境中不断生成为可习得、可调校、充满可塑性的**功能器官**（虚线 *O*）。
+
 ### `hero.etymology.en`
 **ETIO** — **E**mbodied **T**echnicity & **I**nteractive **O**rganology. Echoing *etiology* (αἰτιολογία, the study of root causes and generative mechanisms), the name couples Latin *et* (“and”) with computing’s elemental *I/O* (input/output), while—in Bernard Stiegler’s pharmacological sense (*pharmakon*)—examining how technical interfaces act simultaneously as *poison* (grammatization and deskilling) and *remedy* (cultivating bodily *savoir-faire* and agency).
 
@@ -321,10 +339,10 @@ Game Design · AR/XR Application Design · Computer Graphics
 游戏设计研究 · 扩展现实应用设计 · 计算机图形学
 
 ### `person.zhihua.sup.en`
-Co-supervised with [Tengjia Zuo](https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/)
+Co-supervised with [Tengjia Zuo (左腾嘉)](https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/)
 
 ### `person.zhihua.sup.zh`
-联合指导 · 与 [Tengjia Zuo](https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/)
+联合指导 · 与 [左腾嘉 (Tengjia Zuo)](https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/)
 
 ### `person.alex.keywords.en`
 Philosophy of Technology · Artificial Intelligence · Phenomenology & Creativity

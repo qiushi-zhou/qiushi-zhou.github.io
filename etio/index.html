@@ -9,7 +9,7 @@
   <meta property="og:description" content="Investigating the root sensorimotor and organological mechanisms of human–computer interaction at Information Hub, HKUST(GZ)." />
   <meta property="og:url" content="https://qiushi-zhou.github.io/etio/" />
   <meta property="og:image" content="https://qiushi-zhou.github.io/assets/images/group/qiushi.png" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0D0C'/%3E%3Cpolygon points='8,44 33,34 52,42 27,52' fill='%23E0A832' fill-opacity='0.45'/%3E%3Ccircle cx='46' cy='33' r='11' fill='none' stroke='%23F2F0EA' stroke-width='2.6' stroke-dasharray='4.3 2.6'/%3E%3Cpolygon points='11,34 36,24 55,32 30,42' fill='%23D6372E'/%3E%3Crect x='22' y='11' width='4.2' height='42' fill='%23F2F0EA'/%3E%3Cpolygon points='14,24 39,14 58,22 33,32' fill='none' stroke='%23F2F0EA' stroke-width='1.2' stroke-dasharray='2.5 2.5'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0D0C'/%3E%3Cpolygon points='8,44 33,34 52,42 27,52' fill='%23E0A832' fill-opacity='0.45'/%3E%3Cpath d='M 32.5,24.8 A 12.6,6.4 63.2 0,0 48.2,36.6' fill='none' stroke='%23F2F0EA' stroke-width='2.4' stroke-dasharray='3.8 2.4'/%3E%3Cpolygon points='11,34 36,24 55,32 30,42' fill='%23D6372E'/%3E%3Cpath d='M 48.2,36.6 A 12.6,6.4 63.2 0,0 32.5,24.8' fill='none' stroke='%23F2F0EA' stroke-width='2.4' stroke-dasharray='3.8 2.4'/%3E%3Crect x='22' y='11' width='4.2' height='42' fill='%23F2F0EA'/%3E%3Cpolygon points='14,24 39,14 58,22 33,32' fill='none' stroke='%23F2F0EA' stroke-width='1.2' stroke-dasharray='2.5 2.5'/%3E%3C/svg%3E" />
 
   <script>
     (function () {
@@ -429,9 +429,62 @@
       color: var(--g3);
     }
 
-    /* Centered 4:3 Stage: Silent Forsythe Loop Background + Overlaid Functional Organ Diagram */
+    /* 2-Column Hero Stage: Left Theoretical Exposition + Right 4:3 Video-Backed Organology Diagram */
+    .organ-stage-deck {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+      align-items: stretch;
+    }
+
+    .organ-theory-col {
+      padding: 1.75rem 1.85rem;
+      border-right: 1px solid var(--ink);
+      background-color: var(--bg);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1.15rem;
+    }
+
+    .organ-theory-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin: 0;
+    }
+
+    .organ-theory-lead {
+      margin: 0;
+      padding-left: 1rem;
+      border-left: 3px solid var(--red);
+      font-size: 0.96rem;
+      line-height: 1.82;
+      color: var(--ink);
+    }
+
+    html[data-lang="zh"] .organ-theory-lead {
+      font-family: var(--font-serif);
+      font-size: 0.96rem;
+      line-height: 1.92;
+    }
+
+    .organ-theory-lead strong {
+      font-weight: 700;
+      border-bottom: 1px solid var(--red);
+    }
+
+    .organ-theory-body {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.78;
+      color: var(--g4);
+    }
+
     .organ-stage-wrap {
-      padding: 1.65rem 1.85rem;
+      padding: 1.6rem 1.75rem;
       background-color: var(--paper);
       display: flex;
       justify-content: center;
@@ -441,7 +494,6 @@
     .organ-stage {
       position: relative;
       width: 100%;
-      max-width: 760px;
       aspect-ratio: 4 / 3;
       background-color: #080808;
       border: 1px solid var(--ink);
@@ -464,7 +516,7 @@
       position: absolute;
       inset: 0;
       z-index: 2;
-      background: radial-gradient(circle at 50% 50%, rgba(8, 8, 8, 0.32) 0%, rgba(8, 8, 8, 0.56) 100%);
+      background: radial-gradient(circle at 50% 50%, rgba(8, 8, 8, 0.34) 0%, rgba(8, 8, 8, 0.60) 100%);
       pointer-events: none;
     }
 
@@ -473,7 +525,7 @@
       z-index: 3;
       width: 100%;
       height: 100%;
-      padding: 1.15rem 1.35rem;
+      padding: 1rem 1.15rem;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1245,9 +1297,14 @@
         padding: 1.5rem;
         gap: 1rem;
       }
+      .organ-stage-deck,
       .etymology-strip,
       .colophon-box {
         grid-template-columns: minmax(0, 1fr);
+      }
+      .organ-theory-col {
+        border-right: none;
+        border-bottom: 1px solid var(--ink);
       }
       .colophon-cell {
         border-right: none;
@@ -1388,27 +1445,20 @@
             </p>
           </div>
 
-          <!-- Strictly Centered Logo (Interlocking Occlusion: Translucent Yellow Bottom, Solid Red Middle, Dashed O) & Title -->
+          <!-- Strictly Centered Logo (3D Perspective Piercing: Red Plane passes THROUGH Tilted Dashed Ring O) & Title -->
           <div class="masthead-center overshoot">
             <svg class="etio-logo-svg" viewBox="0 0 420 102" role="img" aria-label="ETIO — Embodied Technicity &amp; Interactive Organology">
-              <defs>
-                <!-- Right-half clip so the dashed O weaves BEHIND the red plane on the left and IN FRONT OF it on the right -->
-                <clipPath id="logo-o-front-arc">
-                  <rect x="102" y="20" width="40" height="64" />
-                </clipPath>
-              </defs>
-
-              <!-- 1. Bottom Stratum (Tacit Operation): Borderless Semi-Transparent Yellow Substrate -->
+              <!-- 1. Bottom Stratum (Operation): Borderless Semi-Transparent Yellow Substrate -->
               <polygon points="16,68 74,46 120,64 62,86" fill="var(--ochre)" fill-opacity="0.42" stroke="none" />
 
-              <!-- 2. Full Dashed O (Back & Left Arc passes BEHIND the solid crimson Action plane) -->
-              <circle cx="98" cy="50" r="21" fill="none" stroke="var(--ink)" stroke-width="3.6" stroke-dasharray="6.8 4.2" />
+              <!-- 2. LOWER HALF of Oblique 3D Dashed Ring O (w <= 0, dips BEHIND the solid crimson Action plane & emerges underneath) -->
+              <path d="M 71.78,29.70 A 28.99,14.75 63.17 0,0 108.90,56.74" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-dasharray="6.0 4.08" stroke-dashoffset="2.04" />
 
-              <!-- 3. Middle Stratum (Bodily Action): Solid Crimson Plane interlocking into O -->
+              <!-- 3. Middle Stratum (Bodily Action): Solid Crimson Plane piercing cleanly THROUGH the tilted 3D ring O -->
               <polygon points="22,50 80,28 126,46 68,68" fill="var(--red)" stroke="none" />
 
-              <!-- 4. Front Right Arc of Dashed O passing IN FRONT OF the right edge of the crimson plane -->
-              <circle cx="98" cy="50" r="21" fill="none" stroke="var(--ink)" stroke-width="3.6" stroke-dasharray="6.8 4.2" clip-path="url(#logo-o-front-arc)" />
+              <!-- 4. UPPER HALF of Oblique 3D Dashed Ring O (w >= 0, arches OVER and IN FRONT OF the solid crimson Action plane) -->
+              <path d="M 108.90,56.74 A 28.99,14.75 63.17 0,0 71.78,29.70" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-dasharray="6.0 4.08" stroke-dashoffset="2.04" />
 
               <!-- 5. Vertical Bodily Axis (I) piercing cleanly through all 3 strata -->
               <rect x="48" y="14" width="7" height="72" fill="var(--ink)" />
@@ -1455,97 +1505,131 @@
           </div>
         </header>
 
-        <!-- Centered 4:3 Stage: Silent Forsythe Loop as Background + Overlaid 4:3 Functional Organ Diagram -->
-        <div class="organ-stage-wrap">
-          <div class="organ-stage" aria-label="Functional Organ as Unit of Analysis and Design">
-            <video
-              src="/assets/videos/forsythe-loop.mp4"
-              autoplay
-              loop
-              muted
-              playsinline
-              disablepictureinpicture
-              controlslist="nodownload noplaybackrate nofullscreen"
-              tabindex="-1"
-              aria-hidden="true"
-            ></video>
-            <div class="organ-stage-scrim" aria-hidden="true"></div>
-            <div class="organ-stage-overlay">
-              <!-- English 4:3 SVG (High-Contrast Luminous Ink over Dark Monochrome Film) -->
-              <svg class="triad-svg en" viewBox="0 0 480 360" role="img" aria-label="Embodied Technicity (I and three-layer Activity structure) coupled via Interaction (I/O) with a dashed generative and plastic Technical Mechanism (O) within an Associated Milieu">
-                <text x="240" y="28" text-anchor="middle" fill="#F05248" font-size="12.5" font-weight="700" letter-spacing="1.1" font-family="IBM Plex Mono, monospace">FUNCTIONAL ORGAN AS UNIT OF ANALYSIS &amp; DESIGN</text>
+        <!-- 2-Column Hero Stage: Left Theoretical Description + Right 4:3 Video-Backed Organology Diagram -->
+        <div class="organ-stage-deck">
+          <!-- Left Column: Theoretical Exposition of the Organological Coupling -->
+          <div class="organ-theory-col">
+            <p class="organ-theory-kicker">
+              <span class="en" data-slot="hero.theory.kicker.en">Organological Coupling</span>
+              <span class="zh" data-slot="hero.theory.kicker.zh">器官学耦合与生成</span>
+            </p>
+            <p class="organ-theory-lead">
+              <span class="en" data-slot="hero.theory.lead.en">Departing from <em>gesture-recognition</em> paradigms that encode bodily movement into machine commands—and from black-box automation under <em>Embodied AI</em>—we take the coupling of <strong>Embodied Technicity × Functional Organ × Associated Milieu</strong> as our fundamental unit of inquiry and design.</span>
+              <span class="zh" data-slot="hero.theory.lead.zh">不同于将动作编码为机器指令的「手势识别」或追求黑箱顺滑的「具身智能」，我们以「<strong>具身技术性 × 功能器官 × 关联环境</strong>」的耦合为基本分析与设计单元。</span>
+            </p>
+            <p class="organ-theory-body">
+              <span class="en" data-slot="hero.theory.body.en">Human technical practice unfolds across Leontiev’s three strata: oriented by motive (<em>Activity</em>), enacted through conscious bodily engagement (<em>Action</em>, solid red plane), and crystallized through practice into tacit, pre-reflective readiness (<em>Operation</em>, translucent ochre plane). Rather than an external decoder, an open technical artifact becomes a plastic, generative <em>Functional Organ</em> (dashed <em>O</em>) only through continuous <em>Constitutive Feedback</em>—shaping bodily skill and becoming together within a shared <em>Associated Milieu</em>.</span>
+              <span class="zh" data-slot="hero.theory.body.zh">人的技术实践在活动理论的三重层级间往复展开：受动机牵引（<em>活动 Activity</em>）、经由有意识的身体行动落位（<em>行动 Action</em>，实心红面），并在反复演练中下沉结晶为前反思的身体准备状态（<em>操作 Operation</em>，无边界半透明黄面）。交互技术并非等待解码手势的外部代理，而是经由持续的<strong>构成性反馈</strong>与身体双向塑形，在关联环境中不断生成为可习得、可调校、充满可塑性的<strong>功能器官</strong>（虚线 <em>O</em>）。</span>
+            </p>
+          </div>
 
-                <rect x="18" y="42" width="444" height="278" fill="none" stroke="rgba(242,240,234,0.42)" stroke-dasharray="5 5" stroke-width="1.35" />
+          <!-- Right Column: 4:3 Stage (Silent Forsythe Loop Background + Overlaid 4:3 Organology Diagram) -->
+          <div class="organ-stage-wrap">
+            <div class="organ-stage" aria-label="An Organology of Interactive Technologies">
+              <video
+                src="/assets/videos/forsythe-loop.mp4"
+                autoplay
+                loop
+                muted
+                playsinline
+                disablepictureinpicture
+                controlslist="nodownload noplaybackrate nofullscreen"
+                tabindex="-1"
+                aria-hidden="true"
+              ></video>
+              <div class="organ-stage-scrim" aria-hidden="true"></div>
+              <div class="organ-stage-overlay">
+                <!-- English 4:3 SVG -->
+                <svg class="triad-svg en" viewBox="0 0 480 360" role="img" aria-label="An Organology of Interactive Technologies: Embodied Technicity (Activity, Action, Operation) coupled through Constitutive Feedback with a Plastic and Generative Functional Organ, Shaping and Becoming in the Associated Milieu">
+                  <text x="240" y="28" text-anchor="middle" fill="#F05248" font-size="12.5" font-weight="700" letter-spacing="1.1" font-family="IBM Plex Mono, monospace">AN ORGANOLOGY OF INTERACTIVE TECHNOLOGIES</text>
 
-                <text x="98" y="72" text-anchor="middle" fill="#F5F3EC" font-size="13" font-weight="600" font-family="IBM Plex Mono, monospace">Embodied Technicity</text>
+                  <rect x="18" y="42" width="444" height="278" fill="none" stroke="rgba(242,240,234,0.42)" stroke-dasharray="5 5" stroke-width="1.35" />
 
-                <!-- Left 3-Layer Activity Structure: Translucent Borderless Yellow Bottom -> Solid Red Middle -> Wireframe Top -->
-                <line x1="96" y1="90" x2="96" y2="262" stroke="rgba(242,240,234,0.35)" stroke-width="1" stroke-dasharray="3 3" />
-                <polygon points="68,236 122,220 140,236 86,252" fill="#E8AE38" fill-opacity="0.46" stroke="none" />
-                <polygon points="68,180 122,164 140,180 86,196" fill="#D6372E" stroke="none" />
-                <polygon points="68,124 122,108 140,124 86,140" fill="none" stroke="#F5F3EC" stroke-width="1.35" stroke-dasharray="3.5 3.5" />
+                  <text x="104" y="70" text-anchor="middle" fill="#F5F3EC" font-size="12.8" font-weight="600" font-family="IBM Plex Mono, monospace">Embodied Technicity</text>
 
-                <!-- Bodily Axis (I) -->
-                <rect x="44" y="96" width="6.5" height="162" fill="#F5F3EC" />
-                <line x1="38" y1="96" x2="56.5" y2="96" stroke="#F5F3EC" stroke-width="1.6" />
-                <line x1="38" y1="258" x2="56.5" y2="258" stroke="#F5F3EC" stroke-width="1.6" />
+                  <!-- Vertical Axis I -->
+                  <rect x="42" y="96" width="6.5" height="176" fill="#F5F3EC" />
+                  <line x1="36" y1="96" x2="54.5" y2="96" stroke="#F5F3EC" stroke-width="1.6" />
+                  <line x1="36" y1="272" x2="54.5" y2="272" stroke="#F5F3EC" stroke-width="1.6" />
+                  <text x="45" y="295" text-anchor="middle" fill="#D6D3C9" font-size="11.5" font-weight="700" font-family="IBM Plex Mono, monospace">I</text>
 
-                <text x="96" y="294" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">I · Activity / Action / Operation</text>
+                  <!-- 3-Layer Activity Structure with Activity / Action / Operation floating cleanly ABOVE each plane -->
 
-                <!-- Bidirectional Constitutive Loop -->
-                <path d="M 156 150 C 206 112, 272 112, 318 150" fill="none" stroke="#F05248" stroke-width="2.1" />
-                <polyline points="234,117 242,121.5 234,126" fill="none" stroke="#F05248" stroke-width="1.7" />
-                <path d="M 318 210 C 272 248, 206 248, 156 210" fill="none" stroke="#F05248" stroke-width="2.1" />
-                <polyline points="242,234 234,238.5 242,243" fill="none" stroke="#F05248" stroke-width="1.7" />
+                  <!-- Top Plane + Floating "Activity" -->
+                  <text x="106" y="102" text-anchor="middle" fill="#F5F3EC" font-size="11.5" font-weight="600" font-family="IBM Plex Mono, monospace">Activity</text>
+                  <polygon points="72,126 128,110 148,126 92,142" fill="none" stroke="#F5F3EC" stroke-width="1.35" stroke-dasharray="3.5 3.5" />
 
-                <text x="237" y="175" text-anchor="middle" fill="#F5F3EC" font-size="12.5" font-weight="700" font-family="IBM Plex Mono, monospace">Interaction (I/O)</text>
-                <text x="237" y="194" text-anchor="middle" fill="#D6D3C9" font-size="11" font-family="IBM Plex Mono, monospace">Constitutive Feedback</text>
+                  <!-- Middle Plane (Solid Red) + Floating "Action" -->
+                  <text x="106" y="164" text-anchor="middle" fill="#FF8A82" font-size="11.5" font-weight="700" font-family="IBM Plex Mono, monospace">Action</text>
+                  <polygon points="72,188 128,172 148,188 92,204" fill="#D6372E" stroke="none" />
 
-                <!-- Right Pole: Dashed Generative & Plastic Organ O -->
-                <text x="378" y="72" text-anchor="middle" fill="#F5F3EC" font-size="13" font-weight="600" font-family="IBM Plex Mono, monospace">Technical Mechanism</text>
-                <circle cx="378" cy="180" r="52" fill="none" stroke="#F5F3EC" stroke-width="3.6" stroke-dasharray="13 7.4" />
-                <text x="378" y="176" text-anchor="middle" fill="#F0B63A" font-size="12" font-weight="700" font-family="IBM Plex Mono, monospace">PLASTIC &amp;</text>
-                <text x="378" y="193" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">GENERATIVE</text>
-                <text x="378" y="294" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">O · Open Tunable Organ</text>
+                  <!-- Bottom Plane (Borderless Translucent Yellow) + Floating "Operation" -->
+                  <text x="106" y="226" text-anchor="middle" fill="#F5CA66" font-size="11.5" font-weight="700" font-family="IBM Plex Mono, monospace">Operation</text>
+                  <polygon points="72,250 128,234 148,250 92,266" fill="#E8AE38" fill-opacity="0.46" stroke="none" />
 
-                <text x="240" y="344" text-anchor="middle" fill="#D6D3C9" font-size="11.5" font-family="IBM Plex Mono, monospace">Associated Milieu (Condition &amp; Co-Product)</text>
-              </svg>
+                  <!-- Bidirectional Constitutive Feedback Arcs -->
+                  <path d="M 162 154 C 210 118, 272 118, 316 154" fill="none" stroke="#F05248" stroke-width="2.1" />
+                  <polyline points="236,123 244,127.5 236,132" fill="none" stroke="#F05248" stroke-width="1.7" />
+                  <path d="M 316 214 C 272 250, 210 250, 162 214" fill="none" stroke="#F05248" stroke-width="2.1" />
+                  <polyline points="244,238 236,242.5 244,247" fill="none" stroke="#F05248" stroke-width="1.7" />
 
-              <!-- Chinese 4:3 SVG -->
-              <svg class="triad-svg zh" viewBox="0 0 480 360" role="img" aria-label="具身技术性（I 与三层活动结构）同虚线可塑生成性技术机制（O）经由交互耦合（I/O）在关联环境中构成功能器官">
-                <text x="240" y="28" text-anchor="middle" fill="#F05248" font-size="13.5" font-weight="700" letter-spacing="1.2" font-family="Noto Sans SC, PingFang SC, sans-serif">功能器官作为分析与设计单元 · FUNCTIONAL ORGAN</text>
+                  <text x="239" y="180" text-anchor="middle" fill="#F5F3EC" font-size="12" font-weight="700" font-family="IBM Plex Mono, monospace">Constitutive</text>
+                  <text x="239" y="197" text-anchor="middle" fill="#F5F3EC" font-size="12" font-weight="700" font-family="IBM Plex Mono, monospace">Feedback</text>
 
-                <rect x="18" y="42" width="444" height="278" fill="none" stroke="rgba(242,240,234,0.42)" stroke-dasharray="5 5" stroke-width="1.35" />
+                  <!-- Right Pole: Functional Organ (Dashed O) -->
+                  <text x="380" y="70" text-anchor="middle" fill="#F5F3EC" font-size="12.8" font-weight="600" font-family="IBM Plex Mono, monospace">Functional Organ</text>
+                  <circle cx="380" cy="184" r="52" fill="none" stroke="#F5F3EC" stroke-width="3.6" stroke-dasharray="13 7.4" />
+                  <text x="380" y="180" text-anchor="middle" fill="#F0B63A" font-size="12" font-weight="700" font-family="IBM Plex Mono, monospace">PLASTIC &amp;</text>
+                  <text x="380" y="197" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">GENERATIVE</text>
+                  <text x="380" y="295" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">O · Open Tunable Organ</text>
 
-                <text x="96" y="72" text-anchor="middle" fill="#F5F3EC" font-size="14" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">具身技术性</text>
+                  <text x="240" y="344" text-anchor="middle" fill="#D6D3C9" font-size="11.2" font-family="IBM Plex Mono, monospace">Shaping and Becoming in the Associated Milieu</text>
+                </svg>
 
-                <line x1="96" y1="90" x2="96" y2="262" stroke="rgba(242,240,234,0.35)" stroke-width="1" stroke-dasharray="3 3" />
-                <polygon points="68,236 122,220 140,236 86,252" fill="#E8AE38" fill-opacity="0.46" stroke="none" />
-                <polygon points="68,180 122,164 140,180 86,196" fill="#D6372E" stroke="none" />
-                <polygon points="68,124 122,108 140,124 86,140" fill="none" stroke="#F5F3EC" stroke-width="1.35" stroke-dasharray="3.5 3.5" />
+                <!-- Chinese 4:3 SVG -->
+                <svg class="triad-svg zh" viewBox="0 0 480 360" role="img" aria-label="交互技术的器官学：具身技术性（活动、行动、操作）经由构成性反馈与可塑生成性功能器官耦合，在关联环境中塑形与生成">
+                  <text x="240" y="28" text-anchor="middle" fill="#F05248" font-size="10.4" font-weight="700" letter-spacing="0.35" font-family="Noto Sans SC, PingFang SC, sans-serif">交互技术的器官学 · AN ORGANOLOGY OF INTERACTIVE TECHNOLOGIES</text>
 
-                <rect x="44" y="96" width="6.5" height="162" fill="#F5F3EC" />
-                <line x1="38" y1="96" x2="56.5" y2="96" stroke="#F5F3EC" stroke-width="1.6" />
-                <line x1="38" y1="258" x2="56.5" y2="258" stroke="#F5F3EC" stroke-width="1.6" />
+                  <rect x="18" y="42" width="444" height="278" fill="none" stroke="rgba(242,240,234,0.42)" stroke-dasharray="5 5" stroke-width="1.35" />
 
-                <text x="96" y="294" text-anchor="middle" fill="#D6D3C9" font-size="12" font-family="Noto Sans SC, PingFang SC, sans-serif">I · 动机 / 身体行动 / 操作</text>
+                  <text x="104" y="70" text-anchor="middle" fill="#F5F3EC" font-size="13.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">具身技术性</text>
 
-                <path d="M 156 150 C 206 112, 272 112, 318 150" fill="none" stroke="#F05248" stroke-width="2.1" />
-                <polyline points="234,117 242,121.5 234,126" fill="none" stroke="#F05248" stroke-width="1.7" />
-                <path d="M 318 210 C 272 248, 206 248, 156 210" fill="none" stroke="#F05248" stroke-width="2.1" />
-                <polyline points="242,234 234,238.5 242,243" fill="none" stroke="#F05248" stroke-width="1.7" />
+                  <rect x="42" y="96" width="6.5" height="176" fill="#F5F3EC" />
+                  <line x1="36" y1="96" x2="54.5" y2="96" stroke="#F5F3EC" stroke-width="1.6" />
+                  <line x1="36" y1="272" x2="54.5" y2="272" stroke="#F5F3EC" stroke-width="1.6" />
+                  <text x="45" y="295" text-anchor="middle" fill="#D6D3C9" font-size="11.5" font-weight="700" font-family="IBM Plex Mono, monospace">I</text>
 
-                <text x="237" y="175" text-anchor="middle" fill="#F5F3EC" font-size="13.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">交互耦合 (I/O)</text>
-                <text x="237" y="195" text-anchor="middle" fill="#D6D3C9" font-size="11.8" font-family="Noto Sans SC, PingFang SC, sans-serif">构成性感知—运动回路</text>
+                  <!-- Top Plane + Floating "活动 Activity" -->
+                  <text x="106" y="102" text-anchor="middle" fill="#F5F3EC" font-size="11.8" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">活动 Activity</text>
+                  <polygon points="72,126 128,110 148,126 92,142" fill="none" stroke="#F5F3EC" stroke-width="1.35" stroke-dasharray="3.5 3.5" />
 
-                <text x="378" y="72" text-anchor="middle" fill="#F5F3EC" font-size="14" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">技术机制</text>
-                <circle cx="378" cy="180" r="52" fill="none" stroke="#F5F3EC" stroke-width="3.6" stroke-dasharray="13 7.4" />
-                <text x="378" y="176" text-anchor="middle" fill="#F0B63A" font-size="13" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">生成性</text>
-                <text x="378" y="195" text-anchor="middle" fill="#D6D3C9" font-size="12" font-family="Noto Sans SC, PingFang SC, sans-serif">可塑器官</text>
-                <text x="378" y="294" text-anchor="middle" fill="#D6D3C9" font-size="12" font-family="Noto Sans SC, PingFang SC, sans-serif">O · 保留调校余地的机制</text>
+                  <!-- Middle Plane (Solid Red) + Floating "行动 Action" -->
+                  <text x="106" y="164" text-anchor="middle" fill="#FF8A82" font-size="11.8" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">行动 Action</text>
+                  <polygon points="72,188 128,172 148,188 92,204" fill="#D6372E" stroke="none" />
 
-                <text x="240" y="344" text-anchor="middle" fill="#D6D3C9" font-size="12.2" font-family="Noto Sans SC, PingFang SC, sans-serif">关联环境 · Associated Milieu（运作条件与共同产物）</text>
-              </svg>
+                  <!-- Bottom Plane (Borderless Translucent Yellow) + Floating "操作 Operation" -->
+                  <text x="106" y="226" text-anchor="middle" fill="#F5CA66" font-size="11.8" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">操作 Operation</text>
+                  <polygon points="72,250 128,234 148,250 92,266" fill="#E8AE38" fill-opacity="0.46" stroke="none" />
+
+                  <!-- Bidirectional Constitutive Feedback Arcs -->
+                  <path d="M 162 154 C 210 118, 272 118, 316 154" fill="none" stroke="#F05248" stroke-width="2.1" />
+                  <polyline points="236,123 244,127.5 236,132" fill="none" stroke="#F05248" stroke-width="1.7" />
+                  <path d="M 316 214 C 272 250, 210 250, 162 214" fill="none" stroke="#F05248" stroke-width="2.1" />
+                  <polyline points="244,238 236,242.5 244,247" fill="none" stroke="#F05248" stroke-width="1.7" />
+
+                  <text x="239" y="182" text-anchor="middle" fill="#F5F3EC" font-size="13" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">构成性反馈</text>
+                  <text x="239" y="199" text-anchor="middle" fill="#D6D3C9" font-size="11" font-family="IBM Plex Mono, monospace">Constitutive Feedback</text>
+
+                  <!-- Right Pole: Functional Organ (Dashed O) -->
+                  <text x="380" y="70" text-anchor="middle" fill="#F5F3EC" font-size="13.5" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">功能器官</text>
+                  <circle cx="380" cy="184" r="52" fill="none" stroke="#F5F3EC" stroke-width="3.6" stroke-dasharray="13 7.4" />
+                  <text x="380" y="180" text-anchor="middle" fill="#F0B63A" font-size="13" font-weight="700" font-family="Noto Sans SC, PingFang SC, sans-serif">生成性</text>
+                  <text x="380" y="198" text-anchor="middle" fill="#D6D3C9" font-size="12" font-family="Noto Sans SC, PingFang SC, sans-serif">可塑器官</text>
+                  <text x="380" y="295" text-anchor="middle" fill="#D6D3C9" font-size="11.5" font-family="Noto Sans SC, PingFang SC, sans-serif">O · 保留调校余地的器官</text>
+
+                  <text x="240" y="344" text-anchor="middle" fill="#D6D3C9" font-size="10.6" font-family="Noto Sans SC, PingFang SC, sans-serif">在关联环境中塑形与生成 · Shaping and Becoming in the Associated Milieu</text>
+                </svg>
+              </div>
             </div>
           </div>
         </div>
@@ -2057,8 +2141,8 @@
                 </p>
               </div>
               <p class="person-supervision">
-                <span class="en" data-slot="person.zhihua.sup.en">Co-supervised with <a href="https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/" target="_blank" rel="noopener">Tengjia Zuo</a></span>
-                <span class="zh" data-slot="person.zhihua.sup.zh">联合指导 · 与 <a href="https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/" target="_blank" rel="noopener">Tengjia Zuo</a></span>
+                <span class="en" data-slot="person.zhihua.sup.en">Co-supervised with <a href="https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/" target="_blank" rel="noopener">Tengjia Zuo (左腾嘉)</a></span>
+                <span class="zh" data-slot="person.zhihua.sup.zh">联合指导 · 与 <a href="https://cma.hkust-gz.edu.cn/faculty-regular/tengjia-zuo/" target="_blank" rel="noopener">左腾嘉 (Tengjia Zuo)</a></span>
               </p>
             </article>
 
