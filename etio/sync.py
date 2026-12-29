@@ -70,6 +70,8 @@ def sync():
     missing = []
 
     for key, rendered in slots.items():
+        if key == "hero.title.en":
+            rendered = rendered.replace("&amp;", '<span class="title-amp">&amp;</span>')
         pattern = re.compile(
             r'(<(?P<tag>[a-zA-Z0-9]+)\b[^>]*\bdata-slot="'
             + re.escape(key)

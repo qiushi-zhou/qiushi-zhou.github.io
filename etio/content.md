@@ -27,13 +27,13 @@ Organological Coupling
 器官学耦合与生成
 
 ### `hero.theory.lead.en`
-We resist reducing bodily movement to “gesture signals” awaiting machine decoding, and refuse to cede human agency to black-box “embodied AI” agents. Instead, we weave input, output, and feedback directly into **bodily action** itself—designing interactive technical objects that co-evolve with human perceptual and motor skill (**Embodied Technicity**), and taking the **open functional organ** they jointly constitute as our fundamental unit of analysis and invention.
+We reject reducing movement to decoded “gesture signals” or ceding agency to black-box “embodied AI.” Instead, we weave input, output, and feedback into **bodily action**, designing technical objects that co-evolve with **Embodied Technicity** to constitute **open functional organs**.
 
 ### `hero.theory.lead.zh`
 我们反对将身体运动降格为等待机器解码的“手势信号”，也拒绝将人的能动性让渡给黑箱化的“具身智能”代理。我们专注于把输入、输出与反馈直接织入**身体行动**本身，设计能够与知觉和动作技艺——人的**具身本能（Embodied Technicity）**——共同演进的交互技术客体，并将二者共同构成的**开放功能器官**作为分析与发明的基本单元。
 
 ### `hero.theory.body.en`
-Here, *Embodied Technicity* is not an innate biological reflex, but bodily skill cultivated as human technical practice moves continuously across Activity Theory’s three strata: oriented by motive (*Activity*), enacted through conscious bodily engagement (*Action*, solid red plane), and sedimented through practice into pre-reflective readiness (*Operation*, translucent ochre plane). Only when an open, retunable *Technical Object* and *Embodied Technicity* mutually shape one another through continuous **Constitutive Feedback** does this structural and functional human–technology coupling generate a plastic, evolving **Functional Organ**.
+*Embodied Technicity* is not an innate reflex, but skill sedimented across Activity Theory’s three strata: motive (*Activity*), conscious engagement (*Action*, red plane), and pre-reflective readiness (*Operation*, ochre plane). Coupled with an open, retunable *Technical Object* via **Constitutive Feedback**, human–technology practice generates a plastic **Functional Organ**.
 
 ### `hero.theory.body.zh`
 这里的“具身本能”并非先天的生物反射，而是人的技术实践在活动理论三重层级间往复沉淀的身体技艺：受动机牵引（*活动 Activity*）、经由有意识的身体行动落位（*行动 Action*，实心红面），并在演练中下沉为前反思的准备状态（*操作 Operation*，半透明黄面）。唯有当保留可调校余地的**开放技术物**经由持续的**构成性反馈**与具身本能双向塑形，人—技术的结构性与功能性耦合才能转化生成为可塑、可生长的**功能器官**。
