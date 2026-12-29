@@ -66,3 +66,26 @@ exclude:
 
   # Original camera files are archived in Git; pages use theory-in-hci/photos/.
   - "assets/images/symposium photos"
+
+  # Unused large assets and images only referenced in archived assets/old updates/
+  - "assets/images/mark.png"
+  - "assets/images/ep2.jpg"
+  - "assets/images/ep4.jpg"
+  - "assets/images/lecture.png"
+  - "assets/images/hololens.png"
+  - "assets/images/meetup251.jpg"
+  - "assets/images/qiushi_unimelb.png"
+  - "assets/images/prechi"
+  - "assets/images/award.png"
+  - "assets/images/spotlight.jpg"
+  - "assets/images/aarhusp1meetup"
+  - "assets/images/minister1.jpeg"
+  - "assets/images/minister2.jpeg"
+  - "assets/images/minister3.jpeg"
+  - "assets/images/DanishHCI2.jpg"
+  - "assets/images/DanishHCI3.jpg"
+  - "assets/images/guai"
+  - "assets/images/meetup252.jpg"
+  - "assets/images/cornell"
+  - "assets/images/viet.jpg"
+  - "assets/images/Quishi-and-Stellarc.png"
