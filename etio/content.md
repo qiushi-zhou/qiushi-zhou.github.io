@@ -109,22 +109,22 @@ Meetings with Remarkable Humans
 与奇人相遇
 
 ### `discourse.2.desc.en`
-Long-form dialogues across HCI theory, sonic virtuality, literature, AI, and philosophy of technology with scholars, writers, and independent makers.
+Long-form dialogues across HCI theory, arts and humanities, old and new technologies, AI, and philosophy of technology with scholars, writers, and independent makers.
 
 ### `discourse.2.desc.zh`
-与学者、作家及创作者展开跨界长对谈，话题贯穿人机交互理论、声音虚拟性、文学性、人工智能与技术哲学。
+与学者、作家及创作者展开跨界长对谈，话题贯穿人机交互理论、艺术与人文、新旧技术、人工智能与技术哲学。
 
 ### `discourse.3.kicker.en`
-WeChat Official Account · Essays
+Essays · WeChat Official Account
 
 ### `discourse.3.kicker.zh`
-微信公众号 · 专栏写作
+Essays · 微信公众号
 
 ### `discourse.3.title.en`
-具身本能 · Beyond the Interface
+Beyond the Interface
 
 ### `discourse.3.title.zh`
-公众号「具身本能」
+具身本能
 
 ### `discourse.3.desc.en`
 Public essays in Chinese and English on embodied computing, philosophy of technology, spatial media, and critical reflections beyond the interface.
