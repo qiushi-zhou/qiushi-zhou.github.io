@@ -61,6 +61,37 @@ def parse_content_md(path: str) -> dict:
     return slots
 
 
+def replace_slot(doc: str, key: str, rendered: str):
+    open_pat = re.compile(
+        r'<(?P<tag>[a-zA-Z0-9]+)\b[^>]*\bdata-slot="' + re.escape(key) + r'"[^>]*>',
+        re.DOTALL,
+    )
+    m = open_pat.search(doc)
+    if not m:
+        return doc, False
+
+    tag = m.group("tag")
+    tag_pat = re.compile(rf'</?{re.escape(tag)}\b[^>]*>', re.DOTALL)
+    depth = 1
+    pos = m.end()
+    close_start = None
+    while depth > 0:
+        tm = tag_pat.search(doc, pos)
+        if not tm:
+            return doc, False
+        token = tm.group(0)
+        if token.startswith(f"</{tag}"):
+            depth -= 1
+            if depth == 0:
+                close_start = tm.start()
+        elif not token.rstrip().endswith("/>"):
+            depth += 1
+        pos = tm.end()
+
+    new_doc = doc[:m.end()] + rendered + doc[close_start:]
+    return new_doc, True
+
+
 def sync():
     slots = parse_content_md(MD_PATH)
     with open(HTML_PATH, encoding="utf-8") as f:
@@ -72,16 +103,10 @@ def sync():
     for key, rendered in slots.items():
         if key == "hero.title.en":
             rendered = rendered.replace("&amp;", '<span class="title-amp">&amp;</span>')
-        pattern = re.compile(
-            r'(<(?P<tag>[a-zA-Z0-9]+)\b[^>]*\bdata-slot="'
-            + re.escape(key)
-            + r'"[^>]*>)(.*?)(</(?P=tag)>)',
-            re.DOTALL,
-        )
-        if not pattern.search(doc):
+        doc, found = replace_slot(doc, key, rendered)
+        if not found:
             missing.append(key)
             continue
-        doc = pattern.sub(lambda m: f"{m.group(1)}{rendered}{m.group(4)}", doc, count=1)
         updated += 1
 
     with open(HTML_PATH, "w", encoding="utf-8") as f:
