@@ -27,16 +27,16 @@ Organological Coupling
 器官学耦合与生成
 
 ### `hero.theory.lead.en`
-Rather than treating interactive systems as discrete input–output pipelines, we design computational instruments that co-evolve with human perception and motor skill—taking the coupling of **Embodied Technicity × Functional Organ** as our fundamental unit for analyzing, prototyping, and cultivating new interactive systems.
+We resist reducing bodily movement to “gesture signals” awaiting machine decoding, and refuse to cede human agency to black-box “embodied AI” agents. Instead, we weave input, output, and feedback directly into **bodily action** itself—designing interactive technical objects that co-evolve with human perceptual and motor skill (**Embodied Technicity**), and taking the **open functional organ** they jointly constitute as our fundamental unit of analysis and invention.
 
 ### `hero.theory.lead.zh`
-我们不止于将交互系统视为离散的输入—输出通道，而是致力于设计能够与人的知觉和动作技艺共同演进的计算工具，以「**具身技术性 × 功能器官**」的耦合作为基础单元，用以分析、原型化并培育新一代交互系统。
+我们反对将身体运动降格为等待机器解码的“手势信号”，也拒绝将人的能动性让渡给黑箱化的“具身智能”代理。我们专注于把输入、输出与反馈直接织入**身体行动**本身，设计能够与知觉和动作技艺——人的**具身本能（Embodied Technicity）**——共同演进的交互技术客体，并将二者共同构成的**开放功能器官**作为分析与发明的基本单元。
 
 ### `hero.theory.body.en`
-Human technical practice unfolds across Leontiev’s three strata: oriented by motive (*Activity*), enacted through conscious bodily engagement (*Action*, solid red plane), and crystallized through practice into tacit, pre-reflective readiness (*Operation*, translucent ochre plane). Rather than an external decoder, an open technical artifact becomes a plastic, generative *Functional Organ* (dashed *O*) only through continuous *Constitutive Feedback*—shaping bodily skill and becoming together within a shared *Associated Milieu*.
+Here, *Embodied Technicity* is not an innate biological reflex, but bodily skill cultivated as human technical practice moves continuously across Activity Theory’s three strata: oriented by motive (*Activity*), enacted through conscious bodily engagement (*Action*, solid red plane), and sedimented through practice into pre-reflective readiness (*Operation*, translucent ochre plane). Only when an open, retunable *Technical Object* and *Embodied Technicity* mutually shape one another through continuous **Constitutive Feedback** does this structural and functional human–technology coupling generate a plastic, evolving **Functional Organ**.
 
 ### `hero.theory.body.zh`
-人的技术实践在活动理论的三重层级间往复展开：受动机牵引（*活动 Activity*）、经由有意识的身体行动落位（*行动 Action*，实心红面），并在反复演练中下沉结晶为前反思的身体准备状态（*操作 Operation*，无边界半透明黄面）。交互技术并非等待解码手势的外部代理，而是经由持续的**构成性反馈**与身体双向塑形，在关联环境中不断生成为可习得、可调校、充满可塑性的**功能器官**（虚线 *O*）。
+这里的“具身本能”并非先天的生物反射，而是人的技术实践在活动理论三重层级间往复沉淀的身体技艺：受动机牵引（*活动 Activity*）、经由有意识的身体行动落位（*行动 Action*，实心红面），并在演练中下沉为前反思的准备状态（*操作 Operation*，半透明黄面）。唯有当保留可调校余地的**开放技术物**经由持续的**构成性反馈**与具身本能双向塑形，人—技术的结构性与功能性耦合才能转化生成为可塑、可生长的**功能器官**。
 
 ### `hero.etymology.en`
 **ETIO** — **E**mbodied **T**echnicity & **I**nteractive **O**rganology. Echoing *etiology* (αἰτιολογία, the study of root causes and generative mechanisms), the name puts Human-Computer Interaction’s elemental *I/O* (input/output) under Bernard Stiegler’s pharmacological lens (*pharmakon*), examining how technical interfaces act simultaneously as *poison* (grammatization and deskilling) and *remedy* (cultivating bodily *savoir-faire* and agency—embodied technicity).
