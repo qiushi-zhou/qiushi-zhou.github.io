@@ -4,7 +4,7 @@ title: Recent Publications
 permalink: /publications/
 ---
 
-<img src="/qiushi.JPG" width="200" style="display:block; margin: 0 auto; border-radius: 50%;">
+<img src="/assets/images/group/qiushi.png" alt="Qiushi Zhou" width="148">
 
 **IEEE TVCG** <a href="https://qiushi-zhou.github.io/PDF/TVCG-2026-Meta.pdf">PDF</a>
 ## A Probabilistic Approach to Understanding User Preferences for Adaptive Placement of AR Interfaces in Different Physical Environments

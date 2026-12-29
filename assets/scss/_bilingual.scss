@@ -1,13 +1,9 @@
-// Bilingual side-by-side layout for dual-language posts
+// Bilingual side-by-side layout - ETIO Spatial Relief System
 
 .bilingual-post {
-  max-width: 1400px;
+  max-width: 100%;
   margin: 0 auto;
-  padding: 1rem 2rem;
-
-  @media (max-width: 700px) {
-    padding: 1rem;
-  }
+  padding: 0;
 }
 
 .bilingual-section {
@@ -16,11 +12,11 @@
   gap: 2rem;
   margin-bottom: 2rem;
   padding-bottom: 2rem;
-  border-bottom: 1px dashed rgba($tan, 0.3);
+  border-bottom: 1px solid var(--hair);
 
-  @media (max-width: 700px) {
+  @media (max-width: 760px) {
     grid-template-columns: 1fr;
-    gap: 1rem;
+    gap: 1.25rem;
   }
 
   &:last-of-type {
@@ -29,65 +25,70 @@
 }
 
 .bilingual-col {
-  font-size: 13px;
-  line-height: 1.7;
+  font-size: 14px;
+  line-height: 1.78;
+  color: var(--ink);
 
   h3, h4 {
     margin-top: 0;
-    font-size: 13px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--ink);
+    border-bottom: 1px solid var(--hair);
+    padding-bottom: 0.3rem;
   }
 
   p {
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.85rem;
   }
 }
 
 .bilingual-col-cn {
-  border-right: 1px dashed rgba($tan, 0.2);
+  font-family: var(--font-serif);
+  border-right: 1px solid var(--hair);
   padding-right: 2rem;
 
-  @media (max-width: 700px) {
+  @media (max-width: 760px) {
     border-right: none;
     padding-right: 0;
-    border-bottom: 1px dashed rgba($tan, 0.2);
+    border-bottom: 1px solid var(--hair);
     padding-bottom: 1rem;
   }
 }
 
 .bilingual-col-en {
+  font-family: var(--font-geo);
   padding-left: 0;
 }
 
-// Bilingual references / footnotes section
 .bilingual-references {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 2rem;
   margin-top: 2rem;
-  padding-top: 2rem;
-  border-top: 1px solid $tan;
-  font-size: 12px;
-  line-height: 1.6;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--ink);
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--g4);
 
-  @media (max-width: 700px) {
+  @media (max-width: 760px) {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
 
-  .ref-col {
-    p {
-      margin-bottom: 0.25rem;
-    }
+  .ref-col p {
+    margin-bottom: 0.3rem;
   }
 }
 
-// Column labels for clarity
 .bilingual-label {
   display: block;
-  font-size: 10px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 2px;
-  color: $text-muted;
-  margin-bottom: 1rem;
-  opacity: 0.6;
+  letter-spacing: 0.1em;
+  color: var(--red);
+  margin-bottom: 0.85rem;
 }

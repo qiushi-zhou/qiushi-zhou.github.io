@@ -2,11 +2,20 @@
 layout: default
 ---
 
-<article class="page container">
-  <header class="page-header">
-    <h1 class="page-title">{{ page.title }}</h1>
-  </header>
-  <div class="page-content">
+<article class="page-article">
+  <div class="proun-joint">
+    <svg class="proun-joint-svg" width="92" height="26" viewBox="0 0 92 26" aria-hidden="true">
+      <line x1="0" y1="13" x2="92" y2="13" stroke="var(--ink)" stroke-width="1" />
+      <polygon points="8,5 38,5 30,13 0,13" fill="var(--g2)" stroke="var(--ink)" stroke-width="0.7" />
+      <rect x="30" y="9" width="22" height="8" fill="var(--ink)" />
+      <rect x="52" y="5" width="8" height="8" fill="var(--red)" />
+      <rect x="64" y="13" width="7" height="7" fill="var(--ochre)" />
+    </svg>
+    <div class="proun-joint-bar">
+      <h1 class="proun-joint-title">{{ page.title }}</h1>
+    </div>
+  </div>
+  <div class="page-content prose{% if page.url contains '/publications' %} publications-ledger{% endif %}{% if page.url contains '/recruitment' %} recruitment-content{% endif %}">
     {{ content }}
   </div>
 </article>

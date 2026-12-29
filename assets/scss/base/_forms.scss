@@ -2,20 +2,22 @@ input,
 label,
 select {
   display: block;
-  font-family: $base-font-family;
-  font-size: $base-font-size;
+  font-family: var(--font-geo);
+  font-size: 14px;
 }
 
 label {
-  font-weight: normal;
-  margin-bottom: $small-spacing;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  margin-bottom: 0.4rem;
   text-transform: uppercase;
-  font-size: 12px;
-  letter-spacing: 1px;
-  color: $tan;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: var(--g3);
 
   &.required::after {
     content: "*";
+    color: var(--red);
   }
 }
 
@@ -27,50 +29,38 @@ input[type="tel"],
 input[type="url"],
 select[multiple=multiple],
 textarea {
-  background-color: $bg-light;
-  border: 1px solid $tan;
-  border-radius: $base-border-radius;
+  background-color: var(--paper);
+  border: 1px solid var(--ink);
+  border-radius: 0;
   box-shadow: none;
-  font-family: $base-font-family;
-  font-size: $base-font-size;
-  padding: $small-spacing $small-spacing;
+  font-family: var(--font-geo);
+  font-size: 14px;
+  padding: 0.5rem 0.65rem;
   width: 100%;
-  color: $text-color;
+  color: var(--ink);
 
   &:hover {
-    border-color: $tan-light;
+    border-color: var(--red);
   }
 
   &:focus {
-    border-color: $coral;
+    border-color: var(--red);
     box-shadow: none;
-    outline: none;
+    outline: 2px solid var(--red);
+    outline-offset: 1px;
   }
 }
 
-textarea {
-  resize: vertical;
-}
-
-input[type="search"] {
-  appearance: none;
-}
-
+textarea { resize: vertical; }
+input[type="search"] { appearance: none; }
 input[type="checkbox"],
-input[type="radio"] {
-  display: inline;
-  margin-right: $small-spacing;
-}
-
-input[type="file"] {
-  padding-bottom: $small-spacing;
-  width: 100%;
-}
+input[type="radio"] { display: inline; margin-right: 0.4rem; }
+input[type="file"] { padding-bottom: 0.4rem; width: 100%; }
 
 select {
-  background-color: $bg-light;
-  border: 1px solid $tan;
-  color: $text-color;
+  background-color: var(--paper);
+  border: 1px solid var(--ink);
+  color: var(--ink);
   max-width: 100%;
   width: auto;
 }

@@ -1,46 +1,42 @@
-// Minimal site variables - Warm dark theme inspired by panel agenda
+// ETIO - Spatial Relief System variables (shared across qiushi-zhou.github.io)
 
-// Monospace font stack for technical aesthetic
-$base-font-family: "Courier New", Courier, "Lucida Console", monospace;
+$base-font-family: 'Jost', 'Futura', 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
 $heading-font-family: $base-font-family;
+$serif-font-family: 'Noto Serif SC', Georgia, 'Songti SC', serif;
+$mono-font-family: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
-// Typography
-$base-font-size: 14px;
-$base-line-height: 1.6;
-$heading-line-height: 1.3;
+$base-font-size: 15px;
+$base-line-height: 1.72;
+$heading-line-height: 1.28;
 
-// Spacing
 $base-border-radius: 0;
-$base-spacing: 1em;
-$small-spacing: 0.5em;
+$base-spacing: 1rem;
+$small-spacing: 0.5rem;
 
-// Colors - Warm dark theme
-$bg-dark: #2D2620;
-$bg-light: #3D3229;
-$tan: #C4A574;
-$tan-light: #D4B584;
-$coral: #E07A5F;
-$coral-light: #E88A6F;
-$text-color: #E8E0D8;
-$text-muted: #A09080;
+// Static Sass fallbacks for legacy references
+$bg-dark: #FFFFFF;
+$bg-light: #F7F6F2;
+$ink-color: #0D0D0C;
+$tan: #B8231B;
+$tan-light: #991B14;
+$coral: #B8231B;
+$coral-light: #991B14;
+$ochre: #D49A2A;
+$text-color: #0D0D0C;
+$text-muted: #706E67;
 
-// Primary colors
-$primary-color: $tan;
+$primary-color: $ink-color;
 $action-color: $coral;
-$white-color: $text-color;
-$black-color: $bg-dark;
-$light-gray-color: $bg-light;
-$medium-gray-color: $text-muted;
+$white-color: #FFFFFF;
+$black-color: #0D0D0C;
+$light-gray-color: #ECEAE3;
+$medium-gray-color: #706E67;
 
-// Font color
 $base-font-color: $text-color;
-
-// Borders - dashed style
-$base-border: 1px dashed $tan;
-$base-border-color: $tan;
+$base-border-color: rgba(13, 13, 12, 0.20);
+$base-border: 1px solid $base-border-color;
 $form-box-shadow: none;
 $form-box-shadow-focus: none;
 
-// Animations
-$base-duration: 150ms;
+$base-duration: 180ms;
 $base-timing: ease;

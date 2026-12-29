@@ -1,11 +1,19 @@
+<div class="topbar-inner">
+  <a class="topbar-brand" href="{{ '/' | relative_url }}">
+    <span>{{ site.title_left }}{{ site.title_right }}</span>
+  </a>
 
-<nav class="nav">
-  <div class="container">
-    <h1 class="logo"><a href="{{ '' | prepend: site.baseurl | prepend: site.url }}">{{ site.title_left }}<span>{{ site.title_right }}</span></a></h1>
-    <ul class="navbar">
-      <li><a href="{{ '' | prepend: site.baseurl | prepend: site.url }}">Home</a></li>
-	    <li><a href="{{ '/publications' | prepend: site.baseurl | prepend: site.url }}">Publications</a></li>
-      <li><a href="{{ '/updates' | prepend: site.baseurl | prepend: site.url }}">Blog</a></li>
-    </ul>
+  <div class="topbar-right">
+    <nav class="topbar-nav" aria-label="Site navigation">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/etio/' | relative_url }}">ETIO Lab</a>
+      <a href="{{ '/publications/' | relative_url }}"{% if page.url contains '/publications' %} aria-current="page"{% endif %}>Publications</a>
+      <a href="{{ '/updates/' | relative_url }}"{% if page.url contains '/updates' or page.layout == 'post' %} aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ '/recruitment/' | relative_url }}"{% if page.url contains '/recruitment' %} aria-current="page"{% endif %}>Join</a>
+    </nav>
+
+    <div class="controls">
+      <button type="button" class="ctrl-btn" id="theme-toggle" aria-label="Toggle day and night theme">☾ Dark</button>
+    </div>
   </div>
-</nav>
+</div>

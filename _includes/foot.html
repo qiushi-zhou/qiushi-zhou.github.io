@@ -1,11 +1,40 @@
-<script type="text/javascript">
-    var _gaq = _gaq || [];
-    _gaq.push(['_setAccount', '{{ site.google_analytics }}']);
-    _gaq.push(['_trackPageview']);
+<script>
+  (function () {
+    var html = document.documentElement;
+    var themeBtn = document.getElementById('theme-toggle');
+    if (themeBtn) {
+      function syncThemeBtn() {
+        var theme = html.getAttribute('data-theme') || 'light';
+        themeBtn.textContent = theme === 'dark' ? '☀ Light' : '☾ Dark';
+      }
+      themeBtn.addEventListener('click', function () {
+        var next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        html.setAttribute('data-theme', next);
+        try { localStorage.setItem('et-theme', next); } catch (e) {}
+        syncThemeBtn();
+      });
+      syncThemeBtn();
+    }
 
-    (function() {
-        var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-        ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-    })();
+    var targets = document.querySelectorAll('.recruitment-content img, .post-content img');
+    for (var i = 0; i < targets.length; i++) {
+      var img = targets[i];
+      if (img.closest('.etio-veil') || !img.parentNode) continue;
+      var host = img.parentNode.tagName === 'PICTURE' ? img.parentNode : img;
+      var wrap = document.createElement('span');
+      wrap.className = 'etio-veil';
+      host.parentNode.insertBefore(wrap, host);
+      wrap.appendChild(host);
+    }
+  })();
+</script>
+<script type="text/javascript">
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', '{{ site.google_analytics }}']);
+  _gaq.push(['_trackPageview']);
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
 </script>

@@ -32,10 +32,10 @@ If you are interested, please reach out at <mark> qiushizhou [at] outlook.com </
 
 While the following topics show some of my immediate research interests, they can only work if they become tailored for the right candidate. We will discuss and determine together the detailed directions within a generic frame, according to your skills and experience. The topics are not mutually-exclusive, on the contrary, you are encouraged to demonstrate your interest and capability in working across these domains. Note that the reading material for each topic is not mandatory by any means, they are only indications of the types of work and sources of inspirations.
 
-![alt text](assets/images/recruitment/books.png)
+![alt text](/assets/images/recruitment/books.png)
 
 ## Interaction Techniques for Next-Gen XR Devices
-![alt text](assets/images/recruitment/in.png)
+![alt text](/assets/images/recruitment/in.png)
 
 My latest postdoctoral research has contributed to <a href="https://medium.com/sigchi/announcing-the-2025-acm-sigchi-awards-17c1feaf865f">an award-winning team</a> that pioneers foundational input methods and interaction guidelines for XR operating systems, including the latest Apple Vision Pro and Android XR. Our research output has been mostly on eye+hand interaction with a prototyping-based interaction design and engineering process. These works rely on our knowledge around the nature of gaze fixations and saccades, patterns of eye-hand coordination, and the metaphors of input that users are familiar with from using previous technologies, such as mouse and touchscreen. 
 
@@ -53,7 +53,7 @@ Continuing this line of research, you will explore interaction techniques for fu
 <div class="divider"></div>
 
 ## Novel Interaction Combining XR and IoT Devices
-![alt text](assets/images/recruitment/out.png)
+![alt text](/assets/images/recruitment/out.png)
 
 I believe that the future of XR lies in its capability of augmenting and modifying the experience with the physical reality instead of hiding it. However, because the development of XR has been mostly driven by VR, little consistent effort was made to re-design the physical reality to make it work with XR. At the same time, other previous works that are not typically considered as part of the XR field, such as UbiComp, Dynamicland, and Proxemic Interaction, have accumulated insights in how to embed interactive capabilities with computing in the domestic physical spaces. These insights set the stage for re-thinking the physical reality in the context of XR. 
 
@@ -65,13 +65,12 @@ In this project, you will explore novel interaction affordances by combining the
 - <a href="https://www.sciencedirect.com/science/article/pii/000437029400017U">The intelligent use of space</a>
 - <a href="https://www.lri.fr/~mbl/Stanford/CS477/papers/Weiser-SciAm.pdf">The Computer for the 21st Century</a>
 - <a href="https://dl.acm.org/doi/pdf/10.1145/1897239.1897250">Proxemic Interactions: The New Ubicomp?</a>
-- <a href="https://book.douban.com/subject/26077095/">论家用电器</a> / <a href="https://www.routledge.com/
-Domestic-Spaces-in-Post-Mao-China-On-Electronic-Household-Appliances/Minan/p/book/9780367886523">On Electronic Household Appliances</a> 
+- <a href="https://book.douban.com/subject/26077095/">论家用电器</a> / <a href="https://www.routledge.com/Domestic-Spaces-in-Post-Mao-China-On-Electronic-Household-Appliances/Minan/p/book/9780367886523">On Electronic Household Appliances</a> 
 - <a href="https://qiushi-zhou.github.io/PDF/HRI-2025-Assisting.pdf">Assisting MoCap-Based Teleoperation of Robot Arm using AR Visualisations</a>
 <div class="divider"></div>
 
 ## AI-assisted Interaction with XR Mirrors
-![alt text](assets/images/recruitment/mirror.png)
+![alt text](/assets/images/recruitment/mirror.png)
 
 Easily found in most domestic and public spaces, mirrors are strange objects that afford a specific type of interaction, as the goal is typically seeing oneself. This specificity in the context of its use simplifies the task of recognsing user intention and action, and allows us to design richer interaction capabilities with mirrors. After my PhD research on designing novel interaction with mirrors in XR, I am interested in exploring opportunities of enriching the interaction with mirrors using AI. 
 
@@ -86,7 +85,7 @@ In this project, we will explore ways of integrating the AI capabilities, includ
 <div class="divider"></div>
 
 ## Theoretical and Historical Reflections on Interaction Design Concepts
-![alt text](assets/images/recruitment/history.png)
+![alt text](/assets/images/recruitment/history.png)
 I believe that HCI research can benefit from theoretical thinking, including cultural, media, cognitive, and social theories, as well as philosophy of technology. Embodied interaction (built on phenomenology) and instrumental interaction (built on cognitive theories of tool use) are great examples where new theoretical perspectives were brought into HCI and had profound impact on the field afterwards. Whereas we can find this type of work more regularly in the past, they have become scarce in recent years due to the waves of craze over new technical hypes every two months, which I think is precisely the reason why we need more theoretical thinking that grounds our understandings of HCI phenomena in the broader context of history.
 
 An example from my ongoing work in this direction is combining theoretical lenses of activity theory and Simondon's philosophy of technology to provide a new perspective to understand the nature of XR interaction by revisiting its history with a focus on its dialectical development as a mediator of human use of computing carried out through artifacts of different kinds. Ideally, you are someone who would love to explore similar opportunities on related topics, and able to connect your interests in theoretical reading and thinking with HCI concepts and problems in profound ways. The forms of work that instantiate these thinking can vary, including HCI research papers, interactive prototypes, and art projects and installations.
@@ -109,12 +108,12 @@ An example from my ongoing work in this direction is combining theoretical lense
 
 # Supervision and Research Environment
 
-![alt text](assets/images/recruitment/gemini.jpg)
+![alt text](/assets/images/recruitment/gemini.jpg)
 *Aarhus-Lancaster GEMINI team meetup on gaze-based XR interaction  (June 2025)*
 
 I am very lucky to have received great mentorship from my PhD and Postdoc supervisors, and I am excited to pass it along to future generations of students who are driven by curiosity to understand and make better interactive technologies. I had the pleasure of co-supervising many PhD and Master projects with academics in Europe and in Australia. As a supervisor, I take an adaptive approach to cater for students' diverse backgrounds and skillsets, fostering an environment that maximises empowerment and growth. 
 
-![alt text](assets/images/recruitment/facility.png)
+![alt text](/assets/images/recruitment/facility.png)
 *Campus and facilities of HKUST(GZ)*
 
 Hong Kong University of Science and Technology (HKUST) was ranked 44th by QS World University Rankings 2026, and 28th in Computer Science by Times Higher Education World University Rankings 2025. At Information Hub, you will be in a vibrant PhD community, thriving on interdisciplinary collaboration and innovation. Our <a href="https://youtu.be/EbzmQCtSNFU?si=6yz_qI4kRpYR1bV5">state-of-the-art facilities</a> and supportive academic network provide a fantastic environment to start your research career. 

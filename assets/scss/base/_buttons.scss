@@ -1,41 +1,34 @@
 .button {
   appearance: none;
   background-color: transparent;
-  border: 1px solid $tan;
-  border-radius: $base-border-radius;
-  color: $tan;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  color: var(--ink);
   cursor: pointer;
   display: inline-block;
-  font-family: $base-font-family;
-  font-size: 12px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
   -webkit-font-smoothing: antialiased;
-  font-weight: normal;
-  line-height: 1.2;
-  padding: $small-spacing $base-spacing;
+  font-weight: 600;
+  line-height: 1.25;
+  padding: 0.45rem 0.9rem;
   text-decoration: none;
-  transition: all 200ms ease;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   user-select: none;
   vertical-align: middle;
   white-space: nowrap;
   box-shadow: none;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 0.06em;
 
   &:hover,
-  &:focus {
-    background-color: $tan;
-    color: $bg-dark;
-    transform: none;
-    box-shadow: none;
+  &:focus-visible {
+    background-color: var(--ink);
+    color: var(--bg);
   }
 
   &:disabled {
     cursor: not-allowed;
-    opacity: 0.5;
-
-    &:hover {
-      background-color: transparent;
-      color: $tan;
-    }
+    opacity: 0.45;
   }
 }

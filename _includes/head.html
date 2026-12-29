@@ -2,7 +2,7 @@
   <meta charset="utf-8">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
   {% assign page_title = '' %}
   {% if page.title == "Home" %}
@@ -78,14 +78,15 @@
   <meta name="twitter:description" content="{{ page_description }}">
   <meta name="twitter:image:src" content="{{ page_image }}">
 
-  <!-- Social: Google+ / Schema.org  -->
+  <!-- Social: Schema.org -->
   <meta itemprop="name" content="{{ page_title }}">
   <meta itemprop="description" content="{{ page_description }}">
   <meta itemprop="image" content="{{ page_image }}">
 
   <!-- Canonical link tag -->
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
-  <link rel="alternate" type="application/rss+xml" title="{{ site.title_left }}{{ site.title_right }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title_left }}{{ site.title_right }}" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0D0C'/%3E%3Cpolygon points='8,44 33,34 52,42 27,52' fill='%23E0A832' fill-opacity='0.45'/%3E%3Cpath d='M 32.5,24.8 A 12.6,6.4 63.2 0,0 48.2,36.6' fill='none' stroke='%23F2F0EA' stroke-width='2.4' stroke-dasharray='3.8 2.4'/%3E%3Cpolygon points='11,34 36,24 55,32 30,42' fill='%23D6372E'/%3E%3Cpath d='M 48.2,36.6 A 12.6,6.4 63.2 0,0 32.5,24.8' fill='none' stroke='%23F2F0EA' stroke-width='2.4' stroke-dasharray='3.8 2.4'/%3E%3Crect x='22' y='11' width='4.2' height='42' fill='%23F2F0EA'/%3E%3Cpolygon points='14,24 39,14 58,22 33,32' fill='none' stroke='%23F2F0EA' stroke-width='1.2' stroke-dasharray='2.5 2.5'/%3E%3C/svg%3E">
 
   <!-- rel prev and next -->
   {% if paginator.previous_page %}
@@ -95,5 +96,19 @@
     <link rel="next" href="{{ paginator.next_page_path | prepend: site.baseurl | prepend: site.url }}">
   {% endif %}
 
-  <link rel="stylesheet" href="{{ "/assets/css/main.css" | prepend: site.baseurl | prepend: site.url }}">
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('et-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = (savedTheme === 'dark' || savedTheme === 'light') ? savedTheme : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Jost:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 </head>

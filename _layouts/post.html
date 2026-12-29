@@ -1,14 +1,28 @@
 ---
 layout: default
 ---
-<article class="post container" itemscope itemtype="http://schema.org/BlogPosting">
-  <header class="post-header">
-    <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%b %-d, %Y" }}</time>{% if page.author %} &middot; <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span itemprop="name">{{ page.author }}</span></span>{% endif %}</p>
-    <h1 class="post-title" itemprop="name headline">{{ page.title }}</h1>
+<article class="post-article{% if page.url contains 'bilingual' %} post-article--wide{% endif %}" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="post-header-frame">
+    <div class="ruler-h" aria-hidden="true"></div>
+    <div class="post-header-inner">
+      <p class="post-meta">
+        <span class="meta-swatch" aria-hidden="true"></span>
+        <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%b %-d, %Y" }}</time>
+        {% if page.author %} &middot; <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span itemprop="name">{{ page.author }}</span></span>{% endif %}
+      </p>
+      <h1 class="post-title-main" itemprop="name headline">{{ page.title }}</h1>
+      {% if page.description and page.description != page.title %}
+        <p class="post-desc">{{ page.description }}</p>
+      {% endif %}
+    </div>
   </header>
-  <div class="post-content{% if page.essay %} essay-content{% endif %}" itemprop="articleBody">
+  <div class="post-content prose{% if page.essay %} essay-content{% endif %}" itemprop="articleBody">
     {{ content }}
     {% include post-share.html %}
+  </div>
+  <div class="post-back-bar">
+    <a class="ctrl-btn-link" href="{{ '/updates/' | relative_url }}">← All Articles</a>
+    <a class="ctrl-btn-link" href="{{ '/etio/' | relative_url }}">ETIO Group Page →</a>
   </div>
 </article>
 

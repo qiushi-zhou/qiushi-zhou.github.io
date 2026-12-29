@@ -3,14 +3,23 @@ layout: compress
 published: true
 ---
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="light">
   {% include head.html %}
   <body>
-    <main class="wrapper">
-      {% include header.html %}
-      {{ content }}
-      {% include footer.html %}
-    </main>
+    {% include header.html %}
+    <div class="proun-shell">
+      <aside class="proun-spine" aria-hidden="true">
+        <div class="proun-spine-ticks ruler-v"></div>
+        <span class="spine-num">000</span>
+        <span class="spine-text spine-text--accent">QZ·HCI</span>
+        <span class="spine-text">22°47′N 113°32′E</span>
+        <span class="spine-num">360</span>
+      </aside>
+      <main class="page-main">
+        {{ content }}
+        {% include footer.html %}
+      </main>
+    </div>
     {% include foot.html %}
   </body>
 </html>
