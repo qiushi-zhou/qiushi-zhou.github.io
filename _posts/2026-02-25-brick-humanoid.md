@@ -105,7 +105,7 @@ That, however, was only the intended messaging. In reality, the public's reactio
 2026 春晚机器人大博眼球，而海内外对这一热点的关注方式却不同。海外互联网的讨论重点是相比 2025 春晚的秧歌机器人，中国机器人技术在短期内的惊人跃进。在关注技术本身的同时，隐含的是对中国作为假想敌和他者的技术崛起的想象，以及每年都在被更新的固有的无知和傲慢。反之，国内的讨论没有多少对技术成果的惊讶，更多在于春晚机器人数量之多以及其涉及的经济效益量级（网传广告费数以亿记）和对西方人表现出的震惊，冲击，羡慕，和破防的再传播。虽说是墙内开花墙外香，但来自墙外的香气似乎再一次代表了对这些技术成果的终极认可。
 </div>
 <div class="bilingual-col bilingual-col-en" markdown="1">
-In 2026, the Gala robots commanded massive attention, yet the way the story played out differed sharply at home and abroad. Overseas online discourse focused on the startling leap in Chinese robotics in the short span since the *yangge*-dancing robots of the 2025 Gala. Beneath the focus on the technology itself lay the familiar projection of China as a rival and Other in technological ascent — alongside a deep-seated ignorance and arrogance that somehow gets refreshed every year. Domestically, by contrast, there was far less amazement at the technical achievement itself; discussion centered more on the sheer number of robots on stage, the scale of the commercial stakes (rumored sponsorship fees running into the hundreds of millions of yuan), and the recirculation of Western reactions — shock, awe, envy, and wounded pride. It may be a case of a flower blooming inside the wall whose fragrance is smelled outside, yet that fragrance from beyond the wall once again seemed to serve as the ultimate validation of these technological achievements.
+In 2026, the Gala robots commanded massive attention, yet the way the story played out differed sharply at home and abroad. Overseas online discourse focused on the startling leap in Chinese robotics in the short span since the *yangge*-dancing robots of the 2025 Gala. Beneath the focus on the technology itself lay the familiar projection of China as a rival and Other in technological ascent — with the inherent ignorance and arrogance that are forced to be updated every year. Domestically, by contrast, there was far less amazement at the technical achievement itself; discussion centered more on the sheer number of robots on stage, the scale of the commercial stakes (rumored sponsorship fees running into the hundreds of millions of yuan), and the recirculation of Western reactions — shock, awe, envy, and wounded pride. It may be a case of a flower blooming inside the wall whose fragrance is smelled outside, yet that fragrance from beyond the wall once again seemed to serve as the ultimate validation of these technological achievements.
 </div>
 </div>
 
@@ -138,9 +138,9 @@ Yet while both sides were still dizzy from the consecutive backflips, someone st
 <div class="bilingual-col bilingual-col-en" markdown="1">
 ### The Complexity of Technology
 
-Last night, in a ride-hail car from Shenzhen Airport to Guangzhou, my driver, Master Yan, voiced a similar doubt: "I see on short videos how hard it is for people in mountain villages to carry water and haul goods uphill. Why can't these drones and robots be used for that? What's the point of spending all that money just to have them perform kung fu?" Yann LeCun's question was a rhetorical one, meant to introduce his argument for "world models" — the idea that an intelligent robot must be built to internally simulate how the external world works, enabling it to think with its body the way humans do rather than mechanically executing pre-programmed routines. Master Yan, however, touched on a more fundamental question of technology: *why* do we create *what kind* of technology?
+Last night, in a rideshare car from Shenzhen Airport to Guangzhou, my driver, Mr. Yan, voiced a similar doubt: "I see on Tik Tok how hard it is for people in mountain villages to carry water and haul goods uphill. Why can't these drones and robots be used for that? What's the point of spending all that money just to have them perform kung fu?" When Yann LeCun asked the same question, it was a rhetorical one, meant to introduce his argument for "world models" — the idea that an intelligent robot must be built to internally simulate how the external world works, enabling it to think with its body the way humans do rather than mechanically executing pre-programmed routines. Mr. Yan, however, touched on a more fundamental question of technology: *why* do we create *what kind* of technology?
 
-Master Yan's question has already been examined by Yuk Hui in *The Question Concerning Technology in China* [7, 8]. Hui argues that classical Chinese thought upheld the unity of *Dao* (the Way) and *Qi* (utensils/instruments) — *Qi* was always in service of *Dao*. Technical activity in this tradition exhibited the character of "cosmotechnics," aimed at unifying the moral order with the cosmic order. Technology did not exist to conquer or extract from nature, but to align with its order. Put simply, technology grew out of lived life — less aggressive, and driven primarily by the need to solve concrete, practical problems.
+Mr. Yan's question has already been examined by Yuk Hui in *The Question Concerning Technology in China* [7, 8]. Hui argues that classical Chinese thought upheld the unity of *Dao* (the Way) and *Qi* (utensils/instruments) — *Qi* was always in service of *Dao*. Technical activity in this tradition exhibited the character of "cosmotechnics," aimed at unifying the moral order with the cosmic order. Technology did not exist to conquer or extract from nature, but to align with its order. Put simply, technology grew out of lived life — less aggressive, and driven primarily by the need to solve concrete, practical problems.
 </div>
 </div>
 
@@ -190,17 +190,10 @@ Cultural context is only one facet of technology's complexity. In *On the Mode o
 
 <div class="bilingual-section">
 <div class="bilingual-col bilingual-col-cn" markdown="1">
-而在这两者之间，天然对技术同时具有 “百科全书式的” 认识和一手实践能力和经验的，能够同时回答杨立昆和闫师傅的质疑和疑问，并为人工智能和人形机器人在中国语境中赋予意义的，在我看来正*应该*是 “人机交互” 的研究者。
-
-（未完待续，
-
-下篇关键词：
-苏联理论，脑机接口，冯巩骑郭冬临，手机，XR，AI 生成自己）
+而在这两者之间，天然对技术同时具有 “百科全书式的” 认识和一手实践能力和经验的，能够同时回答杨立昆和闫师傅的质疑和疑问，并为人工智能和人形机器人赋予意义的，在我看来正*应该*是 “人机交互” 的研究者。
 </div>
 <div class="bilingual-col bilingual-col-en" markdown="1">
-Standing between these two poles — naturally possessing both an "encyclopedic" understanding of technology and firsthand practical capability, able to answer both Yann LeCun's skepticism and Master Yan's question, and to give meaning to AI and humanoid robots within the Chinese context — is, in my view, precisely who "Human–Computer Interaction" researchers *ought* to be.
-
-*(To be continued — keywords for Part II: Soviet theory, brain–computer interfaces, Feng Gong riding Guo Donglin, smartphones, XR, AI generating itself.)*
+Standing between these two poles — naturally possessing both an "encyclopedic" understanding of technology and firsthand practical capability, able to answer both Yann LeCun's skepticism and Mr. Yan's question, and to give meaning to AI and humanoid robots — is, in my view, precisely who "Human–Computer Interaction" researchers *ought* to be.
 </div>
 </div>
 
