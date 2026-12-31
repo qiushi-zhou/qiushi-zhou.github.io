@@ -1066,6 +1066,106 @@ button:focus-visible {
   opacity: 1;
 }
 
+/* ==========================================================================
+   Click-to-Enlarge Image Lightbox
+   ========================================================================== */
+.etio-zoomable {
+  cursor: zoom-in;
+}
+
+.etio-zoomable:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+
+body.etio-lightbox-open {
+  overflow: hidden;
+}
+
+.etio-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.5rem 1.5rem 2rem;
+  background-color: rgba(13, 13, 12, 0.88);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  cursor: zoom-out;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.etio-lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.etio-lightbox-close {
+  position: fixed;
+  top: 1rem;
+  right: 1.25rem;
+  z-index: 10000;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #F7F6F2;
+  background-color: #0D0D0C;
+  color: #F7F6F2;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    background-color: var(--red);
+    border-color: var(--red);
+    color: #FFFFFF;
+    outline: none;
+  }
+}
+
+.etio-lightbox-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 94vw;
+  max-height: 88vh;
+  gap: 0.75rem;
+}
+
+.etio-lightbox-img {
+  display: block;
+  max-width: 94vw;
+  max-height: 82vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border: 1px solid #F7F6F2;
+  background-color: #0D0D0C;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+  cursor: zoom-out;
+}
+
+.etio-lightbox-caption {
+  margin: 0;
+  max-width: 72ch;
+  color: #F7F6F2;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  line-height: 1.5;
+  text-align: center;
+  opacity: 0.9;
+}
+
 .post-back-bar {
   margin-top: 3rem;
   padding-top: 1.25rem;

@@ -26,6 +26,88 @@
       host.parentNode.insertBefore(wrap, host);
       wrap.appendChild(host);
     }
+
+    /* Click-to-enlarge lightbox for article & recruitment images */
+    var zoomables = [];
+    for (var j = 0; j < targets.length; j++) {
+      var zImg = targets[j];
+      if (zImg.closest('a') || zImg.closest('.podcast-player')) continue;
+      var trigger = zImg.closest('.etio-veil') || zImg;
+      trigger.classList.add('etio-zoomable');
+      trigger.setAttribute('role', 'button');
+      trigger.setAttribute('tabindex', '0');
+      trigger.setAttribute('aria-label', (zImg.alt ? zImg.alt + ' — ' : '') + 'Click to enlarge');
+      zoomables.push({ img: zImg, trigger: trigger });
+    }
+
+    if (zoomables.length) {
+      var overlay = document.createElement('div');
+      overlay.className = 'etio-lightbox';
+      overlay.setAttribute('role', 'dialog');
+      overlay.setAttribute('aria-modal', 'true');
+      overlay.setAttribute('aria-hidden', 'true');
+      overlay.innerHTML =
+        '<button type="button" class="etio-lightbox-close" aria-label="Close enlarged image">Close [Esc] &times;</button>' +
+        '<div class="etio-lightbox-stage">' +
+        '<img class="etio-lightbox-img" src="" alt="">' +
+        '<p class="etio-lightbox-caption" hidden></p>' +
+        '</div>';
+      document.body.appendChild(overlay);
+
+      var lbImg = overlay.querySelector('.etio-lightbox-img');
+      var lbCap = overlay.querySelector('.etio-lightbox-caption');
+      var lbClose = overlay.querySelector('.etio-lightbox-close');
+      var lastTrigger = null;
+
+      function openLightbox(img, trigger) {
+        lastTrigger = trigger;
+        lbImg.src = img.currentSrc || img.src;
+        lbImg.alt = img.alt || '';
+        if (img.alt) {
+          lbCap.textContent = img.alt;
+          lbCap.hidden = false;
+        } else {
+          lbCap.textContent = '';
+          lbCap.hidden = true;
+        }
+        overlay.classList.add('is-open');
+        overlay.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('etio-lightbox-open');
+        lbClose.focus();
+      }
+
+      function closeLightbox() {
+        if (!overlay.classList.contains('is-open')) return;
+        overlay.classList.remove('is-open');
+        overlay.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('etio-lightbox-open');
+        lbImg.src = '';
+        if (lastTrigger) {
+          lastTrigger.focus();
+          lastTrigger = null;
+        }
+      }
+
+      zoomables.forEach(function (item) {
+        item.trigger.addEventListener('click', function () {
+          openLightbox(item.img, item.trigger);
+        });
+        item.trigger.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openLightbox(item.img, item.trigger);
+          }
+        });
+      });
+
+      overlay.addEventListener('click', function () {
+        closeLightbox();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeLightbox();
+      });
+    }
   })();
 </script>
 <script type="text/javascript">
