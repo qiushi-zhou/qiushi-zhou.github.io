@@ -24,6 +24,53 @@
   }
 }
 
+.bilingual-section--no-border {
+  border-bottom: none;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0;
+}
+
+.bilingual-media {
+  margin: 0 auto 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--hair);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+
+  img {
+    display: block;
+    max-width: min(100%, 760px);
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid var(--hair);
+  }
+}
+
+.bilingual-media--inline {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 1.75rem;
+}
+
+.bilingual-media--pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  align-items: start;
+  max-width: 960px;
+
+  img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  @media (max-width: 760px) {
+    grid-template-columns: 1fr;
+  }
+}
+
 .bilingual-col {
   font-size: 14px;
   line-height: 1.78;
