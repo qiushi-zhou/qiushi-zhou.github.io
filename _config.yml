@@ -58,6 +58,7 @@ exclude:
   - "package.json"
   - "gulpfile.js"
   - "README.md"
+  - "AGENTS.md"
   - "Rakefile"
   - "changelog.md"
   - "script"

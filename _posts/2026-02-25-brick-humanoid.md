@@ -3,7 +3,7 @@ layout: post
 title: "谁需要人机交互（一）：大哥大与人形机器人 | Who Needs HCI (I): Brick Phones and Humanoid Robots"
 comments: false
 bilingual: true
-description: "From brick phones in 1990s Spring Festival Gala sketches to kung-fu humanoids in 2026 — on technology, cosmotechnics, Simondon, and why Human–Computer Interaction matters now."
+description: ""
 keywords: "HCI, human-computer interaction, humanoid robots, Spring Festival Gala, Yuk Hui, cosmotechnics, Simondon, 人机交互, 大哥大, 人形机器人, 春晚, 许煜, 西蒙东"
 ---
 
@@ -51,7 +51,7 @@ As the communication and computing tool that would go on to reshape everyone's l
 </div>
 </div>
 
-<div class="bilingual-media bilingual-media--inline bilingual-media--pair">
+<div class="bilingual-media bilingual-media--inline">
   <img src="/assets/images/blog/brick-humanoid/Screenshot_20260223-185152.png" alt="1994 Gala sketch Overseas Call">
   <img src="/assets/images/blog/brick-humanoid/Pasted image 20260224121308.png" alt="1998 Gala sketch Going Home with brick phone">
 </div>
@@ -170,7 +170,7 @@ Contemporary China's astonishingly rapid modernization marks the total triumph o
 </div>
 </div>
 
-<div class="bilingual-media bilingual-media--inline bilingual-media--pair">
+<div class="bilingual-media bilingual-media--inline">
   <img src="/assets/images/blog/brick-humanoid/Pasted image 20260224183640.png" alt="2025 Gala YangBOT performance">
   <img src="/assets/images/blog/brick-humanoid/Pasted image 20260224183313.png" alt="2026 Gala WuBOT martial arts performance">
 </div>
@@ -185,7 +185,7 @@ Cultural context is only one facet of technology's complexity. In *On the Mode o
 </div>
 
 <div class="bilingual-media bilingual-media--inline">
-  <img src="/assets/images/blog/brick-humanoid/Pasted image 20260225021707.png" alt="Gilbert Simondon and technical objects">
+  <img src="/assets/images/blog/brick-humanoid/Pasted image 20260225021707.png" alt="Sam Altman quote on energy required to train a human">
 </div>
 
 <div class="bilingual-section">

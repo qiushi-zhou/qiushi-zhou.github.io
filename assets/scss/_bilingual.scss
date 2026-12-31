@@ -24,6 +24,20 @@
   }
 }
 
+.post-title-cn {
+  display: block;
+  font-family: var(--font-serif);
+}
+
+.post-title-en {
+  display: block;
+  margin-top: 0.3rem;
+  font-family: var(--font-geo);
+  font-size: 0.85em;
+  font-weight: 600;
+  color: var(--ink);
+}
+
 .bilingual-section--no-border {
   border-bottom: none;
   margin-bottom: 1.25rem;
@@ -37,14 +51,36 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1rem;
+  gap: 1.25rem;
 
-  img {
+  .etio-veil {
+    box-sizing: border-box;
+    width: 50%;
+    max-width: 50%;
+    margin: 0 auto;
+
+    @media (max-width: 760px) {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  > img {
+    box-sizing: border-box;
     display: block;
-    max-width: min(100%, 760px);
+    width: 50%;
     height: auto;
     margin: 0 auto;
     border: 1px solid var(--hair);
+
+    @media (max-width: 760px) {
+      width: 100%;
+    }
   }
 }
 
@@ -52,23 +88,6 @@
   border-bottom: none;
   padding-bottom: 0;
   margin-bottom: 1.75rem;
-}
-
-.bilingual-media--pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.25rem;
-  align-items: start;
-  max-width: 960px;
-
-  img {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  @media (max-width: 760px) {
-    grid-template-columns: 1fr;
-  }
 }
 
 .bilingual-col {
