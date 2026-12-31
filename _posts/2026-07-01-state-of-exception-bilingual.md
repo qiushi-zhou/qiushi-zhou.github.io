@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: "例外状态 | State of Exception"
 comments: false
 description: "A philosophical essay in two languages — on the rupture of normality, from Heidegger to Agamben, from Bayesian priors to Kubrick's nightmares."

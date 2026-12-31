@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: "Theory as Organon — Panel Discussion & Q&A"
 comments: true
 description: "Divides across Industry and Field · HKUST(GZ), 13 Oct 2026. Live recording of the panel discussion and Q&A, Day 1 of the symposium Theory as Organon at HKUST(GZ), with Kasper Hornbæk, Shengdong Zhao, Xiaojuan Ma and Hai-Ning Liang, hosted by Qiushi Zhou."
